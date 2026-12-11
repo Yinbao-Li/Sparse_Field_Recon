@@ -21,8 +21,8 @@ from dataclasses import dataclass
 import torch
 import torch.nn.functional as F
 
-from sgfdiff.geometry.levelset_sdf import extract_geometry_channels
-from sgfdiff.physics.heat_selfphys import (
+from sparse_field_recon.geometry.levelset_sdf import extract_geometry_channels
+from sparse_field_recon.physics.heat_selfphys import (
     DX, SINK_C0, SINK_C1, SINK_ROW, SRC_SCALE, STD_K, implied_source, kappa,
     pde_mask, poisson_with_sink, to_kelvin,
 )

@@ -14,13 +14,13 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 
-from sgfdiff.geometry.levelset_sdf import (
+from sparse_field_recon.geometry.levelset_sdf import (
     DEFAULT_QUANTILES,
     extract_geometry_channels,
     spatial_gradients,
 )
-from sgfdiff.models.blocks import Down, ResBlock, SensorToGrid, Up
-from sgfdiff.models.gcfi_embed import SpectralConv2d, SpectralRefineBlock
+from sparse_field_recon.models.blocks import Down, ResBlock, SensorToGrid, Up
+from sparse_field_recon.models.gcfi_embed import SpectralConv2d, SpectralRefineBlock
 
 
 def sdf_pyramid(field: torch.Tensor, quantiles: Sequence[float], sdf_scale: float, scales=(1, 2, 4)):

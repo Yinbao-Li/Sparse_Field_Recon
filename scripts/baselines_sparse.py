@@ -14,7 +14,7 @@ scripts/physgeo_fluid.py evaluate (comparable rows).
   python scripts/baselines_sparse.py train --task darcyood --model voronoi --seed 0
 """
 from __future__ import annotations
-from sgfdiff.paths import (  # noqa: E402
+from sparse_field_recon.paths import (  # noqa: E402
     authors_root, data_file, data_root, fundps_root, recfno_root, runs_root,
 )
 
@@ -36,7 +36,7 @@ _argv, sys.argv = sys.argv, sys.argv[:1]
 import physgeo_fluid as P  # noqa: E402
 from contour_metrics import contour_displacement  # noqa: E402
 sys.argv = _argv
-from sgfdiff.models.sst_robust import region_keep  # noqa: E402
+from sparse_field_recon.models.sst_robust import region_keep  # noqa: E402
 
 SPLIT_IDX = {'darcyood': ('test', 'ood_forcing', 'ood_bc'), 'tfrhss': ('test', 'ood'), 'ns': ('test',)}
 

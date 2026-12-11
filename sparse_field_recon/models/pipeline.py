@@ -1,4 +1,4 @@
-"""End-to-end SGF-Diff pipeline: Stage-A → geometry → residual FM refinement."""
+"""End-to-end Sparse Field Reconstruction pipeline: Stage-A → geometry → residual FM refinement."""
 from __future__ import annotations
 
 from typing import Optional, Sequence
@@ -6,7 +6,7 @@ from typing import Optional, Sequence
 import torch
 import torch.nn as nn
 
-from sgfdiff.geometry import extract_geometry_channels
+from sparse_field_recon.geometry import extract_geometry_channels
 from .fm_denoiser import ConditionalFMNet
 from .stage_a import StageANet
 

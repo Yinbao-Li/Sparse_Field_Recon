@@ -1,4 +1,4 @@
-from sgfdiff.paths import (  # noqa: E402
+from sparse_field_recon.paths import (  # noqa: E402
     authors_root, data_file, data_root, fundps_root, recfno_root, runs_root,
 )
 #!/usr/bin/env python3

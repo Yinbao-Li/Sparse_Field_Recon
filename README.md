@@ -94,7 +94,7 @@ The figures can be redrawn from the metric files in `notes/runs/` with `python3 
 ## Repository layout
 
 ```text
-sgfdiff/                 models, solvers, geometry, physics operators
+sparse_field_recon/      models, solvers, geometry, physics operators
 scripts/                 training, evaluation, data generation, figures, animations
 scripts/audit/           published-benchmark audit and real-data analysis
 third_party/             vendored baselines; original licenses retained
@@ -124,7 +124,7 @@ Trained weights (`*.pt`) are omitted because of size. Re-running the training co
 
 ## Citation
 
-If you use this code, cite the accompanying manuscript. The author list and DOI will be added at submission.
+If you use this code, cite the accompanying manuscript and this repository.
 
 ```bibtex
 @misc{li2026sparsefield,

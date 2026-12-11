@@ -6,4 +6,4 @@ figures:
 
 env-check:
 	PYTHONPATH="$(CURDIR):$(CURDIR)/scripts:$(CURDIR)/third_party/recfno" \
-	python3 -c "import sgfdiff, torch, numpy, scipy, h5py, matplotlib; print('ok', torch.__version__)"
+	python3 -c "import sparse_field_recon, torch, numpy, scipy, h5py, matplotlib; print('ok', torch.__version__)"

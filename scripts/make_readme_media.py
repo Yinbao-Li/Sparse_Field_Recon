@@ -123,7 +123,7 @@ def render_cylinder():
     from benchmark.fluid_config import TASKS
     from model.fno import FNORecon
     import physgeo_fluid as P
-    from sgfdiff.models.masked_coarse import masked_input
+    from sparse_field_recon.models.masked_coarse import masked_input
 
     raw = np.asarray(pickle.load(open(DATA / 'cylinder' / 'Cy_Taira.pickle', 'rb')), np.float32)[..., 0]
     split = json.loads((DATA / 'cylinder' / 'splits.json').read_text())

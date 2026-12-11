@@ -18,9 +18,9 @@ from typing import Sequence
 import torch
 import torch.nn as nn
 
-from sgfdiff.geometry.levelset_sdf import DEFAULT_QUANTILES, extract_geometry_channels
-from sgfdiff.models.gcfi_hybridgeo import SpectralFiLMRefine
-from sgfdiff.physics.heat_operators import discrete_laplacian
+from sparse_field_recon.geometry.levelset_sdf import DEFAULT_QUANTILES, extract_geometry_channels
+from sparse_field_recon.models.gcfi_hybridgeo import SpectralFiLMRefine
+from sparse_field_recon.physics.heat_operators import discrete_laplacian
 
 
 class FourierPhysicsCorrector(nn.Module):

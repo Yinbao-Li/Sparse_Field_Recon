@@ -12,7 +12,7 @@ Covariances use the empirical sample (rank ≤ 4000), so everything is exact lin
   python scripts/theory_condition_shift.py
 """
 from __future__ import annotations
-from sgfdiff.paths import (  # noqa: E402
+from sparse_field_recon.paths import (  # noqa: E402
     authors_root, data_file, data_root, fundps_root, recfno_root, runs_root,
 )
 
@@ -26,7 +26,7 @@ import torch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / 'scripts'))
-from sgfdiff.physics.tfr_solver import TFRSolver  # noqa: E402
+from sparse_field_recon.physics.tfr_solver import TFRSolver  # noqa: E402
 import gen_tfrhss as G  # noqa: E402
 
 D = data_file('tfrhss')
@@ -150,7 +150,7 @@ def evaluate_darcy(n=200, M=500):
     sys.argv = sys.argv[:1]
     import physgeo_fluid as P
     from contour_metrics import contour_displacement
-    from sgfdiff.physics.darcy_solver import solve
+    from sparse_field_recon.physics.darcy_solver import solve
     dev = torch.device('cuda'); TASK = 'darcyood'; STD = 0.01
     t = P.TASKS[TASK]; pos = np.asarray(t['pos']); pr, pc = torch.as_tensor(pos[:, 0]), torch.as_tensor(pos[:, 1])
     with h5py.File(str(data_file('darcy_ood', 'darcy_ood.h5'))) as h:

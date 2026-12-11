@@ -10,8 +10,8 @@ from typing import Optional
 import torch
 import torch.nn as nn
 
-from sgfdiff.geometry.levelset_sdf import extract_geometry_channels
-from sgfdiff.solvers.corrector_solver import ResidualCorrectorBackbone
+from sparse_field_recon.geometry.levelset_sdf import extract_geometry_channels
+from sparse_field_recon.solvers.corrector_solver import ResidualCorrectorBackbone
 
 
 class PhysGeoWithFieldCorrector(nn.Module):

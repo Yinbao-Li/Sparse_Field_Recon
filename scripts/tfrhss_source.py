@@ -3,7 +3,7 @@
 
 The network never outputs the temperature. It outputs the heat-source map φ ≥ 0, which does not depend on
 where the sink is; the field is always the exact solution θ = G_BC φ under the KNOWN boundary condition
-(differentiable GPU solver, sgfdiff/physics/tfr_solver.py). Reconstruction is an unrolled fit:
+(differentiable GPU solver, sparse_field_recon/physics/tfr_solver.py). Reconstruction is an unrolled fit:
 
   φ₀ = relu(G Pᵀ α),  α = (P G G Pᵀ + λ I)⁻¹ d                      (min-norm source kriging, true BC)
   for k = 1..K:  θ_k = G φ_k,   r = keep·(d − P θ_k),   b = G Pᵀ r      (residual back-projected, true BC)
@@ -20,7 +20,7 @@ baselines: sensors → field, L1); evaluated on the top-sink test and the left-s
   python scripts/tfrhss_source.py eval --seed 0
 """
 from __future__ import annotations
-from sgfdiff.paths import (  # noqa: E402
+from sparse_field_recon.paths import (  # noqa: E402
     authors_root, data_file, data_root, fundps_root, recfno_root, runs_root,
 )
 
@@ -43,8 +43,8 @@ import gen_tfrhss as G  # noqa: E402
 from contour_metrics import contour_displacement  # noqa: E402
 sys.argv = _argv
 
-from sgfdiff.geometry.levelset_sdf import extract_geometry_channels  # noqa: E402
-from sgfdiff.physics.tfr_solver import TFRSolver  # noqa: E402
+from sparse_field_recon.geometry.levelset_sdf import extract_geometry_channels  # noqa: E402
+from sparse_field_recon.physics.tfr_solver import TFRSolver  # noqa: E402
 
 STD, MEAN = P.TFR_STD, P.TFR_MEAN
 PHI_S = 1e4                     # source scale (W/m²)

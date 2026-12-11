@@ -17,7 +17,7 @@ historical station networks of the training years (positions only; values always
   python3 scripts/air_ghcn.py eval --arms direct direct_plain direct_oi full --seeds 0 1 2
 """
 from __future__ import annotations
-from sgfdiff.paths import (  # noqa: E402
+from sparse_field_recon.paths import (  # noqa: E402
     authors_root, data_file, data_root, fundps_root, recfno_root, runs_root,
 )
 

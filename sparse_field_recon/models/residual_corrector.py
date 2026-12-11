@@ -7,7 +7,7 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 
-from sgfdiff.geometry import extract_geometry_channels
+from sparse_field_recon.geometry import extract_geometry_channels
 from .blocks import Down, ResBlock, SensorToGrid, Up
 from .stage_a import StageANet
 

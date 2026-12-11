@@ -5,9 +5,9 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 
-from sgfdiff.framework.interfaces import CoarseInitializer, InferenceSolver
-from sgfdiff.framework.state import InferenceState, ObservationBatch
-from sgfdiff.models.blocks import Down, ResBlock, SensorToGrid, Up
+from sparse_field_recon.framework.interfaces import CoarseInitializer, InferenceSolver
+from sparse_field_recon.framework.state import InferenceState, ObservationBatch
+from sparse_field_recon.models.blocks import Down, ResBlock, SensorToGrid, Up
 
 
 class StageAInitializer(CoarseInitializer):

@@ -4,8 +4,8 @@
   ② geometry : soft SDFs of the model's OWN field at ocean quantile levels → FiLM spectral refine
   ③ physics  : hard land mask + hard freezing floor (SST ≥ −1.8 °C); in training, an
                ocean-diffusion residual loss (A u ≈ A t, coasts no-flux)
-  ④ robust   : gated branch (sgfdiff/models/sst_robust.py), added in stage 2
-  ⑤ fit      : ocean-diffusion consistency fit at inference (sgfdiff/solvers/sst_fit.py)
+  ④ robust   : gated branch (sparse_field_recon/models/sst_robust.py), added in stage 2
+  ⑤ fit      : ocean-diffusion consistency fit at inference (sparse_field_recon/solvers/sst_fit.py)
 
 Flags `geo` / `phys` switch ② / ③ off for ablations. No ground-truth contours are used anywhere.
 """
@@ -14,9 +14,9 @@ from __future__ import annotations
 import torch
 import torch.nn as nn
 
-from sgfdiff.geometry.levelset_sdf import extract_geometry_channels
-from sgfdiff.models.gcfi_hybridgeo import SpectralFiLMRefine
-from sgfdiff.physics.sst_phys import apply_floor
+from sparse_field_recon.geometry.levelset_sdf import extract_geometry_channels
+from sparse_field_recon.models.gcfi_hybridgeo import SpectralFiLMRefine
+from sparse_field_recon.physics.sst_phys import apply_floor
 
 
 def ocean_sdf(u, ocean, quantiles, scale=5.0):

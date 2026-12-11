@@ -6,8 +6,8 @@ from typing import Dict, Optional, Sequence, Tuple
 import torch
 import torch.nn.functional as F
 
-from sgfdiff.framework.consistency import geometry_consistency_loss
-from sgfdiff.physics.heat_operators import discrete_laplacian
+from sparse_field_recon.framework.consistency import geometry_consistency_loss
+from sparse_field_recon.physics.heat_operators import discrete_laplacian
 
 
 def augment_sensors(

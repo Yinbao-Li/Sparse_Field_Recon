@@ -19,7 +19,7 @@ scored against GHCN-M v4: train 1850|1948-1980, tuning 1981-1990, test 1991-.
   python3 scripts/prospective.py train hadisst --arm direct --seed 0
 """
 from __future__ import annotations
-from sgfdiff.paths import (  # noqa: E402
+from sparse_field_recon.paths import (  # noqa: E402
     authors_root, data_file, data_root, fundps_root, recfno_root, runs_root,
 )
 

@@ -11,7 +11,7 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 
-from sgfdiff.geometry.levelset_sdf import DEFAULT_QUANTILES, extract_geometry_channels
+from sparse_field_recon.geometry.levelset_sdf import DEFAULT_QUANTILES, extract_geometry_channels
 
 
 class SpectralConv2d(nn.Module):

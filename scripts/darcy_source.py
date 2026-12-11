@@ -2,7 +2,7 @@
 """PhysGeo-S for Darcy flow: predict the permeability, let the exact solver apply the KNOWN forcing and boundary.
 
 Permeability a(x) does not depend on the forcing f or the boundary pressure g; the field always is the exact
-solution u = S(a; f, g) of −∇·(a∇u) = f (differentiable GPU solver, sgfdiff/physics/darcy_solver.py).
+solution u = S(a; f, g) of −∇·(a∇u) = f (differentiable GPU solver, sparse_field_recon/physics/darcy_solver.py).
 Unrolled fit over a bounded permeability a = 3 + 9·sigmoid(z):
     u_k = S(a_k; f, g)                                    (structure: exact physics, minimum principle exact)
     J_k = ½ Σ_i keep_i (s_i − u_k(x_i))² / τ²,   ∇_z J_k  via the adjoint solve      (feedback through physics)
@@ -13,7 +13,7 @@ permeability labels, no contour labels). Tested on the same conditions and on un
   python scripts/darcy_source.py train --seed 0
 """
 from __future__ import annotations
-from sgfdiff.paths import (  # noqa: E402
+from sparse_field_recon.paths import (  # noqa: E402
     authors_root, data_file, data_root, fundps_root, recfno_root, runs_root,
 )
 
@@ -35,8 +35,8 @@ from contour_metrics import contour_displacement  # noqa: E402
 from tfrhss_source import UNet  # noqa: E402
 sys.argv = _argv
 
-from sgfdiff.geometry.levelset_sdf import extract_geometry_channels  # noqa: E402
-from sgfdiff.physics.darcy_solver import solve  # noqa: E402
+from sparse_field_recon.geometry.levelset_sdf import extract_geometry_channels  # noqa: E402
+from sparse_field_recon.physics.darcy_solver import solve  # noqa: E402
 
 STD = 0.01
 OUT = P.RUNS / ('darcyood' + __import__('os').environ.get('DOOD_TAG', ''))

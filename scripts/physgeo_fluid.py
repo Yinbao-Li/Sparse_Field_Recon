@@ -2,7 +2,7 @@
 """PhysGeo-R on Darcy flow and the cylinder wake (same pipeline as Heat).
 
   s1         coarse RecFNO (warm, frozen) + self-geometry FiLM refine, trained with field L1 + SDF
-             alignment + the field's contour law (sgfdiff/physics/fluid_laws.py)
+             alignment + the field's contour law (sparse_field_recon/physics/fluid_laws.py)
   s2         gated robust latent branch (RobustCoarse) on noisy / incomplete sensors; rest frozen
   transport  contour transport on top of s2; --arm geo (alignment only) or phys (+ contour law)
   eval       MAE, contour displacement at the true field's quantile levels, law diagnostics,
@@ -11,7 +11,7 @@
 Usage: physgeo_fluid.py --task darcy|cylinder --stage s1|s2|transport|eval [--arm geo|phys] [--seed n]
 """
 from __future__ import annotations
-from sgfdiff.paths import (  # noqa: E402
+from sparse_field_recon.paths import (  # noqa: E402
     authors_root, data_file, data_root, fundps_root, recfno_root, runs_root,
 )
 
@@ -38,12 +38,12 @@ from benchmark.fluid_config import TASKS  # noqa: E402
 from data.fluid_dataset import (CYLINDER_SENSOR_4, DARCY_SENSOR_POS, CylinderDataset,  # noqa: E402
                                 DarcyDataset)
 from model.fno import FNORecon  # noqa: E402
-from sgfdiff.geometry.levelset_sdf import extract_geometry_channels  # noqa: E402
-from sgfdiff.models.contour_transport import ContourTransport  # noqa: E402
-from sgfdiff.models.gcfi_hybridgeo import SpectralFiLMRefine  # noqa: E402
-from sgfdiff.models.masked_coarse import RobustCoarse, masked_input  # noqa: E402
-from sgfdiff.models.sst_robust import region_keep  # noqa: E402
-from sgfdiff.physics import fluid_laws as L  # noqa: E402
+from sparse_field_recon.geometry.levelset_sdf import extract_geometry_channels  # noqa: E402
+from sparse_field_recon.models.contour_transport import ContourTransport  # noqa: E402
+from sparse_field_recon.models.gcfi_hybridgeo import SpectralFiLMRefine  # noqa: E402
+from sparse_field_recon.models.masked_coarse import RobustCoarse, masked_input  # noqa: E402
+from sparse_field_recon.models.sst_robust import region_keep  # noqa: E402
+from sparse_field_recon.physics import fluid_laws as L  # noqa: E402
 from contour_metrics import contour_displacement  # noqa: E402
 
 Q = (0.2, 0.4, 0.6, 0.8)
@@ -199,7 +199,7 @@ def law_loss(task, u):
     if task in ('darcy', 'darcyood'):
         return L.darcy_law_loss(u)
     if task == 'tfrhss':  # no band between consecutive isotherms absorbs heat + no interior cold spot
-        from sgfdiff.physics.contour_bands import band_sign_loss
+        from sparse_field_recon.physics.contour_bands import band_sign_loss
         return band_sign_loss(u * TFR_STD + TFR_MEAN) + L.darcy_law_loss(u)
     if task == 'ns':      # periodic box: net vorticity is exactly zero (only exact contour-level law found)
         return (u.mean(dim=(1, 2, 3)) ** 2 / u.var(dim=(1, 2, 3)).detach().clamp_min(1e-6)).mean()
@@ -211,7 +211,7 @@ def law_metrics(task, u):
     if task in ('darcy', 'darcyood'):
         return {'interior_minima_per_field': float(L.darcy_minima_count(u).mean())}
     if task == 'tfrhss':
-        from sgfdiff.physics.contour_bands import band_violation_rate
+        from sparse_field_recon.physics.contour_bands import band_violation_rate
         return {'band_violation_rate': float(band_violation_rate(u * TFR_STD + TFR_MEAN)),
                 'interior_minima_per_field': float(L.darcy_minima_count(u).mean())}
     if task == 'ns':

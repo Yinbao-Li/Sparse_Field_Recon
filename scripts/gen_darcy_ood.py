@@ -11,7 +11,7 @@ Forcing and boundary values are stored (they are the KNOWN conditions); permeabi
 and is never given to any model.
 """
 from __future__ import annotations
-from sgfdiff.paths import (  # noqa: E402
+from sparse_field_recon.paths import (  # noqa: E402
     authors_root, data_file, data_root, fundps_root, recfno_root, runs_root,
 )
 
@@ -25,7 +25,7 @@ import numpy as np
 import torch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from sgfdiff.physics.darcy_solver import solve  # noqa: E402
+from sparse_field_recon.physics.darcy_solver import solve  # noqa: E402
 
 OUT = data_file('darcy_ood')
 N = 128

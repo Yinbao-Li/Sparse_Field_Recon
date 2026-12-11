@@ -9,7 +9,7 @@ mean fixed at 6). Corollary (Supplementary Note 2): gain -> 0 as the map becomes
 eta = E||S(a) - S(abar) - J(abar)[a - abar]|| / E||S(a) - S(abar)||   (relative second-order remainder; f=1, g=0)
 """
 from __future__ import annotations
-from sgfdiff.paths import (  # noqa: E402
+from sparse_field_recon.paths import (  # noqa: E402
     authors_root, data_file, data_root, fundps_root, recfno_root, runs_root,
 )
 
@@ -23,7 +23,7 @@ import torch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from sgfdiff.physics.darcy_solver import solve  # noqa: E402
+from sparse_field_recon.physics.darcy_solver import solve  # noqa: E402
 
 DATA = data_file('darcy_contrast')
 RUNS = ROOT / 'notes/runs/fluid'

@@ -17,7 +17,7 @@ import torch.nn as nn
 import torch.nn.functional as F
 
 from model.fno import SpectralConv2d
-from sgfdiff.physics.sst_phys import apply_floor
+from sparse_field_recon.physics.sst_phys import apply_floor
 
 
 class SensorGrid(nn.Module):

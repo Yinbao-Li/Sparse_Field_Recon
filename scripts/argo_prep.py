@@ -10,7 +10,7 @@ snapshot whose 7-day window contains them and averaged per 1° ocean cell.
   python3 scripts/argo_prep.py check   -> agreement with OISST at the same cells (sanity check)
 """
 from __future__ import annotations
-from sgfdiff.paths import (  # noqa: E402
+from sparse_field_recon.paths import (  # noqa: E402
     authors_root, data_file, data_root, fundps_root, recfno_root, runs_root,
 )
 

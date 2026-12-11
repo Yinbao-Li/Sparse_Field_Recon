@@ -21,7 +21,7 @@ from dataclasses import dataclass
 
 import torch
 
-from sgfdiff.physics.sst_phys import STD_C, OceanOperator, apply_floor
+from sparse_field_recon.physics.sst_phys import STD_C, OceanOperator, apply_floor
 
 
 @dataclass

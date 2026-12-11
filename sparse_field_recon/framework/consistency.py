@@ -6,7 +6,7 @@ from typing import Sequence
 import torch
 import torch.nn.functional as F
 
-from sgfdiff.geometry.levelset_sdf import field_quantile_levels, soft_levelset_sdf, spatial_gradients
+from sparse_field_recon.geometry.levelset_sdf import field_quantile_levels, soft_levelset_sdf, spatial_gradients
 
 
 def geometry_consistency_loss(

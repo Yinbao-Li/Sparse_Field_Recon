@@ -20,7 +20,7 @@ Estimators
   python3 scripts/sst_argo.py eval --seeds 0 1 2
 """
 from __future__ import annotations
-from sgfdiff.paths import (  # noqa: E402
+from sparse_field_recon.paths import (  # noqa: E402
     authors_root, data_file, data_root, fundps_root, recfno_root, runs_root,
 )
 
@@ -40,9 +40,9 @@ from scipy.ndimage import distance_transform_edt
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(recfno_root()))
-from sgfdiff.models.physgeo_sst import ocean_sdf  # noqa: E402
-from sgfdiff.models.sst_robust import ResidualFNO  # noqa: E402
-from sgfdiff.physics.sst_phys import OceanOperator  # noqa: E402
+from sparse_field_recon.models.physgeo_sst import ocean_sdf  # noqa: E402
+from sparse_field_recon.models.sst_robust import ResidualFNO  # noqa: E402
+from sparse_field_recon.physics.sst_phys import OceanOperator  # noqa: E402
 
 SST = data_file('sst', 'sst_weekly.mat')
 ARGO = data_file('argo', 'argo_weekly.npz')

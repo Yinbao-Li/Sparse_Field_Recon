@@ -5,7 +5,7 @@ from typing import Sequence
 
 import torch
 
-from sgfdiff.geometry import extract_geometry_channels, field_quantile_levels
+from sparse_field_recon.geometry import extract_geometry_channels, field_quantile_levels
 from .interfaces import GeometryLifter
 from .state import GeometryState, InferenceState
 

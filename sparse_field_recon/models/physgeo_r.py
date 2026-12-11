@@ -19,9 +19,9 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 
-from sgfdiff.geometry.levelset_sdf import DEFAULT_QUANTILES, extract_geometry_channels
-from sgfdiff.models.gcfi_hybridgeo import SpectralFiLMRefine
-from sgfdiff.physics.heat_selfphys import implied_source, pde_mask, physics_correction
+from sparse_field_recon.geometry.levelset_sdf import DEFAULT_QUANTILES, extract_geometry_channels
+from sparse_field_recon.models.gcfi_hybridgeo import SpectralFiLMRefine
+from sparse_field_recon.physics.heat_selfphys import implied_source, pde_mask, physics_correction
 
 R_CLIP = 10.0
 

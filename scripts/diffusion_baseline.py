@@ -14,7 +14,7 @@ it is told the unseen forcing/boundary at test time, like PhysGeo-S. Guidance we
   python scripts/diffusion_baseline.py eval  --seed 0
 """
 from __future__ import annotations
-from sgfdiff.paths import (  # noqa: E402
+from sparse_field_recon.paths import (  # noqa: E402
     authors_root, data_file, data_root, fundps_root, recfno_root, runs_root,
 )
 
@@ -36,7 +36,7 @@ _argv, sys.argv = sys.argv, sys.argv[:1]
 import physgeo_fluid as P  # noqa: E402
 from contour_metrics import contour_displacement  # noqa: E402
 sys.argv = _argv
-from sgfdiff.physics.darcy_solver import apply_A, rhs  # noqa: E402
+from sparse_field_recon.physics.darcy_solver import apply_A, rhs  # noqa: E402
 
 TASK, STD, N = 'darcyood', 0.01, 128
 OUT = P.RUNS / 'darcyood'
