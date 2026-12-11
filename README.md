@@ -2,7 +2,7 @@
 
 Sparse-sensor field reconstruction under unseen conditions.
 
-This repository is the review copy of the study. It contains the method, baselines, audit scripts, manuscript source, recorded metrics, and reconstruction animations used to inspect the main comparisons.
+This repository is the review copy of the study. It contains the method, baselines, audit scripts, recorded metrics, figures, and reconstruction animations used to inspect the main comparisons.
 
 <p align="center">
   <img src="paper/figures/fig1_concept.png" alt="Decision rule for learning on top of the Bayes estimate" width="920">
@@ -101,7 +101,7 @@ third_party/             vendored baselines; original licenses retained
 data/                    dataset layout and public sources
 notes/runs/              recorded metrics, logs, and per-observation arrays
 notes/prospective/       pre-registration record and prospective scores
-paper/                   manuscript, supplement, and figures
+paper/figures/           figures used by this page and by the study
 docs/media/              reconstruction animations for this page
 ```
 

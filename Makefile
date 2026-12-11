@@ -1,11 +1,8 @@
-.PHONY: figures paper env-check
+.PHONY: figures env-check
 
 figures:
 	PYTHONPATH="$(CURDIR):$(CURDIR)/scripts:$(CURDIR)/third_party/recfno:$(CURDIR)/third_party/pylib" \
 	python3 scripts/make_figures.py
-
-paper:
-	cd paper && latexmk -pdf main.tex && latexmk -pdf supplementary.tex
 
 env-check:
 	PYTHONPATH="$(CURDIR):$(CURDIR)/scripts:$(CURDIR)/third_party/recfno" \

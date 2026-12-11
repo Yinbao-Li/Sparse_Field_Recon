@@ -15,6 +15,13 @@ paper/*.fls
 paper/*.fdb_latexmk
 paper/*.blg
 paper/*.synctex.gz
+paper/*.tex
+paper/*.pdf
+paper/*.bib
+paper/*.md
+paper/sections/
+paper/tables/
+paper/cover_letter_NCS.md
 data/**/*.h5
 data/**/*.mat
 data/**/*.npz

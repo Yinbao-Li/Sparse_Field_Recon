@@ -127,14 +127,6 @@ python3 scripts/make_figures.py
 
 Outputs are written to `paper/figures/`.
 
-## 7. Manuscript
-
-```bash
-cd paper
-latexmk -pdf main.tex
-latexmk -pdf supplementary.tex
-```
-
 ## Expected headline numbers
 
 These are the values reported in the manuscript. Small seed-level differences can appear after a full retrain; figure regeneration from the stored metrics should match the paper.
