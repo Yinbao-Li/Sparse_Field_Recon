@@ -1,6 +1,5 @@
-# Sparse Field Reconstruction
+# When does a learned reconstructor beat the Bayes estimate?
 
-**When does a learned reconstructor beat the Bayes estimate?**  
 Sparse-sensor field reconstruction under unseen conditions.
 
 This repository is the review copy of the study. It contains the method, baselines, audit scripts, manuscript source, recorded metrics, and reconstruction animations used to inspect the main comparisons.
