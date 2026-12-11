@@ -1,0 +1,33 @@
+tfrhss senseiver s1 it1000 loss=0.16610 val=0.33816 (72s)
+tfrhss senseiver s1 it2000 loss=0.20223 val=0.25875 (143s)
+tfrhss senseiver s1 it3000 loss=0.08658 val=0.26191 (216s)
+tfrhss senseiver s1 it4000 loss=0.09344 val=0.24844 (287s)
+tfrhss senseiver s1 it5000 loss=0.06959 val=0.16131 (359s)
+tfrhss senseiver s1 it6000 loss=0.04846 val=0.16441 (431s)
+tfrhss senseiver s1 it7000 loss=0.05010 val=0.11550 (503s)
+tfrhss senseiver s1 it8000 loss=0.03549 val=0.11404 (575s)
+tfrhss senseiver s1 it9000 loss=0.03763 val=0.08229 (647s)
+tfrhss senseiver s1 it10000 loss=0.02486 val=0.08475 (719s)
+tfrhss senseiver s1 it11000 loss=0.02264 val=0.06335 (791s)
+tfrhss senseiver s1 it12000 loss=0.02383 val=0.05996 (863s)
+tfrhss senseiver s1 it13000 loss=0.02279 val=0.05913 (935s)
+tfrhss senseiver s1 it14000 loss=0.01961 val=0.05546 (1007s)
+tfrhss senseiver s1 it15000 loss=0.02028 val=0.05674 (1078s)
+tfrhss senseiver test clean {"mae": 1.062242, "contour_disp_px": 8.95002, "band_violation_rate": 0.23625, "interior_minima_per_field": 574.98999}
+tfrhss senseiver test noise 0.0125 {"mae": 1.067119, "contour_disp_px": 8.944499, "band_violation_rate": 0.241875, "interior_minima_per_field": 574.974976}
+tfrhss senseiver test noise 0.025 {"mae": 1.089098, "contour_disp_px": 8.907551, "band_violation_rate": 0.235625, "interior_minima_per_field": 568.22998}
+tfrhss senseiver test drop 0.2 {"mae": 1.097955, "contour_disp_px": 9.168881, "band_violation_rate": 0.235625, "interior_minima_per_field": 586.934998}
+tfrhss senseiver test drop 0.3 {"mae": 1.122429, "contour_disp_px": 9.125192, "band_violation_rate": 0.24, "interior_minima_per_field": 598.330017}
+tfrhss senseiver test region 0.2 {"mae": 1.139675, "contour_disp_px": 9.221195, "band_violation_rate": 0.25125, "interior_minima_per_field": 604.900024}
+tfrhss senseiver ood clean {"mae": 5.433633, "contour_disp_px": 28.556394, "band_violation_rate": 0.351875, "interior_minima_per_field": 1533.47998}
+tfrhss senseiver ood noise 0.0125 {"mae": 5.435185, "contour_disp_px": 28.593126, "band_violation_rate": 0.354375, "interior_minima_per_field": 1531.189941}
+tfrhss senseiver ood noise 0.025 {"mae": 5.439139, "contour_disp_px": 28.594588, "band_violation_rate": 0.35125, "interior_minima_per_field": 1528.285034}
+tfrhss senseiver ood drop 0.2 {"mae": 5.758412, "contour_disp_px": 29.271044, "band_violation_rate": 0.34125, "interior_minima_per_field": 1467.26001}
+tfrhss senseiver ood drop 0.3 {"mae": 6.043843, "contour_disp_px": 30.105945, "band_violation_rate": 0.353125, "interior_minima_per_field": 1443.035034}
+tfrhss senseiver ood region 0.2 {"mae": 6.111097, "contour_disp_px": 30.528752, "band_violation_rate": 0.350625, "interior_minima_per_field": 1403.630005}
+<python-env>/lib/python3.8/site-packages/torch/nn/modules/transformer.py:307: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(f"enable_nested_tensor is True, but self.use_nested_tensor is False because {why_not_sparsity_fast_path}")
+<python-env>/lib/python3.8/site-packages/torch/nn/modules/transformer.py:307: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(f"enable_nested_tensor is True, but self.use_nested_tensor is False because {why_not_sparsity_fast_path}")
+scripts/baselines_sparse.py:170: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  m.load_state_dict(torch.load(P.RUNS / task / f'base_{model}_s{seed}' / 'best.pt', map_location=dev)); m.eval()

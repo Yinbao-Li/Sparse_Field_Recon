@@ -1,0 +1,167 @@
+{
+  "RecFNO (mean-fill)": {
+    "clean": {
+      "mae": 6.76065610605292e-05,
+      "contour_disp_px": 0.3357780263429067,
+      "interior_minima_per_field": 3.0850000381469727
+    },
+    "noise 0.01": {
+      "mae": 9.539734310237691e-05,
+      "contour_disp_px": 0.4784066654061633,
+      "interior_minima_per_field": 3.0
+    },
+    "noise 0.03": {
+      "mae": 0.00019283541769254953,
+      "contour_disp_px": 0.9794996730117647,
+      "interior_minima_per_field": 3.615000009536743
+    },
+    "drop 0.2": {
+      "mae": 0.0004629200848285109,
+      "contour_disp_px": 2.6017008002096023,
+      "interior_minima_per_field": 23.829999923706055
+    },
+    "drop 0.3": {
+      "mae": 0.0006383248837664723,
+      "contour_disp_px": 3.5562719926887736,
+      "interior_minima_per_field": 37.56999969482422
+    },
+    "region 0.2": {
+      "mae": 0.0004596769285853952,
+      "contour_disp_px": 2.5619165989198707,
+      "interior_minima_per_field": 35.20000076293945
+    }
+  },
+  "PhysGeo-R s2": {
+    "clean": {
+      "mae": 6.644373934250325e-05,
+      "contour_disp_px": 0.3309093333226761,
+      "interior_minima_per_field": 0.02500000037252903
+    },
+    "noise 0.01": {
+      "mae": 0.00010974679025821388,
+      "contour_disp_px": 0.5485006067283107,
+      "interior_minima_per_field": 0.07000000029802322
+    },
+    "noise 0.03": {
+      "mae": 0.00017471950559411198,
+      "contour_disp_px": 0.8865083743725249,
+      "interior_minima_per_field": 0.10000000149011612
+    },
+    "drop 0.2": {
+      "mae": 0.00020865885016974062,
+      "contour_disp_px": 1.0906618656098432,
+      "interior_minima_per_field": 0.2849999964237213
+    },
+    "drop 0.3": {
+      "mae": 0.0002604808541946113,
+      "contour_disp_px": 1.3762222481699822,
+      "interior_minima_per_field": 0.42500001192092896
+    },
+    "region 0.2": {
+      "mae": 0.00021774106426164508,
+      "contour_disp_px": 1.1460961078002136,
+      "interior_minima_per_field": 0.2800000011920929
+    }
+  },
+  "transport geo": {
+    "clean": {
+      "mae": 6.644373934250325e-05,
+      "contour_disp_px": 0.3309093333226761,
+      "interior_minima_per_field": 0.02500000037252903
+    },
+    "noise 0.01": {
+      "mae": 0.00010577819193713367,
+      "contour_disp_px": 0.5292992406438422,
+      "interior_minima_per_field": 0.019999999552965164
+    },
+    "noise 0.03": {
+      "mae": 0.0001675189269008115,
+      "contour_disp_px": 0.8499193636850456,
+      "interior_minima_per_field": 0.05000000074505806
+    },
+    "drop 0.2": {
+      "mae": 0.00016087388212326914,
+      "contour_disp_px": 0.8197567358819603,
+      "interior_minima_per_field": 0.07999999821186066
+    },
+    "drop 0.3": {
+      "mae": 0.00019363717001397163,
+      "contour_disp_px": 0.9985486002405185,
+      "interior_minima_per_field": 0.14499999582767487
+    },
+    "region 0.2": {
+      "mae": 0.00016808930377010256,
+      "contour_disp_px": 0.8580151374525278,
+      "interior_minima_per_field": 0.12999999523162842
+    }
+  },
+  "transport phys": {
+    "clean": {
+      "mae": 6.644373934250325e-05,
+      "contour_disp_px": 0.3309093333226761,
+      "interior_minima_per_field": 0.02500000037252903
+    },
+    "noise 0.01": {
+      "mae": 0.00010542189556872472,
+      "contour_disp_px": 0.5263044915242909,
+      "interior_minima_per_field": 0.05999999865889549
+    },
+    "noise 0.03": {
+      "mae": 0.00016825253260321915,
+      "contour_disp_px": 0.851658686443917,
+      "interior_minima_per_field": 0.0949999988079071
+    },
+    "drop 0.2": {
+      "mae": 0.000160827228683047,
+      "contour_disp_px": 0.8192630137893366,
+      "interior_minima_per_field": 0.03500000014901161
+    },
+    "drop 0.3": {
+      "mae": 0.00019456096924841404,
+      "contour_disp_px": 0.9991246303963818,
+      "interior_minima_per_field": 0.12999999523162842
+    },
+    "region 0.2": {
+      "mae": 0.0001664601732045412,
+      "contour_disp_px": 0.849059164568919,
+      "interior_minima_per_field": 0.11500000208616257
+    }
+  },
+  "RecFNO gap-trained": {
+    "clean": {
+      "mae": 0.00010816297435667366,
+      "contour_disp_px": 0.5425726557260995,
+      "interior_minima_per_field": 6.835000038146973
+    },
+    "noise 0.01": {
+      "mae": 0.0001149835588876158,
+      "contour_disp_px": 0.5777344427467108,
+      "interior_minima_per_field": 6.619999885559082
+    },
+    "noise 0.03": {
+      "mae": 0.00015624066872987896,
+      "contour_disp_px": 0.7948479289082176,
+      "interior_minima_per_field": 7.590000152587891
+    },
+    "drop 0.2": {
+      "mae": 0.0001787093933671713,
+      "contour_disp_px": 0.9177591799580436,
+      "interior_minima_per_field": 16.489999771118164
+    },
+    "drop 0.3": {
+      "mae": 0.0002155099791707471,
+      "contour_disp_px": 1.1206318827462038,
+      "interior_minima_per_field": 21.625
+    },
+    "region 0.2": {
+      "mae": 0.00018562903278507292,
+      "contour_disp_px": 0.9587312120598055,
+      "interior_minima_per_field": 16.760000228881836
+    }
+  },
+  "ground truth": {
+    "laws": {
+      "interior_minima_per_field": 0.0
+    }
+  }
+}

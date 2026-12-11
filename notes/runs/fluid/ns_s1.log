@@ -1,0 +1,84 @@
+ns s1 phys init val 0.09616
+scripts/physgeo_fluid.py:117: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  m.load_state_dict(torch.load(RUNS / 'ns' / 's0_s0' / 'best.pt', map_location='cpu'))
+ns s1 phys it500 loss=0.02852 val=0.09446 (6s)
+ns s1 phys it1000 loss=0.02863 val=0.09417 (13s)
+ns s1 phys it1500 loss=0.02989 val=0.09384 (19s)
+ns s1 phys it2000 loss=0.02534 val=0.09362 (26s)
+ns s1 phys it2500 loss=0.02971 val=0.09341 (32s)
+ns s1 phys it3000 loss=0.02835 val=0.09318 (38s)
+ns s1 phys it3500 loss=0.03133 val=0.09305 (45s)
+ns s1 phys it4000 loss=0.02639 val=0.09303 (51s)
+ns s2 phys init val 0.23279
+scripts/physgeo_fluid.py:117: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  m.load_state_dict(torch.load(RUNS / 'ns' / 's0_s0' / 'best.pt', map_location='cpu'))
+scripts/physgeo_fluid.py:219: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  st = torch.load(RUNS / task / f's1{VAR}_s{seed}' / 'best.pt', map_location=dev)
+ns s2 phys it500 loss=0.16981 val=0.16812 (9s)
+ns s2 phys it1000 loss=0.16807 val=0.15641 (18s)
+ns s2 phys it1500 loss=0.16043 val=0.15044 (27s)
+ns s2 phys it2000 loss=0.15347 val=0.14513 (36s)
+ns s2 phys it2500 loss=0.12062 val=0.14208 (44s)
+ns s2 phys it3000 loss=0.11429 val=0.13936 (53s)
+ns s2 phys it3500 loss=0.14125 val=0.13758 (62s)
+ns s2 phys it4000 loss=0.15851 val=0.13748 (71s)
+ns transport geo init val 0.13748
+scripts/physgeo_fluid.py:117: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  m.load_state_dict(torch.load(RUNS / 'ns' / 's0_s0' / 'best.pt', map_location='cpu'))
+scripts/physgeo_fluid.py:219: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  st = torch.load(RUNS / task / f's1{VAR}_s{seed}' / 'best.pt', map_location=dev)
+scripts/physgeo_fluid.py:223: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  net.load_state_dict(torch.load(RUNS / task / f's2{VAR}_s{seed}' / 'best.pt', map_location=dev))
+ns transport geo it500 loss=0.16371 val=0.13665 (9s)
+ns transport geo it1000 loss=0.18646 val=0.13533 (17s)
+ns transport geo it1500 loss=0.11598 val=0.13471 (26s)
+ns transport geo it2000 loss=0.13536 val=0.13383 (35s)
+ns transport geo it2500 loss=0.17505 val=0.13286 (43s)
+ns transport geo it3000 loss=0.10573 val=0.13227 (52s)
+ns transport geo it3500 loss=0.12321 val=0.13215 (61s)
+ns transport geo it4000 loss=0.12614 val=0.13217 (70s)
+ns transport phys init val 0.13748
+scripts/physgeo_fluid.py:117: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  m.load_state_dict(torch.load(RUNS / 'ns' / 's0_s0' / 'best.pt', map_location='cpu'))
+scripts/physgeo_fluid.py:219: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  st = torch.load(RUNS / task / f's1{VAR}_s{seed}' / 'best.pt', map_location=dev)
+scripts/physgeo_fluid.py:223: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  net.load_state_dict(torch.load(RUNS / task / f's2{VAR}_s{seed}' / 'best.pt', map_location=dev))
+ns transport phys it500 loss=0.13386 val=0.13659 (9s)
+ns transport phys it1000 loss=0.15231 val=0.13550 (17s)
+ns transport phys it1500 loss=0.15229 val=0.13425 (26s)
+ns transport phys it2000 loss=0.13961 val=0.13345 (35s)
+ns transport phys it2500 loss=0.12603 val=0.13270 (44s)
+ns transport phys it3000 loss=0.11793 val=0.13219 (52s)
+ns transport phys it3500 loss=0.18995 val=0.13187 (61s)
+ns transport phys it4000 loss=0.13810 val=0.13184 (70s)
+ns RecFNO (mean-fill) clean {"mae": 0.14272, "contour_disp_px": 1.63981, "mean_over_std": 0.00216}
+ns PhysGeo-R s2 clean {"mae": 0.13813, "contour_disp_px": 1.64601, "mean_over_std": 0.0022}
+ns transport geo clean {"mae": 0.13813, "contour_disp_px": 1.64601, "mean_over_std": 0.0022}
+ns transport phys clean {"mae": 0.13813, "contour_disp_px": 1.64601, "mean_over_std": 0.0022}
+ns RecFNO (mean-fill) noise 0.05 {"mae": 0.1468, "contour_disp_px": 1.70396, "mean_over_std": 0.00224}
+ns PhysGeo-R s2 noise 0.05 {"mae": 0.14701, "contour_disp_px": 1.75477, "mean_over_std": 0.0024}
+ns transport geo noise 0.05 {"mae": 0.14544, "contour_disp_px": 1.75754, "mean_over_std": 0.00238}
+ns transport phys noise 0.05 {"mae": 0.14508, "contour_disp_px": 1.73737, "mean_over_std": 0.00234}
+ns RecFNO (mean-fill) noise 0.1 {"mae": 0.15808, "contour_disp_px": 1.87452, "mean_over_std": 0.00241}
+ns PhysGeo-R s2 noise 0.1 {"mae": 0.15747, "contour_disp_px": 1.90767, "mean_over_std": 0.00248}
+ns transport geo noise 0.1 {"mae": 0.15505, "contour_disp_px": 1.89648, "mean_over_std": 0.00248}
+ns transport phys noise 0.1 {"mae": 0.1548, "contour_disp_px": 1.89037, "mean_over_std": 0.00242}
+ns RecFNO (mean-fill) drop 0.2 {"mae": 0.3788, "contour_disp_px": 6.46735, "mean_over_std": 0.00394}
+ns PhysGeo-R s2 drop 0.2 {"mae": 0.21334, "contour_disp_px": 2.59496, "mean_over_std": 0.00259}
+ns transport geo drop 0.2 {"mae": 0.20575, "contour_disp_px": 2.54716, "mean_over_std": 0.00259}
+ns transport phys drop 0.2 {"mae": 0.20483, "contour_disp_px": 2.55191, "mean_over_std": 0.00267}
+ns RecFNO (mean-fill) drop 0.3 {"mae": 0.50542, "contour_disp_px": 9.14669, "mean_over_std": 0.00491}
+ns PhysGeo-R s2 drop 0.3 {"mae": 0.24827, "contour_disp_px": 3.04151, "mean_over_std": 0.0027}
+ns transport geo drop 0.3 {"mae": 0.23533, "contour_disp_px": 2.91325, "mean_over_std": 0.00288}
+ns transport phys drop 0.3 {"mae": 0.23455, "contour_disp_px": 2.91904, "mean_over_std": 0.00281}
+ns RecFNO (mean-fill) region 0.2 {"mae": 0.45859, "contour_disp_px": 7.23223, "mean_over_std": 0.0056}
+ns PhysGeo-R s2 region 0.2 {"mae": 0.2139, "contour_disp_px": 2.64945, "mean_over_std": 0.00254}
+ns transport geo region 0.2 {"mae": 0.20512, "contour_disp_px": 2.58145, "mean_over_std": 0.00331}
+ns transport phys region 0.2 {"mae": 0.20537, "contour_disp_px": 2.58097, "mean_over_std": 0.00316}
+scripts/physgeo_fluid.py:117: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  m.load_state_dict(torch.load(RUNS / 'ns' / 's0_s0' / 'best.pt', map_location='cpu'))
+scripts/physgeo_fluid.py:297: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  s2.load_state_dict(torch.load(RUNS / task / f's2{VAR}_s{seed}' / 'best.pt', map_location=dev)); s2.eval()
+scripts/physgeo_fluid.py:303: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  m.load_state_dict(torch.load(p, map_location=dev)); trs[arm] = m.eval()

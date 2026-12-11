@@ -1,0 +1,30 @@
+2026-12-01 14:31:56.795555: I tensorflow/core/util/port.cc:110] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-01 14:31:56.797044: I tensorflow/tsl/cuda/cudart_stub.cc:28] Could not find cuda drivers on your machine, GPU will not be used.
+2026-12-01 14:31:56.822892: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-01 14:31:57.228057: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+init val (ocean MAE K) 0.3533
+full it500 loss=0.01459 val=0.3518 (94s)
+full it1000 loss=0.01416 val=0.3509 (184s)
+full it1500 loss=0.01396 val=0.3509 (275s)
+full it2000 loss=0.01390 val=0.3503 (366s)
+full it2500 loss=0.01453 val=0.3503 (463s)
+full it3000 loss=0.01328 val=0.3500 (557s)
+full it3500 loss=0.01401 val=0.3502 (646s)
+full it4000 loss=0.01332 val=0.3498 (736s)
+full it4500 loss=0.01465 val=0.3491 (827s)
+full it5000 loss=0.01410 val=0.3493 (912s)
+full it5500 loss=0.01284 val=0.3504 (980s)
+full it6000 loss=0.01297 val=0.3514 (1048s)
+full it6500 loss=0.01304 val=0.3520 (1116s)
+full it7000 loss=0.01364 val=0.3534 (1159s)
+full it7500 loss=0.01299 val=0.3563 (1182s)
+full it8000 loss=0.01174 val=0.3559 (1204s)
+full it8500 loss=0.01243 val=0.3572 (1228s)
+full it9000 loss=0.01296 val=0.3576 (1296s)
+full it9500 loss=0.01189 val=0.3579 (1364s)
+full it10000 loss=0.01233 val=0.3584 (1432s)
+full it10500 loss=0.01197 val=0.3587 (1500s)
+full it11000 loss=0.01283 val=0.3588 (1568s)
+full it11220 loss=0.01151 val=0.3588 (1599s)
+RESULT {"arm": "full", "best_val": 0.34911101818084717}

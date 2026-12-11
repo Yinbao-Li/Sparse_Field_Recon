@@ -1,0 +1,110 @@
+{
+  "arm": "nophys",
+  "best_val": 0.35239476680755616,
+  "history": [
+    {
+      "iter": 500,
+      "val_ocean_mae_k": 0.35448656558990477
+    },
+    {
+      "iter": 1000,
+      "val_ocean_mae_k": 0.35434057235717775
+    },
+    {
+      "iter": 1500,
+      "val_ocean_mae_k": 0.35401694536209105
+    },
+    {
+      "iter": 2000,
+      "val_ocean_mae_k": 0.35366690397262573
+    },
+    {
+      "iter": 2500,
+      "val_ocean_mae_k": 0.3546894001960754
+    },
+    {
+      "iter": 3000,
+      "val_ocean_mae_k": 0.3537353563308716
+    },
+    {
+      "iter": 3500,
+      "val_ocean_mae_k": 0.35345202684402466
+    },
+    {
+      "iter": 4000,
+      "val_ocean_mae_k": 0.35360562324523925
+    },
+    {
+      "iter": 4500,
+      "val_ocean_mae_k": 0.3532161331176758
+    },
+    {
+      "iter": 5000,
+      "val_ocean_mae_k": 0.3533113896846771
+    },
+    {
+      "iter": 5500,
+      "val_ocean_mae_k": 0.3548569810390472
+    },
+    {
+      "iter": 6000,
+      "val_ocean_mae_k": 0.3533885717391968
+    },
+    {
+      "iter": 6500,
+      "val_ocean_mae_k": 0.35239476680755616
+    },
+    {
+      "iter": 7000,
+      "val_ocean_mae_k": 0.3530517590045929
+    },
+    {
+      "iter": 7500,
+      "val_ocean_mae_k": 0.3543810772895813
+    },
+    {
+      "iter": 8000,
+      "val_ocean_mae_k": 0.35438846588134765
+    },
+    {
+      "iter": 8500,
+      "val_ocean_mae_k": 0.3550735974311829
+    },
+    {
+      "iter": 9000,
+      "val_ocean_mae_k": 0.35520660519599917
+    },
+    {
+      "iter": 9500,
+      "val_ocean_mae_k": 0.3557576024532318
+    },
+    {
+      "iter": 10000,
+      "val_ocean_mae_k": 0.3562587058544159
+    },
+    {
+      "iter": 10500,
+      "val_ocean_mae_k": 0.356395583152771
+    },
+    {
+      "iter": 11000,
+      "val_ocean_mae_k": 0.35634605526924135
+    },
+    {
+      "iter": 11220,
+      "val_ocean_mae_k": 0.3563559532165527
+    }
+  ],
+  "args": {
+    "arm": "nophys",
+    "epochs": 60,
+    "lr": 0.001,
+    "bs": 8,
+    "lambda_sdf": 0.1,
+    "lambda_phys": 0.5,
+    "train_coarse": false,
+    "max_iters": 0,
+    "seed": 1,
+    "out": "notes/runs/sst/physgeo_s1_nophys_seed1"
+  }
+}

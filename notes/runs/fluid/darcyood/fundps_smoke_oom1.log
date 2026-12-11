@@ -1,0 +1,33 @@
+fundps s99 it20 loss=0.9864 (10s)
+scripts/fundps_baseline.py:96: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(OUT / f'fundps_s{seed}' / 'ema.pt', map_location=dev)
+Traceback (most recent call last):
+  File "scripts/fundps_baseline.py", line 205, in <module>
+    _, u = sample(net, norm, s, keep, sig, ds.f[:4].to(dev), ds.g_top[:4].to(dev), 5e4, 1.0, 5, dev, 0)
+  File "scripts/fundps_baseline.py", line 121, in sample
+    x_N = net(x_cur, tc).to(torch.float64)
+  File "<python-env>/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1553, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "<python-env>/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1562, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "ext/FunDPS/training/networks.py", line 733, in forward
+    F_x = self.model((c_in * x).to(dtype), c_noise.flatten(), class_labels=class_labels, **model_kwargs)
+  File "<python-env>/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1553, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "<python-env>/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1562, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "ext/FunDPS/training/networks.py", line 1032, in forward
+    x = block(x, emb)
+  File "<python-env>/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1553, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "<python-env>/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1562, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "ext/FunDPS/training/networks.py", line 840, in forward
+    x = self.conv1(torch.nn.functional.dropout(x, p=self.dropout, training=self.training))
+  File "<python-env>/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1553, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "<python-env>/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1562, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "ext/pylib/neuralop/layers/spectral_convolution.py", line 495, in forward
+    out_fft = torch.fft.fftshift(out_fft, dim=fft_dims[:-1])
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 34.00 MiB. GPU 0 has a total capacity of 11.62 GiB of which 44.62 MiB is free. Process 3663218 has 2.01 GiB memory in use. Process 3663327 has 2.01 GiB memory in use. Process 3707546 has 3.01 GiB memory in use. Including non-PyTorch memory, this process has 3.81 GiB memory in use. Of the allocated memory 3.33 GiB is allocated by PyTorch, and 125.39 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

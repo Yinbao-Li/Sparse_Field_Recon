@@ -1,0 +1,29 @@
+source_nogeo s0 it1000 loss=0.03370 val={"clean": 0.15625939131356203, "drop 0.2": 0.21205618977546692} (240s)
+source_nogeo s0 it2000 loss=0.03770 val={"clean": 0.143770298992212, "drop 0.2": 0.20773245164981255} (479s)
+source_nogeo s0 it3000 loss=0.03621 val={"clean": 0.1365860587415787, "drop 0.2": 0.1963559896326982} (718s)
+source_nogeo s0 it4000 loss=0.03402 val={"clean": 0.12735256280463475, "drop 0.2": 0.1830431059575998} (956s)
+source_nogeo s0 it5000 loss=0.03165 val={"clean": 0.1335844239936425, "drop 0.2": 0.18548601521895483} (1119s)
+source_nogeo s0 it6000 loss=0.02916 val={"clean": 0.12485165077333267, "drop 0.2": 0.18343454083571067} (1342s)
+source_nogeo s0 it7000 loss=0.02736 val={"clean": 0.12383963482884261, "drop 0.2": 0.1825378548640471} (1564s)
+source_nogeo s0 it8000 loss=0.05014 val={"clean": 0.1188872754573822, "drop 0.2": 0.17809909195280993} (1787s)
+source_nogeo s0 it9000 loss=0.03337 val={"clean": 0.12742550255587468, "drop 0.2": 0.17663677366307148} (2009s)
+source_nogeo s0 it10000 loss=0.03711 val={"clean": 0.1166091558451836, "drop 0.2": 0.1747087539675144} (2232s)
+source_nogeo s0 it11000 loss=0.04275 val={"clean": 0.11748283098523433, "drop 0.2": 0.17530062020971224} (2455s)
+source_nogeo s0 it12000 loss=0.02436 val={"clean": 0.11492364036922272, "drop 0.2": 0.17350658129614133} (2678s)
+source_nogeo s0 it13000 loss=0.03195 val={"clean": 0.11403475171671464, "drop 0.2": 0.17267389151339346} (2901s)
+source_nogeo s0 it14000 loss=0.02909 val={"clean": 0.11403764383150981, "drop 0.2": 0.1724714126724463} (3124s)
+source_nogeo s0 it15000 loss=0.02250 val={"clean": 0.11406164401425765, "drop 0.2": 0.17239751509175852} (3347s)
+test Green source kriging (no network) clean {"mae_k": 1.2615, "max_k": 3.7743, "contour_disp_px": 10.1593, "band_violation_rate": 0.0, "interior_minima_per_field": 0.0}
+test PhysGeo-S_nogeo clean {"mae_k": 0.1116, "max_k": 0.8784, "contour_disp_px": 1.0565, "band_violation_rate": 0.0, "interior_minima_per_field": 0.0}
+test Green source kriging (no network) noise 0.5K {"mae_k": 5.0713, "max_k": 16.3006, "contour_disp_px": 29.9282, "band_violation_rate": 0.0, "interior_minima_per_field": 0.0}
+test PhysGeo-S_nogeo noise 0.5K {"mae_k": 0.305, "max_k": 1.8395, "contour_disp_px": 2.9646, "band_violation_rate": 0.0, "interior_minima_per_field": 0.0}
+test Green source kriging (no network) drop 0.2 {"mae_k": 1.1171, "max_k": 4.1206, "contour_disp_px": 9.0877, "band_violation_rate": 0.0, "interior_minima_per_field": 0.0}
+test PhysGeo-S_nogeo drop 0.2 {"mae_k": 0.1746, "max_k": 3.1906, "contour_disp_px": 1.5983, "band_violation_rate": 0.0, "interior_minima_per_field": 0.0}
+ood Green source kriging (no network) clean {"mae_k": 1.2316, "max_k": 4.1635, "contour_disp_px": 9.991, "band_violation_rate": 0.0, "interior_minima_per_field": 0.0}
+ood PhysGeo-S_nogeo clean {"mae_k": 0.1143, "max_k": 0.9275, "contour_disp_px": 1.0709, "band_violation_rate": 0.0, "interior_minima_per_field": 0.0}
+ood Green source kriging (no network) noise 0.5K {"mae_k": 5.1924, "max_k": 15.3808, "contour_disp_px": 30.2155, "band_violation_rate": 0.0, "interior_minima_per_field": 0.0}
+ood PhysGeo-S_nogeo noise 0.5K {"mae_k": 0.3098, "max_k": 2.1061, "contour_disp_px": 2.8603, "band_violation_rate": 0.0, "interior_minima_per_field": 0.0}
+ood Green source kriging (no network) drop 0.2 {"mae_k": 1.0776, "max_k": 6.151, "contour_disp_px": 8.7983, "band_violation_rate": 0.0, "interior_minima_per_field": 0.0}
+ood PhysGeo-S_nogeo drop 0.2 {"mae_k": 0.1777, "max_k": 4.4095, "contour_disp_px": 1.6186, "band_violation_rate": 0.0, "interior_minima_per_field": 0.0}
+scripts/tfrhss_source.py:218: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(OUT / f'source{tag}_s{seed}' / 'best.pt', map_location=dev)); model.eval()

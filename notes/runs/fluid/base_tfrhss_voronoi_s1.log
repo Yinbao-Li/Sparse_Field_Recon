@@ -1,0 +1,29 @@
+tfrhss voronoi s1 it1000 loss=0.30545 val=0.28577 (373s)
+tfrhss voronoi s1 it2000 loss=0.44631 val=0.33556 (743s)
+tfrhss voronoi s1 it3000 loss=0.06657 val=0.09249 (987s)
+tfrhss voronoi s1 it4000 loss=0.06503 val=0.07278 (1230s)
+tfrhss voronoi s1 it5000 loss=0.14512 val=0.05834 (1518s)
+tfrhss voronoi s1 it6000 loss=0.16748 val=0.12451 (1806s)
+tfrhss voronoi s1 it7000 loss=0.08443 val=0.06628 (2094s)
+tfrhss voronoi s1 it8000 loss=0.08062 val=0.05388 (2261s)
+tfrhss voronoi s1 it9000 loss=0.09426 val=0.05547 (2404s)
+tfrhss voronoi s1 it10000 loss=0.07341 val=0.03865 (2547s)
+tfrhss voronoi s1 it11000 loss=0.04394 val=0.03780 (2690s)
+tfrhss voronoi s1 it12000 loss=0.05674 val=0.02507 (2833s)
+tfrhss voronoi s1 it13000 loss=0.04480 val=0.02437 (2976s)
+tfrhss voronoi s1 it14000 loss=0.05989 val=0.02287 (3119s)
+tfrhss voronoi s1 it15000 loss=0.07119 val=0.02250 (3262s)
+tfrhss voronoi test clean {"mae": 0.23359, "contour_disp_px": 1.858513, "band_violation_rate": 0.246875, "interior_minima_per_field": 159.229996}
+tfrhss voronoi test noise 0.0125 {"mae": 0.281733, "contour_disp_px": 2.459313, "band_violation_rate": 0.2425, "interior_minima_per_field": 159.235001}
+tfrhss voronoi test noise 0.025 {"mae": 0.382831, "contour_disp_px": 3.53157, "band_violation_rate": 0.256875, "interior_minima_per_field": 158.604996}
+tfrhss voronoi test drop 0.2 {"mae": 0.647997, "contour_disp_px": 4.163572, "band_violation_rate": 0.255, "interior_minima_per_field": 246.529999}
+tfrhss voronoi test drop 0.3 {"mae": 0.887948, "contour_disp_px": 5.496623, "band_violation_rate": 0.255, "interior_minima_per_field": 281.88501}
+tfrhss voronoi test region 0.2 {"mae": 0.923012, "contour_disp_px": 5.744884, "band_violation_rate": 0.280625, "interior_minima_per_field": 221.085007}
+tfrhss voronoi ood clean {"mae": 0.727804, "contour_disp_px": 3.568564, "band_violation_rate": 0.36625, "interior_minima_per_field": 150.595001}
+tfrhss voronoi ood noise 0.0125 {"mae": 0.755909, "contour_disp_px": 3.918777, "band_violation_rate": 0.365, "interior_minima_per_field": 151.389999}
+tfrhss voronoi ood noise 0.025 {"mae": 0.825144, "contour_disp_px": 4.684557, "band_violation_rate": 0.375625, "interior_minima_per_field": 152.910004}
+tfrhss voronoi ood drop 0.2 {"mae": 1.207233, "contour_disp_px": 6.11023, "band_violation_rate": 0.331875, "interior_minima_per_field": 185.619995}
+tfrhss voronoi ood drop 0.3 {"mae": 1.511662, "contour_disp_px": 7.713917, "band_violation_rate": 0.31625, "interior_minima_per_field": 207.199997}
+tfrhss voronoi ood region 0.2 {"mae": 1.498694, "contour_disp_px": 7.46391, "band_violation_rate": 0.351875, "interior_minima_per_field": 178.574997}
+scripts/baselines_sparse.py:170: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  m.load_state_dict(torch.load(P.RUNS / task / f'base_{model}_s{seed}' / 'best.pt', map_location=dev)); m.eval()

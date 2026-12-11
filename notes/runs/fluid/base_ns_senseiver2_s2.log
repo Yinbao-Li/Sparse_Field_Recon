@@ -1,0 +1,42 @@
+ns senseiver2 s2 it1000 loss=0.43737 val=0.37129 (73s)
+ns senseiver2 s2 it2000 loss=0.23939 val=0.25414 (145s)
+ns senseiver2 s2 it3000 loss=0.23349 val=0.22104 (202s)
+ns senseiver2 s2 it4000 loss=0.22311 val=0.20912 (247s)
+ns senseiver2 s2 it5000 loss=0.20722 val=0.20237 (306s)
+ns senseiver2 s2 it6000 loss=0.22110 val=0.18939 (378s)
+ns senseiver2 s2 it7000 loss=0.19504 val=0.19292 (450s)
+ns senseiver2 s2 it8000 loss=0.16630 val=0.18060 (522s)
+ns senseiver2 s2 it9000 loss=0.18139 val=0.17847 (594s)
+ns senseiver2 s2 it10000 loss=0.18812 val=0.17543 (665s)
+ns senseiver2 s2 it11000 loss=0.14133 val=0.17268 (737s)
+ns senseiver2 s2 it12000 loss=0.18428 val=0.16756 (809s)
+ns senseiver2 s2 it13000 loss=0.16674 val=0.16446 (881s)
+ns senseiver2 s2 it14000 loss=0.14309 val=0.16166 (952s)
+ns senseiver2 s2 it15000 loss=0.18104 val=0.15883 (1024s)
+ns senseiver2 s2 it16000 loss=0.16706 val=0.15885 (1096s)
+ns senseiver2 s2 it17000 loss=0.16486 val=0.15744 (1168s)
+ns senseiver2 s2 it18000 loss=0.16201 val=0.15532 (1241s)
+ns senseiver2 s2 it19000 loss=0.17250 val=0.15459 (1313s)
+ns senseiver2 s2 it20000 loss=0.13574 val=0.15306 (1385s)
+ns senseiver2 s2 it21000 loss=0.18350 val=0.15324 (1456s)
+ns senseiver2 s2 it22000 loss=0.14460 val=0.15204 (1528s)
+ns senseiver2 s2 it23000 loss=0.14671 val=0.15109 (1600s)
+ns senseiver2 s2 it24000 loss=0.15421 val=0.15058 (1672s)
+ns senseiver2 s2 it25000 loss=0.12154 val=0.14978 (1744s)
+ns senseiver2 s2 it26000 loss=0.12059 val=0.14888 (1815s)
+ns senseiver2 s2 it27000 loss=0.12333 val=0.14877 (1887s)
+ns senseiver2 s2 it28000 loss=0.12188 val=0.14863 (1959s)
+ns senseiver2 s2 it29000 loss=0.12457 val=0.14845 (2030s)
+ns senseiver2 s2 it30000 loss=0.15083 val=0.14840 (2102s)
+ns senseiver2 test clean {"mae": 0.209199, "contour_disp_px": 2.885725, "mean_over_std": 0.007856}
+ns senseiver2 test noise 0.05 {"mae": 0.211057, "contour_disp_px": 2.912604, "mean_over_std": 0.007839}
+ns senseiver2 test noise 0.1 {"mae": 0.216623, "contour_disp_px": 2.986888, "mean_over_std": 0.008067}
+ns senseiver2 test drop 0.2 {"mae": 0.23125, "contour_disp_px": 3.174807, "mean_over_std": 0.010194}
+ns senseiver2 test drop 0.3 {"mae": 0.246784, "contour_disp_px": 3.345534, "mean_over_std": 0.010638}
+ns senseiver2 test region 0.2 {"mae": 0.246174, "contour_disp_px": 3.339184, "mean_over_std": 0.01151}
+<python-env>/lib/python3.8/site-packages/torch/nn/modules/transformer.py:307: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(f"enable_nested_tensor is True, but self.use_nested_tensor is False because {why_not_sparsity_fast_path}")
+<python-env>/lib/python3.8/site-packages/torch/nn/modules/transformer.py:307: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(f"enable_nested_tensor is True, but self.use_nested_tensor is False because {why_not_sparsity_fast_path}")
+scripts/baselines_sparse.py:179: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  m.load_state_dict(torch.load(P.RUNS / task / f'base_{model}_s{seed}' / 'best.pt', map_location=dev)); m.eval()

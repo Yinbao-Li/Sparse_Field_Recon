@@ -1,0 +1,56 @@
+Traceback (most recent call last):
+  File "scripts/fundps_baseline.py", line 219, in <module>
+    {'train': lambda: train(a.seed, a.iters, a.bs, a.lr, dev), 'tune': lambda: tune(a.seed, dev, a.steps),
+  File "scripts/fundps_baseline.py", line 219, in <lambda>
+    {'train': lambda: train(a.seed, a.iters, a.bs, a.lr, dev), 'tune': lambda: tune(a.seed, dev, a.steps),
+  File "scripts/fundps_baseline.py", line 79, in train
+    loss = loss_fn(net, x).mean()
+  File "ext/FunDPS/training/loss.py", line 120, in __call__
+    D_yn = net(y + n, sigma, labels, augment_labels=augment_labels)
+  File "<python-env>/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1553, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "<python-env>/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1562, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "ext/FunDPS/training/networks.py", line 733, in forward
+    F_x = self.model((c_in * x).to(dtype), c_noise.flatten(), class_labels=class_labels, **model_kwargs)
+  File "<python-env>/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1553, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "<python-env>/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1562, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "ext/FunDPS/training/networks.py", line 1032, in forward
+    x = block(x, emb)
+  File "<python-env>/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1553, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "<python-env>/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1562, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "ext/FunDPS/training/networks.py", line 831, in forward
+    x = self.conv0(silu(self.norm0(x)))
+  File "<python-env>/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1553, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "<python-env>/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1562, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "ext/pylib/neuralop/layers/spectral_convolution.py", line 486, in forward
+    out_fft[slices_x] = self._contract(x[slices_x], weight, separable=self.separable)
+  File "ext/pylib/neuralop/layers/spectral_convolution.py", line 101, in _contract_tucker
+    return tl.einsum(eq, x, tucker_weight.core, *tucker_weight.factors)
+  File "<python-env>/lib/python3.8/site-packages/tensorly/backend/__init__.py", line 202, in wrapped_backend_method
+    return getattr(
+  File "<python-env>/lib/python3.8/site-packages/tensorly/plugins.py", line 77, in cached_einsum
+    return expression(*args)
+  File "<python-env>/lib/python3.8/site-packages/opt_einsum/contract.py", line 895, in __call__
+    return self._contract(ops, out=out, backend=backend, evaluate_constants=evaluate_constants)
+  File "<python-env>/lib/python3.8/site-packages/opt_einsum/contract.py", line 816, in _contract
+    return _core_contract(
+  File "<python-env>/lib/python3.8/site-packages/opt_einsum/contract.py", line 702, in _core_contract
+    new_view = _einsum(einsum_str, *tmp_operands, backend=backend, out=out_kwarg, **kwargs)
+  File "<python-env>/lib/python3.8/site-packages/opt_einsum/sharing.py", line 164, in cached_einsum
+    return einsum(*args, **kwargs)
+  File "<python-env>/lib/python3.8/site-packages/opt_einsum/contract.py", line 451, in _einsum
+    return fn(einsum_str, *operands, **kwargs)
+  File "<python-env>/lib/python3.8/site-packages/opt_einsum/backends/torch.py", line 48, in einsum
+    return torch.einsum(equation, operands)
+  File "<python-env>/lib/python3.8/site-packages/torch/functional.py", line 381, in einsum
+    return einsum(equation, *_operands)
+  File "<python-env>/lib/python3.8/site-packages/torch/functional.py", line 386, in einsum
+    return _VF.einsum(equation, operands)  # type: ignore[attr-defined]
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 20.00 MiB. GPU 0 has a total capacity of 11.62 GiB of which 43.88 MiB is free. Process 3783706 has 3.08 GiB memory in use. Including non-PyTorch memory, this process has 7.77 GiB memory in use. Of the allocated memory 7.30 GiB is allocated by PyTorch, and 132.10 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

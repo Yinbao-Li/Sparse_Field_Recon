@@ -1,0 +1,55 @@
+adjoint eval: best val 0.0001898713453556411 -> using 100 steps, lr 0.3 lam 0.0
+test Ensemble OI (aware) clean {"mae": 0.000194, "contour_disp_px": 0.83125, "interior_minima_per_field": 0.01}
+test Adjoint descent (100 steps, tuned) clean {"mae": 0.000168, "contour_disp_px": 0.735371, "interior_minima_per_field": 0.0}
+test Adjoint descent (3 steps) clean {"mae": 0.000272, "contour_disp_px": 1.239109, "interior_minima_per_field": 0.0}
+test Ensemble OI (aware) noise 0.01 {"mae": 0.000205, "contour_disp_px": 0.887601, "interior_minima_per_field": 0.0}
+test Adjoint descent (100 steps, tuned) noise 0.01 {"mae": 0.000178, "contour_disp_px": 0.781868, "interior_minima_per_field": 0.0}
+test Adjoint descent (3 steps) noise 0.01 {"mae": 0.000277, "contour_disp_px": 1.258841, "interior_minima_per_field": 0.0}
+test Ensemble OI (aware) noise 0.03 {"mae": 0.000257, "contour_disp_px": 1.138169, "interior_minima_per_field": 0.0}
+test Adjoint descent (100 steps, tuned) noise 0.03 {"mae": 0.000232, "contour_disp_px": 1.034018, "interior_minima_per_field": 0.0}
+test Adjoint descent (3 steps) noise 0.03 {"mae": 0.000306, "contour_disp_px": 1.382508, "interior_minima_per_field": 0.0}
+test Ensemble OI (aware) drop 0.2 {"mae": 0.000236, "contour_disp_px": 1.034805, "interior_minima_per_field": 0.0}
+test Adjoint descent (100 steps, tuned) drop 0.2 {"mae": 0.000206, "contour_disp_px": 0.917596, "interior_minima_per_field": 0.0}
+test Adjoint descent (3 steps) drop 0.2 {"mae": 0.000301, "contour_disp_px": 1.386156, "interior_minima_per_field": 0.0}
+test Ensemble OI (aware) drop 0.3 {"mae": 0.000262, "contour_disp_px": 1.156786, "interior_minima_per_field": 0.0}
+test Adjoint descent (100 steps, tuned) drop 0.3 {"mae": 0.00023, "contour_disp_px": 1.025479, "interior_minima_per_field": 0.0}
+test Adjoint descent (3 steps) drop 0.3 {"mae": 0.000318, "contour_disp_px": 1.473989, "interior_minima_per_field": 0.0}
+test Ensemble OI (aware) region 0.2 {"mae": 0.000258, "contour_disp_px": 1.143354, "interior_minima_per_field": 0.005}
+test Adjoint descent (100 steps, tuned) region 0.2 {"mae": 0.000228, "contour_disp_px": 1.024746, "interior_minima_per_field": 0.0}
+test Adjoint descent (3 steps) region 0.2 {"mae": 0.000329, "contour_disp_px": 1.519589, "interior_minima_per_field": 0.0}
+ood_forcing Ensemble OI (aware) clean {"mae": 0.000249, "contour_disp_px": 0.788041, "interior_minima_per_field": 0.0}
+ood_forcing Adjoint descent (100 steps, tuned) clean {"mae": 0.000221, "contour_disp_px": 0.695168, "interior_minima_per_field": 0.0}
+ood_forcing Adjoint descent (3 steps) clean {"mae": 0.000351, "contour_disp_px": 1.115316, "interior_minima_per_field": 0.0}
+ood_forcing Ensemble OI (aware) noise 0.01 {"mae": 0.000257, "contour_disp_px": 0.818295, "interior_minima_per_field": 0.005}
+ood_forcing Adjoint descent (100 steps, tuned) noise 0.01 {"mae": 0.000229, "contour_disp_px": 0.723573, "interior_minima_per_field": 0.0}
+ood_forcing Adjoint descent (3 steps) noise 0.01 {"mae": 0.000355, "contour_disp_px": 1.126401, "interior_minima_per_field": 0.0}
+ood_forcing Ensemble OI (aware) noise 0.03 {"mae": 0.000304, "contour_disp_px": 0.974989, "interior_minima_per_field": 0.0}
+ood_forcing Adjoint descent (100 steps, tuned) noise 0.03 {"mae": 0.000275, "contour_disp_px": 0.879614, "interior_minima_per_field": 0.0}
+ood_forcing Adjoint descent (3 steps) noise 0.03 {"mae": 0.000378, "contour_disp_px": 1.203243, "interior_minima_per_field": 0.0}
+ood_forcing Ensemble OI (aware) drop 0.2 {"mae": 0.000306, "contour_disp_px": 0.9687, "interior_minima_per_field": 0.01}
+ood_forcing Adjoint descent (100 steps, tuned) drop 0.2 {"mae": 0.000272, "contour_disp_px": 0.862654, "interior_minima_per_field": 0.0}
+ood_forcing Adjoint descent (3 steps) drop 0.2 {"mae": 0.000386, "contour_disp_px": 1.239987, "interior_minima_per_field": 0.0}
+ood_forcing Ensemble OI (aware) drop 0.3 {"mae": 0.000339, "contour_disp_px": 1.074896, "interior_minima_per_field": 0.01}
+ood_forcing Adjoint descent (100 steps, tuned) drop 0.3 {"mae": 0.000302, "contour_disp_px": 0.959704, "interior_minima_per_field": 0.0}
+ood_forcing Adjoint descent (3 steps) drop 0.3 {"mae": 0.000406, "contour_disp_px": 1.304973, "interior_minima_per_field": 0.0}
+ood_forcing Ensemble OI (aware) region 0.2 {"mae": 0.000322, "contour_disp_px": 1.023527, "interior_minima_per_field": 0.0}
+ood_forcing Adjoint descent (100 steps, tuned) region 0.2 {"mae": 0.000286, "contour_disp_px": 0.907677, "interior_minima_per_field": 0.0}
+ood_forcing Adjoint descent (3 steps) region 0.2 {"mae": 0.000411, "contour_disp_px": 1.322323, "interior_minima_per_field": 0.0}
+ood_bc Ensemble OI (aware) clean {"mae": 0.000198, "contour_disp_px": 0.815752, "interior_minima_per_field": 0.015}
+ood_bc Adjoint descent (100 steps, tuned) clean {"mae": 0.000174, "contour_disp_px": 0.736844, "interior_minima_per_field": 0.0}
+ood_bc Adjoint descent (3 steps) clean {"mae": 0.000268, "contour_disp_px": 1.182513, "interior_minima_per_field": 0.0}
+ood_bc Ensemble OI (aware) noise 0.01 {"mae": 0.00021, "contour_disp_px": 0.874069, "interior_minima_per_field": 0.015}
+ood_bc Adjoint descent (100 steps, tuned) noise 0.01 {"mae": 0.000185, "contour_disp_px": 0.787928, "interior_minima_per_field": 0.0}
+ood_bc Adjoint descent (3 steps) noise 0.01 {"mae": 0.000273, "contour_disp_px": 1.20148, "interior_minima_per_field": 0.0}
+ood_bc Ensemble OI (aware) noise 0.03 {"mae": 0.000265, "contour_disp_px": 1.137441, "interior_minima_per_field": 0.015}
+ood_bc Adjoint descent (100 steps, tuned) noise 0.03 {"mae": 0.000239, "contour_disp_px": 1.039886, "interior_minima_per_field": 0.0}
+ood_bc Adjoint descent (3 steps) noise 0.03 {"mae": 0.000305, "contour_disp_px": 1.338665, "interior_minima_per_field": 0.0}
+ood_bc Ensemble OI (aware) drop 0.2 {"mae": 0.000244, "contour_disp_px": 1.032906, "interior_minima_per_field": 0.01}
+ood_bc Adjoint descent (100 steps, tuned) drop 0.2 {"mae": 0.000216, "contour_disp_px": 0.927923, "interior_minima_per_field": 0.0}
+ood_bc Adjoint descent (3 steps) drop 0.2 {"mae": 0.000301, "contour_disp_px": 1.33986, "interior_minima_per_field": 0.0}
+ood_bc Ensemble OI (aware) drop 0.3 {"mae": 0.000275, "contour_disp_px": 1.17515, "interior_minima_per_field": 0.0}
+ood_bc Adjoint descent (100 steps, tuned) drop 0.3 {"mae": 0.000244, "contour_disp_px": 1.062534, "interior_minima_per_field": 0.0}
+ood_bc Adjoint descent (3 steps) drop 0.3 {"mae": 0.000326, "contour_disp_px": 1.465378, "interior_minima_per_field": 0.0}
+ood_bc Ensemble OI (aware) region 0.2 {"mae": 0.000261, "contour_disp_px": 1.120695, "interior_minima_per_field": 0.015}
+ood_bc Adjoint descent (100 steps, tuned) region 0.2 {"mae": 0.000229, "contour_disp_px": 0.997602, "interior_minima_per_field": 0.0}
+ood_bc Adjoint descent (3 steps) region 0.2 {"mae": 0.000317, "contour_disp_px": 1.419246, "interior_minima_per_field": 0.0}

@@ -1,0 +1,27 @@
+ns senseiver s1 it1000 loss=0.27024 val=0.49971 (106s)
+ns senseiver s1 it2000 loss=0.24326 val=0.39368 (211s)
+ns senseiver s1 it3000 loss=0.20288 val=0.34921 (316s)
+ns senseiver s1 it4000 loss=0.17747 val=0.31189 (418s)
+ns senseiver s1 it5000 loss=0.16792 val=0.28773 (508s)
+ns senseiver s1 it6000 loss=0.17266 val=0.27339 (589s)
+ns senseiver s1 it7000 loss=0.14765 val=0.25690 (696s)
+ns senseiver s1 it8000 loss=0.15003 val=0.23966 (815s)
+ns senseiver s1 it9000 loss=0.13306 val=0.22941 (931s)
+ns senseiver s1 it10000 loss=0.13783 val=0.21835 (1046s)
+ns senseiver s1 it11000 loss=0.15219 val=0.21714 (1156s)
+ns senseiver s1 it12000 loss=0.12197 val=0.21271 (1268s)
+ns senseiver s1 it13000 loss=0.13965 val=0.21134 (1386s)
+ns senseiver s1 it14000 loss=0.12100 val=0.21039 (1504s)
+ns senseiver s1 it15000 loss=0.12534 val=0.21014 (1622s)
+ns senseiver test clean {"mae": 0.299296, "contour_disp_px": 4.697902, "mean_over_std": 0.035483}
+ns senseiver test noise 0.05 {"mae": 0.299505, "contour_disp_px": 4.704372, "mean_over_std": 0.035507}
+ns senseiver test noise 0.1 {"mae": 0.301478, "contour_disp_px": 4.696823, "mean_over_std": 0.035659}
+ns senseiver test drop 0.2 {"mae": 0.314381, "contour_disp_px": 4.921478, "mean_over_std": 0.036313}
+ns senseiver test drop 0.3 {"mae": 0.324656, "contour_disp_px": 5.120157, "mean_over_std": 0.03654}
+ns senseiver test region 0.2 {"mae": 0.332414, "contour_disp_px": 5.31523, "mean_over_std": 0.036563}
+<python-env>/lib/python3.8/site-packages/torch/nn/modules/transformer.py:307: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(f"enable_nested_tensor is True, but self.use_nested_tensor is False because {why_not_sparsity_fast_path}")
+<python-env>/lib/python3.8/site-packages/torch/nn/modules/transformer.py:307: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(f"enable_nested_tensor is True, but self.use_nested_tensor is False because {why_not_sparsity_fast_path}")
+scripts/baselines_sparse.py:170: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  m.load_state_dict(torch.load(P.RUNS / task / f'base_{model}_s{seed}' / 'best.pt', map_location=dev)); m.eval()

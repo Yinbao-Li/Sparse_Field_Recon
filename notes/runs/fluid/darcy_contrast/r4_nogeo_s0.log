@@ -1,0 +1,40 @@
+source_nogeo_bayes s0 it500 loss=0.03786 val={"clean": 0.018891379609704016, "drop 0.2": 0.02303832285106182} (447s)
+source_nogeo_bayes s0 it1000 loss=0.03369 val={"clean": 0.017899747751653195, "drop 0.2": 0.0221058014780283} (894s)
+source_nogeo_bayes s0 it1500 loss=0.02903 val={"clean": 0.01798599138855934, "drop 0.2": 0.022076457180082797} (1329s)
+source_nogeo_bayes s0 it2000 loss=0.03160 val={"clean": 0.017282352410256864, "drop 0.2": 0.021522680670022963} (1765s)
+source_nogeo_bayes s0 it2500 loss=0.03288 val={"clean": 0.017311546579003335, "drop 0.2": 0.02147459927946329} (2200s)
+source_nogeo_bayes s0 it3000 loss=0.03173 val={"clean": 0.016979004815220834, "drop 0.2": 0.02131605166941881} (2633s)
+source_nogeo_bayes s0 it3500 loss=0.03451 val={"clean": 0.016629499010741712, "drop 0.2": 0.020848000422120094} (3051s)
+source_nogeo_bayes s0 it4000 loss=0.03409 val={"clean": 0.016564577259123324, "drop 0.2": 0.020786177925765516} (3479s)
+test PhysGeo-S_nogeo_bayes clean {"mae": 0.000165, "contour_disp_px": 0.716609, "interior_minima_per_field": 0.0}
+test Ensemble OI (aware) clean {"mae": 0.000194, "contour_disp_px": 0.831248, "interior_minima_per_field": 0.01}
+test PhysGeo-S_nogeo_bayes noise 0.01 {"mae": 0.000171, "contour_disp_px": 0.752512, "interior_minima_per_field": 0.0}
+test Ensemble OI (aware) noise 0.01 {"mae": 0.000205, "contour_disp_px": 0.887601, "interior_minima_per_field": 0.0}
+test PhysGeo-S_nogeo_bayes noise 0.03 {"mae": 0.000216, "contour_disp_px": 0.961042, "interior_minima_per_field": 0.0}
+test Ensemble OI (aware) noise 0.03 {"mae": 0.000257, "contour_disp_px": 1.138171, "interior_minima_per_field": 0.0}
+test PhysGeo-S_nogeo_bayes drop 0.2 {"mae": 0.000202, "contour_disp_px": 0.893949, "interior_minima_per_field": 0.0}
+test Ensemble OI (aware) drop 0.2 {"mae": 0.000236, "contour_disp_px": 1.034803, "interior_minima_per_field": 0.0}
+test PhysGeo-S_nogeo_bayes drop 0.3 {"mae": 0.000226, "contour_disp_px": 1.002031, "interior_minima_per_field": 0.0}
+test Ensemble OI (aware) drop 0.3 {"mae": 0.000262, "contour_disp_px": 1.156786, "interior_minima_per_field": 0.0}
+test PhysGeo-S_nogeo_bayes region 0.2 {"mae": 0.000224, "contour_disp_px": 0.996861, "interior_minima_per_field": 0.0}
+test Ensemble OI (aware) region 0.2 {"mae": 0.000258, "contour_disp_px": 1.143354, "interior_minima_per_field": 0.005}
+ood_bc PhysGeo-S_nogeo_bayes clean {"mae": 0.000168, "contour_disp_px": 0.719687, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S_nogeo_bayes | told f=1, g=0 (wrong if OOD) clean {"mae": 0.000707, "contour_disp_px": 3.355485, "interior_minima_per_field": 0.0}
+ood_bc Ensemble OI (aware) clean {"mae": 0.000194, "contour_disp_px": 0.806575, "interior_minima_per_field": 0.01}
+ood_bc PhysGeo-S_nogeo_bayes noise 0.01 {"mae": 0.000176, "contour_disp_px": 0.756802, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S_nogeo_bayes | told f=1, g=0 (wrong if OOD) noise 0.01 {"mae": 0.000711, "contour_disp_px": 3.368707, "interior_minima_per_field": 0.0}
+ood_bc Ensemble OI (aware) noise 0.01 {"mae": 0.000206, "contour_disp_px": 0.86371, "interior_minima_per_field": 0.02}
+ood_bc PhysGeo-S_nogeo_bayes noise 0.03 {"mae": 0.00022, "contour_disp_px": 0.966063, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S_nogeo_bayes | told f=1, g=0 (wrong if OOD) noise 0.03 {"mae": 0.000735, "contour_disp_px": 3.489924, "interior_minima_per_field": 0.0}
+ood_bc Ensemble OI (aware) noise 0.03 {"mae": 0.00026, "contour_disp_px": 1.126654, "interior_minima_per_field": 0.01}
+ood_bc PhysGeo-S_nogeo_bayes drop 0.2 {"mae": 0.000209, "contour_disp_px": 0.907834, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S_nogeo_bayes | told f=1, g=0 (wrong if OOD) drop 0.2 {"mae": 0.000746, "contour_disp_px": 3.543702, "interior_minima_per_field": 0.0}
+ood_bc Ensemble OI (aware) drop 0.2 {"mae": 0.000239, "contour_disp_px": 1.018, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S_nogeo_bayes drop 0.3 {"mae": 0.000234, "contour_disp_px": 1.024063, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S_nogeo_bayes | told f=1, g=0 (wrong if OOD) drop 0.3 {"mae": 0.000774, "contour_disp_px": 3.655841, "interior_minima_per_field": 0.0}
+ood_bc Ensemble OI (aware) drop 0.3 {"mae": 0.000267, "contour_disp_px": 1.144706, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S_nogeo_bayes region 0.2 {"mae": 0.000224, "contour_disp_px": 0.97184, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S_nogeo_bayes | told f=1, g=0 (wrong if OOD) region 0.2 {"mae": 0.000778, "contour_disp_px": 3.660545, "interior_minima_per_field": 0.0}
+ood_bc Ensemble OI (aware) region 0.2 {"mae": 0.000261, "contour_disp_px": 1.122949, "interior_minima_per_field": 0.0}
+scripts/darcy_source.py:222: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(OUT / f'source{tag}_s{seed}' / 'best.pt', map_location=dev)); model.eval()

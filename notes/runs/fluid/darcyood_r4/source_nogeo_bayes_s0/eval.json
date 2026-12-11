@@ -1,0 +1,166 @@
+{
+  "test": {
+    "PhysGeo-S_nogeo_bayes": {
+      "clean": {
+        "mae": 0.00016450938517320875,
+        "contour_disp_px": 0.7166093140714239,
+        "interior_minima_per_field": 0.0
+      },
+      "noise 0.01": {
+        "mae": 0.00017148131310470608,
+        "contour_disp_px": 0.7525124450654557,
+        "interior_minima_per_field": 0.0
+      },
+      "noise 0.03": {
+        "mae": 0.00021612322746368938,
+        "contour_disp_px": 0.9610420216181597,
+        "interior_minima_per_field": 0.0
+      },
+      "drop 0.2": {
+        "mae": 0.00020246451406206764,
+        "contour_disp_px": 0.8939486918268136,
+        "interior_minima_per_field": 0.0
+      },
+      "drop 0.3": {
+        "mae": 0.00022626656759802008,
+        "contour_disp_px": 1.0020312041434598,
+        "interior_minima_per_field": 0.0
+      },
+      "region 0.2": {
+        "mae": 0.00022397715012727402,
+        "contour_disp_px": 0.9968607275371588,
+        "interior_minima_per_field": 0.0
+      }
+    },
+    "Ensemble OI (aware)": {
+      "clean": {
+        "mae": 0.00019376445560328182,
+        "contour_disp_px": 0.8312484649767796,
+        "interior_minima_per_field": 0.009999999776482582
+      },
+      "noise 0.01": {
+        "mae": 0.00020509391282849728,
+        "contour_disp_px": 0.8876008568869804,
+        "interior_minima_per_field": 0.0
+      },
+      "noise 0.03": {
+        "mae": 0.0002568441901596402,
+        "contour_disp_px": 1.1381707255670386,
+        "interior_minima_per_field": 0.0
+      },
+      "drop 0.2": {
+        "mae": 0.00023605193562779408,
+        "contour_disp_px": 1.0348032483049947,
+        "interior_minima_per_field": 0.0
+      },
+      "drop 0.3": {
+        "mae": 0.0002619099298589099,
+        "contour_disp_px": 1.1567864807819483,
+        "interior_minima_per_field": 0.0
+      },
+      "region 0.2": {
+        "mae": 0.00025807463872966726,
+        "contour_disp_px": 1.1433544217682017,
+        "interior_minima_per_field": 0.004999999888241291
+      }
+    }
+  },
+  "ood_bc": {
+    "PhysGeo-S_nogeo_bayes": {
+      "clean": {
+        "mae": 0.00016791831602010473,
+        "contour_disp_px": 0.7196868733549883,
+        "interior_minima_per_field": 0.0
+      },
+      "noise 0.01": {
+        "mae": 0.00017568776995097635,
+        "contour_disp_px": 0.7568018793163055,
+        "interior_minima_per_field": 0.0
+      },
+      "noise 0.03": {
+        "mae": 0.00021970592856474926,
+        "contour_disp_px": 0.9660625814181564,
+        "interior_minima_per_field": 0.0
+      },
+      "drop 0.2": {
+        "mae": 0.0002087965298173218,
+        "contour_disp_px": 0.907833696759649,
+        "interior_minima_per_field": 0.0
+      },
+      "drop 0.3": {
+        "mae": 0.00023416068931902227,
+        "contour_disp_px": 1.0240629085548243,
+        "interior_minima_per_field": 0.0
+      },
+      "region 0.2": {
+        "mae": 0.00022376928428101623,
+        "contour_disp_px": 0.9718403490693721,
+        "interior_minima_per_field": 0.0
+      }
+    },
+    "PhysGeo-S_nogeo_bayes | told f=1, g=0 (wrong if OOD)": {
+      "clean": {
+        "mae": 0.0007067954671346823,
+        "contour_disp_px": 3.355484799379036,
+        "interior_minima_per_field": 0.0
+      },
+      "noise 0.01": {
+        "mae": 0.0007110229219185462,
+        "contour_disp_px": 3.3687066149256193,
+        "interior_minima_per_field": 0.0
+      },
+      "noise 0.03": {
+        "mae": 0.0007354070002661079,
+        "contour_disp_px": 3.4899238424332037,
+        "interior_minima_per_field": 0.0
+      },
+      "drop 0.2": {
+        "mae": 0.0007460816973865235,
+        "contour_disp_px": 3.543702039972164,
+        "interior_minima_per_field": 0.0
+      },
+      "drop 0.3": {
+        "mae": 0.0007740429032031307,
+        "contour_disp_px": 3.6558414273243214,
+        "interior_minima_per_field": 0.0
+      },
+      "region 0.2": {
+        "mae": 0.0007780885061579757,
+        "contour_disp_px": 3.6605447152692414,
+        "interior_minima_per_field": 0.0
+      }
+    },
+    "Ensemble OI (aware)": {
+      "clean": {
+        "mae": 0.0001940540424813578,
+        "contour_disp_px": 0.8065745525027713,
+        "interior_minima_per_field": 0.009999999776482582
+      },
+      "noise 0.01": {
+        "mae": 0.00020597081740545518,
+        "contour_disp_px": 0.8637097779638124,
+        "interior_minima_per_field": 0.019999999552965164
+      },
+      "noise 0.03": {
+        "mae": 0.0002595811727392148,
+        "contour_disp_px": 1.1266542687788645,
+        "interior_minima_per_field": 0.009999999776482582
+      },
+      "drop 0.2": {
+        "mae": 0.0002392374000798186,
+        "contour_disp_px": 1.0179998737751557,
+        "interior_minima_per_field": 0.0
+      },
+      "drop 0.3": {
+        "mae": 0.0002670475282402941,
+        "contour_disp_px": 1.1447060559704632,
+        "interior_minima_per_field": 0.0
+      },
+      "region 0.2": {
+        "mae": 0.00026106857740222053,
+        "contour_disp_px": 1.1229494819902812,
+        "interior_minima_per_field": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "sigma 0.0 | prior through G_top | test top": 0.09443491697311401,
+  "sigma 0.0 | prior through G_top | test left": 1.5838052034378052,
+  "sigma 0.0 | prior through G_left | test top": 1.5581332445144653,
+  "sigma 0.0 | prior through G_left | test left": 0.0945371612906456,
+  "sigma 0.5 | prior through G_top | test top": 0.29356032609939575,
+  "sigma 0.5 | prior through G_top | test left": 1.8045166730880737,
+  "sigma 0.5 | prior through G_left | test top": 1.7838139533996582,
+  "sigma 0.5 | prior through G_left | test left": 0.29131031036376953
+}

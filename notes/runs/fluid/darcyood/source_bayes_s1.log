@@ -1,0 +1,52 @@
+source_bayes s1 it500 loss=0.03350 val={"clean": 0.02058211136609316, "drop 0.2": 0.024998060055077077} (775s)
+source_bayes s1 it1000 loss=0.03256 val={"clean": 0.018574465066194534, "drop 0.2": 0.02292078174650669} (1543s)
+source_bayes s1 it1500 loss=0.03110 val={"clean": 0.01779849883168936, "drop 0.2": 0.022086088359355927} (2314s)
+source_bayes s1 it2000 loss=0.04007 val={"clean": 0.017259238101541997, "drop 0.2": 0.02149672508239746} (3086s)
+source_bayes s1 it2500 loss=0.03470 val={"clean": 0.01690778825432062, "drop 0.2": 0.02130042128264904} (3863s)
+source_bayes s1 it3000 loss=0.03046 val={"clean": 0.01717330515384674, "drop 0.2": 0.0215627983212471} (4604s)
+source_bayes s1 it3500 loss=0.03232 val={"clean": 0.017083179019391537, "drop 0.2": 0.021352152712643145} (5356s)
+source_bayes s1 it4000 loss=0.03534 val={"clean": 0.017133249901235104, "drop 0.2": 0.021364077925682068} (6120s)
+source_bayes s1 it4500 loss=0.03073 val={"clean": 0.016538294591009618, "drop 0.2": 0.020809455215930937} (6830s)
+source_bayes s1 it5000 loss=0.02835 val={"clean": 0.01661253795027733, "drop 0.2": 0.020783391036093234} (7575s)
+source_bayes s1 it5500 loss=0.03118 val={"clean": 0.016615563072264194, "drop 0.2": 0.020988710038363934} (8327s)
+source_bayes s1 it6000 loss=0.02823 val={"clean": 0.016208783350884916, "drop 0.2": 0.020677677541971206} (9105s)
+source_bayes s1 it6500 loss=0.02971 val={"clean": 0.01607649205252528, "drop 0.2": 0.020398671552538872} (9883s)
+source_bayes s1 it7000 loss=0.03625 val={"clean": 0.01616199966520071, "drop 0.2": 0.020432776398956777} (10660s)
+source_bayes s1 it7500 loss=0.03067 val={"clean": 0.015837621595710515, "drop 0.2": 0.020180696994066237} (11526s)
+source_bayes s1 it8000 loss=0.03491 val={"clean": 0.01568601420149207, "drop 0.2": 0.020037552528083324} (12678s)
+source_bayes s1 it8500 loss=0.03419 val={"clean": 0.015573344007134438, "drop 0.2": 0.019931452721357344} (13802s)
+source_bayes s1 it9000 loss=0.03096 val={"clean": 0.015579604171216488, "drop 0.2": 0.01990994270890951} (14834s)
+source_bayes s1 it9500 loss=0.03474 val={"clean": 0.015542228054255248, "drop 0.2": 0.019918210431933404} (16135s)
+source_bayes s1 it10000 loss=0.03226 val={"clean": 0.015534142218530177, "drop 0.2": 0.019922295957803725} (17557s)
+test PhysGeo-S_bayes clean {"mae": 0.000156, "contour_disp_px": 0.678512, "interior_minima_per_field": 0.0}
+test PhysGeo-S_bayes noise 0.01 {"mae": 0.000165, "contour_disp_px": 0.723353, "interior_minima_per_field": 0.0}
+test PhysGeo-S_bayes noise 0.03 {"mae": 0.000215, "contour_disp_px": 0.956747, "interior_minima_per_field": 0.0}
+test PhysGeo-S_bayes drop 0.2 {"mae": 0.000194, "contour_disp_px": 0.855885, "interior_minima_per_field": 0.0}
+test PhysGeo-S_bayes drop 0.3 {"mae": 0.000218, "contour_disp_px": 0.96398, "interior_minima_per_field": 0.0}
+test PhysGeo-S_bayes region 0.2 {"mae": 0.000216, "contour_disp_px": 0.957404, "interior_minima_per_field": 0.0}
+ood_forcing PhysGeo-S_bayes clean {"mae": 0.000209, "contour_disp_px": 0.662512, "interior_minima_per_field": 0.0}
+ood_forcing PhysGeo-S_bayes | told f=1, g=0 (wrong if OOD) clean {"mae": 0.000564, "contour_disp_px": 1.685094, "interior_minima_per_field": 0.0}
+ood_forcing PhysGeo-S_bayes noise 0.01 {"mae": 0.000215, "contour_disp_px": 0.682503, "interior_minima_per_field": 0.0}
+ood_forcing PhysGeo-S_bayes | told f=1, g=0 (wrong if OOD) noise 0.01 {"mae": 0.000562, "contour_disp_px": 1.685607, "interior_minima_per_field": 0.0}
+ood_forcing PhysGeo-S_bayes noise 0.03 {"mae": 0.000256, "contour_disp_px": 0.818919, "interior_minima_per_field": 0.0}
+ood_forcing PhysGeo-S_bayes | told f=1, g=0 (wrong if OOD) noise 0.03 {"mae": 0.000573, "contour_disp_px": 1.738879, "interior_minima_per_field": 0.0}
+ood_forcing PhysGeo-S_bayes drop 0.2 {"mae": 0.000258, "contour_disp_px": 0.818689, "interior_minima_per_field": 0.0}
+ood_forcing PhysGeo-S_bayes | told f=1, g=0 (wrong if OOD) drop 0.2 {"mae": 0.0006, "contour_disp_px": 1.83221, "interior_minima_per_field": 0.0}
+ood_forcing PhysGeo-S_bayes drop 0.3 {"mae": 0.000289, "contour_disp_px": 0.918362, "interior_minima_per_field": 0.0}
+ood_forcing PhysGeo-S_bayes | told f=1, g=0 (wrong if OOD) drop 0.3 {"mae": 0.00063, "contour_disp_px": 1.963875, "interior_minima_per_field": 0.0}
+ood_forcing PhysGeo-S_bayes region 0.2 {"mae": 0.000272, "contour_disp_px": 0.864577, "interior_minima_per_field": 0.0}
+ood_forcing PhysGeo-S_bayes | told f=1, g=0 (wrong if OOD) region 0.2 {"mae": 0.00062, "contour_disp_px": 1.939461, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S_bayes clean {"mae": 0.000167, "contour_disp_px": 0.703328, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S_bayes | told f=1, g=0 (wrong if OOD) clean {"mae": 0.000658, "contour_disp_px": 3.111174, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S_bayes noise 0.01 {"mae": 0.000177, "contour_disp_px": 0.749979, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S_bayes | told f=1, g=0 (wrong if OOD) noise 0.01 {"mae": 0.000663, "contour_disp_px": 3.126402, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S_bayes noise 0.03 {"mae": 0.000225, "contour_disp_px": 0.974381, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S_bayes | told f=1, g=0 (wrong if OOD) noise 0.03 {"mae": 0.000693, "contour_disp_px": 3.252855, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S_bayes drop 0.2 {"mae": 0.000211, "contour_disp_px": 0.902521, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S_bayes | told f=1, g=0 (wrong if OOD) drop 0.2 {"mae": 0.0007, "contour_disp_px": 3.28684, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S_bayes drop 0.3 {"mae": 0.000239, "contour_disp_px": 1.036597, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S_bayes | told f=1, g=0 (wrong if OOD) drop 0.3 {"mae": 0.000734, "contour_disp_px": 3.42627, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S_bayes region 0.2 {"mae": 0.000223, "contour_disp_px": 0.962662, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S_bayes | told f=1, g=0 (wrong if OOD) region 0.2 {"mae": 0.000724, "contour_disp_px": 3.384914, "interior_minima_per_field": 0.0}
+scripts/darcy_source.py:219: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(OUT / f'source{tag}_s{seed}' / 'best.pt', map_location=dev)); model.eval()

@@ -1,0 +1,24 @@
+2026-12-04 00:11:29.045586: I tensorflow/core/util/port.cc:110] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-04 00:11:29.047064: I tensorflow/tsl/cuda/cudart_stub.cc:28] Could not find cuda drivers on your machine, GPU will not be used.
+2026-12-04 00:11:29.072757: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-04 00:11:29.428616: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+sst voronoi s1 it1000 loss=0.03892 val=0.02848 (630s)
+sst voronoi s1 it2000 loss=0.02773 val=0.01792 (1280s)
+sst voronoi s1 it3000 loss=0.02164 val=0.01695 (1905s)
+sst voronoi s1 it4000 loss=0.02107 val=0.01380 (2566s)
+sst voronoi s1 it5000 loss=0.02280 val=0.01437 (3277s)
+sst voronoi s1 it6000 loss=0.01941 val=0.01232 (3968s)
+sst voronoi s1 it7000 loss=0.01964 val=0.01255 (4702s)
+sst voronoi s1 it8000 loss=0.02038 val=0.01157 (5436s)
+sst voronoi s1 it9000 loss=0.01659 val=0.01141 (6172s)
+sst voronoi s1 it10000 loss=0.01990 val=0.01090 (6910s)
+sst voronoi s1 it11000 loss=0.01487 val=0.01070 (7648s)
+sst voronoi s1 it12000 loss=0.01857 val=0.01063 (8387s)
+sst voronoi s1 it13000 loss=0.01368 val=0.01049 (9124s)
+sst voronoi s1 it14000 loss=0.01420 val=0.01046 (9852s)
+sst voronoi s1 it15000 loss=0.01756 val=0.01042 (10597s)
+sst mae {"clean": 0.3917, "noise 0.1K": 0.3945, "noise 0.25K": 0.4081, "noise 0.5K": 0.4498, "noise 1.0K": 0.5763, "drop 0.1": 0.4299, "drop 0.2": 0.4859, "drop 0.3": 0.5705, "region 0.1": 0.5709, "region 0.2": 0.829, "region 0.3": 1.1447}
+sst isotherm deg {"clean": 0.866, "noise 1.0K": 1.277, "drop 0.2": 1.099, "drop 0.3": 1.316, "region 0.2": 2.094, "region 0.3": 2.841}
+scripts/baselines_heat_sst.py:245: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  m.load_state_dict(torch.load(out / 'best.pt', map_location=dev)); m.eval()

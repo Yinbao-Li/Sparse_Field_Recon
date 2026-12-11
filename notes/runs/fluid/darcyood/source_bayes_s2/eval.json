@@ -1,0 +1,168 @@
+{
+  "test": {
+    "PhysGeo-S_bayes": {
+      "clean": {
+        "mae": 0.00015627470273297224,
+        "contour_disp_px": 0.682489113201636,
+        "interior_minima_per_field": 0.0
+      },
+      "noise 0.01": {
+        "mae": 0.00016552916221136284,
+        "contour_disp_px": 0.7265764361006334,
+        "interior_minima_per_field": 0.0
+      },
+      "noise 0.03": {
+        "mae": 0.00021349031855218383,
+        "contour_disp_px": 0.9516625617352751,
+        "interior_minima_per_field": 0.0
+      },
+      "drop 0.2": {
+        "mae": 0.00019435064001248323,
+        "contour_disp_px": 0.8589996762861147,
+        "interior_minima_per_field": 0.0
+      },
+      "drop 0.3": {
+        "mae": 0.0002190500927684429,
+        "contour_disp_px": 0.9717654242054379,
+        "interior_minima_per_field": 0.0
+      },
+      "region 0.2": {
+        "mae": 0.0002171652940187122,
+        "contour_disp_px": 0.9646168735145506,
+        "interior_minima_per_field": 0.0
+      }
+    }
+  },
+  "ood_forcing": {
+    "PhysGeo-S_bayes": {
+      "clean": {
+        "mae": 0.00021452356208403583,
+        "contour_disp_px": 0.6714480513169543,
+        "interior_minima_per_field": 0.0
+      },
+      "noise 0.01": {
+        "mae": 0.000219062658068402,
+        "contour_disp_px": 0.6892222397189413,
+        "interior_minima_per_field": 0.0
+      },
+      "noise 0.03": {
+        "mae": 0.0002572193790595891,
+        "contour_disp_px": 0.8213146825062018,
+        "interior_minima_per_field": 0.0
+      },
+      "drop 0.2": {
+        "mae": 0.00026540829160967463,
+        "contour_disp_px": 0.835490700208719,
+        "interior_minima_per_field": 0.0
+      },
+      "drop 0.3": {
+        "mae": 0.0002956723184983204,
+        "contour_disp_px": 0.9329511679187179,
+        "interior_minima_per_field": 0.0
+      },
+      "region 0.2": {
+        "mae": 0.00027775369264468065,
+        "contour_disp_px": 0.8734575817212477,
+        "interior_minima_per_field": 0.0
+      }
+    },
+    "PhysGeo-S_bayes | told f=1, g=0 (wrong if OOD)": {
+      "clean": {
+        "mae": 0.0005819718488276175,
+        "contour_disp_px": 1.7073265938454183,
+        "interior_minima_per_field": 0.0
+      },
+      "noise 0.01": {
+        "mae": 0.0005786021218823022,
+        "contour_disp_px": 1.7014834600134623,
+        "interior_minima_per_field": 0.0
+      },
+      "noise 0.03": {
+        "mae": 0.0005856645434171913,
+        "contour_disp_px": 1.7362045448597865,
+        "interior_minima_per_field": 0.0
+      },
+      "drop 0.2": {
+        "mae": 0.0006087711549964027,
+        "contour_disp_px": 1.8185525562223108,
+        "interior_minima_per_field": 0.0
+      },
+      "drop 0.3": {
+        "mae": 0.0006332793831533047,
+        "contour_disp_px": 1.9456427295397205,
+        "interior_minima_per_field": 0.0
+      },
+      "region 0.2": {
+        "mae": 0.0006312502476773501,
+        "contour_disp_px": 1.941777417829304,
+        "interior_minima_per_field": 0.0
+      }
+    }
+  },
+  "ood_bc": {
+    "PhysGeo-S_bayes": {
+      "clean": {
+        "mae": 0.0001654801686212873,
+        "contour_disp_px": 0.6975941131849146,
+        "interior_minima_per_field": 0.0
+      },
+      "noise 0.01": {
+        "mae": 0.0001749359394703906,
+        "contour_disp_px": 0.7412008182165121,
+        "interior_minima_per_field": 0.0
+      },
+      "noise 0.03": {
+        "mae": 0.00022270841304998949,
+        "contour_disp_px": 0.9625969606105297,
+        "interior_minima_per_field": 0.0
+      },
+      "drop 0.2": {
+        "mae": 0.0002089241087022744,
+        "contour_disp_px": 0.8937026314903922,
+        "interior_minima_per_field": 0.0
+      },
+      "drop 0.3": {
+        "mae": 0.00023716906033536232,
+        "contour_disp_px": 1.0265483679333627,
+        "interior_minima_per_field": 0.0
+      },
+      "region 0.2": {
+        "mae": 0.00022292472906867394,
+        "contour_disp_px": 0.9644784167908199,
+        "interior_minima_per_field": 0.0
+      }
+    },
+    "PhysGeo-S_bayes | told f=1, g=0 (wrong if OOD)": {
+      "clean": {
+        "mae": 0.0006590036555962304,
+        "contour_disp_px": 3.1015693550084698,
+        "interior_minima_per_field": 0.0
+      },
+      "noise 0.01": {
+        "mae": 0.000663981809535018,
+        "contour_disp_px": 3.1312929545216233,
+        "interior_minima_per_field": 0.0
+      },
+      "noise 0.03": {
+        "mae": 0.0006969417367600567,
+        "contour_disp_px": 3.280058328894912,
+        "interior_minima_per_field": 0.0
+      },
+      "drop 0.2": {
+        "mae": 0.0007015849612716485,
+        "contour_disp_px": 3.2871523068519894,
+        "interior_minima_per_field": 0.0
+      },
+      "drop 0.3": {
+        "mae": 0.0007347722388880676,
+        "contour_disp_px": 3.424883717080605,
+        "interior_minima_per_field": 0.0
+      },
+      "region 0.2": {
+        "mae": 0.0007261026166173799,
+        "contour_disp_px": 3.395722625837956,
+        "interior_minima_per_field": 0.0
+      }
+    }
+  }
+}

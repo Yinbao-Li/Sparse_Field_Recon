@@ -1,0 +1,25 @@
+2026-12-01 13:37:34.858298: I tensorflow/core/util/port.cc:110] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-01 13:37:34.859645: I tensorflow/tsl/cuda/cudart_stub.cc:28] Could not find cuda drivers on your machine, GPU will not be used.
+2026-12-01 13:37:34.885316: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-01 13:37:35.267460: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+{"cfg": "network only", "clean": 0.3495, "noise 0.25K": 0.3505, "noise 1.0K": 0.4554, "drop 0.2": 0.3906, "region 0.2": 0.4035}
+{"cfg": {"eps_cells": 5.0, "lam": 100.0}, "clean": 0.3454, "noise 0.25K": 0.3495, "noise 1.0K": 0.4628, "drop 0.2": 0.3861, "region 0.2": 0.3986}
+{"cfg": {"eps_cells": 5.0, "lam": 1000.0}, "clean": 0.3454, "noise 0.25K": 0.3494, "noise 1.0K": 0.4581, "drop 0.2": 0.3861, "region 0.2": 0.3986}
+{"cfg": {"eps_cells": 5.0, "lam": 10000.0}, "clean": 0.3454, "noise 0.25K": 0.3494, "noise 1.0K": 0.4558, "drop 0.2": 0.3862, "region 0.2": 0.3987}
+{"cfg": {"eps_cells": 5.0, "lam": 100000.0}, "clean": 0.3461, "noise 0.25K": 0.3502, "noise 1.0K": 0.4555, "drop 0.2": 0.3869, "region 0.2": 0.3995}
+{"cfg": {"eps_cells": 5.0, "lam": 1000000.0}, "clean": 0.3482, "noise 0.25K": 0.3505, "noise 1.0K": 0.4554, "drop 0.2": 0.3892, "region 0.2": 0.402}
+{"cfg": {"eps_cells": 10.0, "lam": 100.0}, "clean": 0.345, "noise 0.25K": 0.3508, "noise 1.0K": 0.4702, "drop 0.2": 0.3858, "region 0.2": 0.3983}
+{"cfg": {"eps_cells": 10.0, "lam": 1000.0}, "clean": 0.345, "noise 0.25K": 0.3506, "noise 1.0K": 0.4617, "drop 0.2": 0.3858, "region 0.2": 0.3983}
+{"cfg": {"eps_cells": 10.0, "lam": 10000.0}, "clean": 0.345, "noise 0.25K": 0.3497, "noise 1.0K": 0.4561, "drop 0.2": 0.3858, "region 0.2": 0.3983}
+{"cfg": {"eps_cells": 10.0, "lam": 100000.0}, "clean": 0.3453, "noise 0.25K": 0.3497, "noise 1.0K": 0.4555, "drop 0.2": 0.386, "region 0.2": 0.3987}
+{"cfg": {"eps_cells": 10.0, "lam": 1000000.0}, "clean": 0.3471, "noise 0.25K": 0.3504, "noise 1.0K": 0.4554, "drop 0.2": 0.388, "region 0.2": 0.4008}
+{"cfg": {"eps_cells": 20.0, "lam": 100.0}, "clean": 0.3459, "noise 0.25K": 0.3532, "noise 1.0K": 0.4784, "drop 0.2": 0.3876, "region 0.2": 0.4003}
+{"cfg": {"eps_cells": 20.0, "lam": 1000.0}, "clean": 0.3459, "noise 0.25K": 0.353, "noise 1.0K": 0.4673, "drop 0.2": 0.3876, "region 0.2": 0.4003}
+{"cfg": {"eps_cells": 20.0, "lam": 10000.0}, "clean": 0.3459, "noise 0.25K": 0.3517, "noise 1.0K": 0.457, "drop 0.2": 0.3875, "region 0.2": 0.4003}
+{"cfg": {"eps_cells": 20.0, "lam": 100000.0}, "clean": 0.3461, "noise 0.25K": 0.3499, "noise 1.0K": 0.4555, "drop 0.2": 0.3874, "region 0.2": 0.4003}
+{"cfg": {"eps_cells": 20.0, "lam": 1000000.0}, "clean": 0.347, "noise 0.25K": 0.3502, "noise 1.0K": 0.4554, "drop 0.2": 0.3878, "region 0.2": 0.4008}
+scripts/eval_sst_robust.py:112: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(path, map_location=dev)
+scripts/train_sst_robust.py:33: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(path, map_location=dev)

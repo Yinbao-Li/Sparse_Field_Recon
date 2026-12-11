@@ -1,0 +1,30 @@
+2026-12-01 17:53:33.287250: I tensorflow/core/util/port.cc:110] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-01 17:53:33.288640: I tensorflow/tsl/cuda/cudart_stub.cc:28] Could not find cuda drivers on your machine, GPU will not be used.
+2026-12-01 17:53:33.313984: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-01 17:53:33.682863: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+init val (ocean MAE K) 0.3548
+nophys it500 loss=0.01227 val=0.3541 (23s)
+nophys it1000 loss=0.01269 val=0.3544 (45s)
+nophys it1500 loss=0.01247 val=0.3543 (67s)
+nophys it2000 loss=0.01177 val=0.3541 (90s)
+nophys it2500 loss=0.01308 val=0.3536 (112s)
+nophys it3000 loss=0.01266 val=0.3542 (134s)
+nophys it3500 loss=0.01233 val=0.3537 (157s)
+nophys it4000 loss=0.01182 val=0.3539 (179s)
+nophys it4500 loss=0.01251 val=0.3537 (201s)
+nophys it5000 loss=0.01269 val=0.3539 (223s)
+nophys it5500 loss=0.01202 val=0.3534 (245s)
+nophys it6000 loss=0.01175 val=0.3539 (268s)
+nophys it6500 loss=0.01227 val=0.3539 (291s)
+nophys it7000 loss=0.01236 val=0.3544 (314s)
+nophys it7500 loss=0.01190 val=0.3555 (336s)
+nophys it8000 loss=0.01189 val=0.3555 (359s)
+nophys it8500 loss=0.01187 val=0.3561 (384s)
+nophys it9000 loss=0.01159 val=0.3569 (413s)
+nophys it9500 loss=0.01178 val=0.3570 (452s)
+nophys it10000 loss=0.01165 val=0.3579 (491s)
+nophys it10500 loss=0.01173 val=0.3578 (527s)
+nophys it11000 loss=0.01165 val=0.3578 (565s)
+nophys it11220 loss=0.01159 val=0.3578 (583s)
+RESULT {"arm": "nophys", "best_val": 0.3533979916572571}

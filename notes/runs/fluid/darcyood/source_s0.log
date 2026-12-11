@@ -1,0 +1,47 @@
+source s0 it500 loss=0.05907 val={"clean": 0.03009772431105375, "drop 0.2": 0.035288619250059126} (369s)
+source s0 it1000 loss=0.05099 val={"clean": 0.02875619996339083, "drop 0.2": 0.034521015360951424} (866s)
+source s0 it1500 loss=0.04730 val={"clean": 0.02452474907040596, "drop 0.2": 0.030450481176376342} (1363s)
+source s0 it2000 loss=0.05329 val={"clean": 0.02300153747200966, "drop 0.2": 0.028865157812833785} (1871s)
+source s0 it2500 loss=0.04455 val={"clean": 0.022906808368861675, "drop 0.2": 0.028433991223573686} (2126s)
+source s0 it3000 loss=0.05184 val={"clean": 0.022693703509867193, "drop 0.2": 0.028058445453643797} (2227s)
+source s0 it3500 loss=0.04829 val={"clean": 0.021313489601016044, "drop 0.2": 0.026862801238894462} (2329s)
+source s0 it4000 loss=0.05732 val={"clean": 0.02153990026563406, "drop 0.2": 0.026852579973638057} (2431s)
+source s0 it4500 loss=0.04226 val={"clean": 0.01977900043129921, "drop 0.2": 0.025837582536041737} (2527s)
+source s0 it5000 loss=0.04949 val={"clean": 0.02081911750137806, "drop 0.2": 0.026160652935504913} (2623s)
+source s0 it5500 loss=0.04233 val={"clean": 0.01977664604783058, "drop 0.2": 0.02528619524091482} (2725s)
+source s0 it6000 loss=0.05013 val={"clean": 0.01917120013386011, "drop 0.2": 0.024736193008720875} (2822s)
+source s0 it6500 loss=0.05122 val={"clean": 0.01935906894505024, "drop 0.2": 0.024782362580299377} (2920s)
+source s0 it7000 loss=0.04509 val={"clean": 0.01894466020166874, "drop 0.2": 0.02423803210258484} (3017s)
+source s0 it7500 loss=0.05057 val={"clean": 0.0186844727024436, "drop 0.2": 0.02412716653198004} (3114s)
+source s0 it8000 loss=0.04522 val={"clean": 0.01828953642398119, "drop 0.2": 0.0238541791215539} (3211s)
+source s0 it8500 loss=0.04234 val={"clean": 0.018258922919631004, "drop 0.2": 0.02356630880385637} (3307s)
+source s0 it9000 loss=0.04680 val={"clean": 0.018151555582880972, "drop 0.2": 0.023559416458010674} (3404s)
+source s0 it9500 loss=0.04616 val={"clean": 0.018130074813961984, "drop 0.2": 0.0234809810295701} (3501s)
+source s0 it10000 loss=0.04519 val={"clean": 0.018088198825716974, "drop 0.2": 0.02347085066139698} (3598s)
+test PhysGeo-S clean {"mae": 0.000178, "contour_disp_px": 0.779858, "interior_minima_per_field": 0.0}
+test PhysGeo-S noise 0.01 {"mae": 0.000186, "contour_disp_px": 0.812827, "interior_minima_per_field": 0.0}
+test PhysGeo-S noise 0.03 {"mae": 0.000231, "contour_disp_px": 1.021155, "interior_minima_per_field": 0.0}
+test PhysGeo-S drop 0.2 {"mae": 0.000228, "contour_disp_px": 1.008301, "interior_minima_per_field": 0.0}
+test PhysGeo-S drop 0.3 {"mae": 0.000263, "contour_disp_px": 1.172683, "interior_minima_per_field": 0.0}
+ood_forcing PhysGeo-S clean {"mae": 0.000304, "contour_disp_px": 0.950446, "interior_minima_per_field": 0.0}
+ood_forcing PhysGeo-S | told f=1, g=0 (wrong if OOD) clean {"mae": 0.000662, "contour_disp_px": 1.931735, "interior_minima_per_field": 0.0}
+ood_forcing PhysGeo-S noise 0.01 {"mae": 0.000311, "contour_disp_px": 0.971721, "interior_minima_per_field": 0.0}
+ood_forcing PhysGeo-S | told f=1, g=0 (wrong if OOD) noise 0.01 {"mae": 0.00067, "contour_disp_px": 1.944432, "interior_minima_per_field": 0.0}
+ood_forcing PhysGeo-S noise 0.03 {"mae": 0.000339, "contour_disp_px": 1.066529, "interior_minima_per_field": 0.0}
+ood_forcing PhysGeo-S | told f=1, g=0 (wrong if OOD) noise 0.03 {"mae": 0.000704, "contour_disp_px": 2.081625, "interior_minima_per_field": 0.0}
+ood_forcing PhysGeo-S drop 0.2 {"mae": 0.00036, "contour_disp_px": 1.1382, "interior_minima_per_field": 0.0}
+ood_forcing PhysGeo-S | told f=1, g=0 (wrong if OOD) drop 0.2 {"mae": 0.000714, "contour_disp_px": 2.103616, "interior_minima_per_field": 0.0}
+ood_forcing PhysGeo-S drop 0.3 {"mae": 0.000395, "contour_disp_px": 1.265678, "interior_minima_per_field": 0.0}
+ood_forcing PhysGeo-S | told f=1, g=0 (wrong if OOD) drop 0.3 {"mae": 0.000754, "contour_disp_px": 2.249923, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S clean {"mae": 0.000221, "contour_disp_px": 0.952347, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S | told f=1, g=0 (wrong if OOD) clean {"mae": 0.000719, "contour_disp_px": 3.428774, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S noise 0.01 {"mae": 0.000229, "contour_disp_px": 0.988883, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S | told f=1, g=0 (wrong if OOD) noise 0.01 {"mae": 0.000727, "contour_disp_px": 3.462459, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S noise 0.03 {"mae": 0.000271, "contour_disp_px": 1.190606, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S | told f=1, g=0 (wrong if OOD) noise 0.03 {"mae": 0.000758, "contour_disp_px": 3.612319, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S drop 0.2 {"mae": 0.000285, "contour_disp_px": 1.271048, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S | told f=1, g=0 (wrong if OOD) drop 0.2 {"mae": 0.00077, "contour_disp_px": 3.635452, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S drop 0.3 {"mae": 0.00033, "contour_disp_px": 1.467837, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S | told f=1, g=0 (wrong if OOD) drop 0.3 {"mae": 0.000813, "contour_disp_px": 3.83166, "interior_minima_per_field": 0.0}
+scripts/darcy_source.py:143: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(OUT / f'source{tag}_s{seed}' / 'best.pt', map_location=dev)); model.eval()

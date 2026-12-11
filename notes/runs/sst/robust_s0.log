@@ -1,0 +1,8 @@
+2026-12-01 11:31:16.708295: I tensorflow/core/util/port.cc:110] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-01 11:31:16.709701: I tensorflow/tsl/cuda/cudart_stub.cc:28] Could not find cuda drivers on your machine, GPU will not be used.
+2026-12-01 11:31:16.747759: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-01 11:31:17.136555: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+n_sdf=4 trainable=4.73M
+init val {"drop 0.2": 1.0339, "region 0.2": 1.582, "noise 0.5K": 0.4146}
+it500 loss=0.6619K val {"drop 0.2": 0.5888, "region 0.2": 0.6804, "noise 0.5K": 0.4652} (140s)

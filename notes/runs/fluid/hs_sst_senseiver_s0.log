@@ -1,0 +1,41 @@
+2026-12-03 13:42:09.878582: I tensorflow/core/util/port.cc:110] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-03 13:42:09.879924: I tensorflow/tsl/cuda/cudart_stub.cc:28] Could not find cuda drivers on your machine, GPU will not be used.
+2026-12-03 13:42:09.904739: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-03 13:42:10.271476: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+sst senseiver s0 it1000 loss=0.07276 val=0.08729 (159s)
+sst senseiver s0 it2000 loss=0.04963 val=0.05021 (393s)
+sst senseiver s0 it3000 loss=0.03107 val=0.03086 (638s)
+sst senseiver s0 it4000 loss=0.02684 val=0.02671 (883s)
+sst senseiver s0 it5000 loss=0.02479 val=0.02491 (1128s)
+sst senseiver s0 it6000 loss=0.02327 val=0.02304 (1373s)
+sst senseiver s0 it7000 loss=0.02033 val=0.02213 (1618s)
+sst senseiver s0 it8000 loss=0.01906 val=0.01953 (1865s)
+sst senseiver s0 it9000 loss=0.01699 val=0.01787 (2112s)
+sst senseiver s0 it10000 loss=0.01653 val=0.01684 (2395s)
+sst senseiver s0 it11000 loss=0.01575 val=0.01666 (2736s)
+sst senseiver s0 it12000 loss=0.01494 val=0.01616 (3076s)
+sst senseiver s0 it13000 loss=0.01576 val=0.01579 (3422s)
+sst senseiver s0 it14000 loss=0.01442 val=0.01608 (3762s)
+sst senseiver s0 it15000 loss=0.01426 val=0.01541 (4106s)
+sst senseiver s0 it16000 loss=0.01433 val=0.01537 (4451s)
+sst senseiver s0 it17000 loss=0.01425 val=0.01520 (4795s)
+sst senseiver s0 it18000 loss=0.01441 val=0.01488 (5066s)
+sst senseiver s0 it19000 loss=0.01355 val=0.01476 (5409s)
+sst senseiver s0 it20000 loss=0.01382 val=0.01461 (5750s)
+sst senseiver s0 it21000 loss=0.01406 val=0.01447 (6070s)
+sst senseiver s0 it22000 loss=0.01370 val=0.01461 (6412s)
+sst senseiver s0 it23000 loss=0.01329 val=0.01440 (6757s)
+sst senseiver s0 it24000 loss=0.01352 val=0.01441 (7108s)
+sst senseiver s0 it25000 loss=0.01314 val=0.01434 (7457s)
+sst senseiver s0 it26000 loss=0.01303 val=0.01443 (7807s)
+sst senseiver s0 it27000 loss=0.01336 val=0.01432 (8158s)
+sst senseiver s0 it28000 loss=0.01340 val=0.01431 (8510s)
+sst senseiver s0 it29000 loss=0.01360 val=0.01428 (8839s)
+sst senseiver s0 it30000 loss=0.01308 val=0.01429 (9181s)
+sst mae {"clean": 0.61, "noise 0.1K": 0.6102, "noise 0.25K": 0.6109, "noise 0.5K": 0.6132, "noise 1.0K": 0.6217, "drop 0.1": 0.6117, "drop 0.2": 0.6145, "drop 0.3": 0.6171, "region 0.1": 0.6122, "region 0.2": 0.6156, "region 0.3": 0.6187}
+sst isotherm deg {"clean": 1.471, "noise 1.0K": 1.495, "drop 0.2": 1.482, "drop 0.3": 1.495, "region 0.2": 1.49, "region 0.3": 1.492}
+<python-env>/lib/python3.8/site-packages/torch/nn/modules/transformer.py:307: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(f"enable_nested_tensor is True, but self.use_nested_tensor is False because {why_not_sparsity_fast_path}")
+scripts/baselines_heat_sst.py:245: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  m.load_state_dict(torch.load(out / 'best.pt', map_location=dev)); m.eval()

@@ -1,0 +1,135 @@
+{
+  "RecFNO (mean-fill)": {
+    "clean": {
+      "mae": 0.00014974856458138674,
+      "contour_disp_px": 0.6427261471727477,
+      "interior_minima_per_field": 6.295000076293945
+    },
+    "noise 0.01": {
+      "mae": 0.0001647180033614859,
+      "contour_disp_px": 0.7119748369801009,
+      "interior_minima_per_field": 6.210000038146973
+    },
+    "noise 0.03": {
+      "mae": 0.00023837880871724337,
+      "contour_disp_px": 1.0515889939977647,
+      "interior_minima_per_field": 7.230000019073486
+    },
+    "drop 0.2": {
+      "mae": 0.0005322546348907053,
+      "contour_disp_px": 2.5079805532662283,
+      "interior_minima_per_field": 33.72999954223633
+    },
+    "drop 0.3": {
+      "mae": 0.000699666969012469,
+      "contour_disp_px": 3.3058533415960545,
+      "interior_minima_per_field": 49.279998779296875
+    },
+    "region 0.2": {
+      "mae": 0.0005272485432215035,
+      "contour_disp_px": 2.5074025735856944,
+      "interior_minima_per_field": 41.05500030517578
+    }
+  },
+  "PhysGeo-R s2": {
+    "clean": {
+      "mae": 0.00014767322863917798,
+      "contour_disp_px": 0.6364507521460094,
+      "interior_minima_per_field": 0.054999999701976776
+    },
+    "noise 0.01": {
+      "mae": 0.00018431441276334226,
+      "contour_disp_px": 0.8062627626327895,
+      "interior_minima_per_field": 0.04500000178813934
+    },
+    "noise 0.03": {
+      "mae": 0.0002375134063186124,
+      "contour_disp_px": 1.0532214558996777,
+      "interior_minima_per_field": 0.06499999761581421
+    },
+    "drop 0.2": {
+      "mae": 0.0003037596179638058,
+      "contour_disp_px": 1.3813584818395306,
+      "interior_minima_per_field": 0.12999999523162842
+    },
+    "drop 0.3": {
+      "mae": 0.000369579327525571,
+      "contour_disp_px": 1.698320662822354,
+      "interior_minima_per_field": 0.2150000035762787
+    },
+    "region 0.2": {
+      "mae": 0.000317101163091138,
+      "contour_disp_px": 1.4602461656160275,
+      "interior_minima_per_field": 0.15000000596046448
+    }
+  },
+  "transport phys": {
+    "clean": {
+      "mae": 0.00014767322863917798,
+      "contour_disp_px": 0.6364507521460094,
+      "interior_minima_per_field": 0.054999999701976776
+    },
+    "noise 0.01": {
+      "mae": 0.00017710658721625805,
+      "contour_disp_px": 0.7723899298711958,
+      "interior_minima_per_field": 0.054999999701976776
+    },
+    "noise 0.03": {
+      "mae": 0.00023076865181792527,
+      "contour_disp_px": 1.024493549808791,
+      "interior_minima_per_field": 0.029999999329447746
+    },
+    "drop 0.2": {
+      "mae": 0.00025730798370204866,
+      "contour_disp_px": 1.1419727249567582,
+      "interior_minima_per_field": 0.15000000596046448
+    },
+    "drop 0.3": {
+      "mae": 0.00030932400841265917,
+      "contour_disp_px": 1.3844454516337819,
+      "interior_minima_per_field": 0.1550000011920929
+    },
+    "region 0.2": {
+      "mae": 0.00026597516261972487,
+      "contour_disp_px": 1.1949785102121258,
+      "interior_minima_per_field": 0.07999999821186066
+    }
+  },
+  "RecFNO gap-trained": {
+    "clean": {
+      "mae": 0.0001824027276597917,
+      "contour_disp_px": 0.7912817614011958,
+      "interior_minima_per_field": 9.5600004196167
+    },
+    "noise 0.01": {
+      "mae": 0.00018952047685161233,
+      "contour_disp_px": 0.8271561618093601,
+      "interior_minima_per_field": 9.6850004196167
+    },
+    "noise 0.03": {
+      "mae": 0.0002336735196877271,
+      "contour_disp_px": 1.034159941836761,
+      "interior_minima_per_field": 9.8100004196167
+    },
+    "drop 0.2": {
+      "mae": 0.0002692310372367501,
+      "contour_disp_px": 1.1987699161780485,
+      "interior_minima_per_field": 13.404999732971191
+    },
+    "drop 0.3": {
+      "mae": 0.0003168032271787524,
+      "contour_disp_px": 1.4199116021014753,
+      "interior_minima_per_field": 15.130000114440918
+    },
+    "region 0.2": {
+      "mae": 0.00027388089802116156,
+      "contour_disp_px": 1.2310842179548505,
+      "interior_minima_per_field": 14.28499984741211
+    }
+  },
+  "ground truth": {
+    "laws": {
+      "interior_minima_per_field": 0.0
+    }
+  }
+}

@@ -1,0 +1,218 @@
+{
+ "RecFNO": {
+  "0": [
+   {
+    "energy_skill": 0.9957081488430782,
+    "enstrophy_skill": 0.9766160172295788
+   },
+   {
+    "energy_skill": 0.9957081488430782,
+    "enstrophy_skill": 0.9766160172295788
+   },
+   {
+    "energy_skill": 0.9957081488430782,
+    "enstrophy_skill": 0.9766160172295788
+   }
+  ],
+  "0.2": [
+   {
+    "energy_skill": 0.925142221537561,
+    "enstrophy_skill": 0.8792760890847641
+   },
+   {
+    "energy_skill": 0.925142221537561,
+    "enstrophy_skill": 0.8792760890847641
+   },
+   {
+    "energy_skill": 0.925142221537561,
+    "enstrophy_skill": 0.8792760890847641
+   }
+  ],
+  "0.4": [
+   {
+    "energy_skill": 0.7631809629398507,
+    "enstrophy_skill": 0.7147939751094743
+   },
+   {
+    "energy_skill": 0.7631809629398507,
+    "enstrophy_skill": 0.7147939751094743
+   },
+   {
+    "energy_skill": 0.7631809629398507,
+    "enstrophy_skill": 0.7147939751094743
+   }
+  ],
+  "0.6": [
+   {
+    "energy_skill": 0.5560200110751357,
+    "enstrophy_skill": 0.5188365909704619
+   },
+   {
+    "energy_skill": 0.5560200110751357,
+    "enstrophy_skill": 0.5188365909704619
+   },
+   {
+    "energy_skill": 0.5560200110751357,
+    "enstrophy_skill": 0.5188365909704619
+   }
+  ],
+  "0.8": [
+   {
+    "energy_skill": 0.35379501807525837,
+    "enstrophy_skill": 0.3407482411717816
+   },
+   {
+    "energy_skill": 0.35379501807525837,
+    "enstrophy_skill": 0.3407482411717816
+   },
+   {
+    "energy_skill": 0.35379501807525837,
+    "enstrophy_skill": 0.3407482411717816
+   }
+  ]
+ },
+ "RecFNO gap-trained": {
+  "0": [
+   {
+    "energy_skill": 0.9907817925929471,
+    "enstrophy_skill": 0.9647904214635571
+   },
+   {
+    "energy_skill": 0.9906970475239862,
+    "enstrophy_skill": 0.965516549121124
+   },
+   {
+    "energy_skill": 0.9905710248564116,
+    "enstrophy_skill": 0.9641833041334333
+   }
+  ],
+  "0.2": [
+   {
+    "energy_skill": 0.97709402235366,
+    "enstrophy_skill": 0.9413207275495625
+   },
+   {
+    "energy_skill": 0.978816902109354,
+    "enstrophy_skill": 0.944833138663703
+   },
+   {
+    "energy_skill": 0.9777422480133536,
+    "enstrophy_skill": 0.9426061136908584
+   }
+  ],
+  "0.4": [
+   {
+    "energy_skill": 0.9511716247110145,
+    "enstrophy_skill": 0.9049958100147248
+   },
+   {
+    "energy_skill": 0.9552880281416866,
+    "enstrophy_skill": 0.9118569538570802
+   },
+   {
+    "energy_skill": 0.9541557267636332,
+    "enstrophy_skill": 0.9095392414858642
+   }
+  ],
+  "0.6": [
+   {
+    "energy_skill": 0.9029089495557959,
+    "enstrophy_skill": 0.8527525192512233
+   },
+   {
+    "energy_skill": 0.9087545338262909,
+    "enstrophy_skill": 0.860867498162454
+   },
+   {
+    "energy_skill": 0.909079597246159,
+    "enstrophy_skill": 0.8603279067349157
+   }
+  ],
+  "0.8": [
+   {
+    "energy_skill": 0.7530550903456977,
+    "enstrophy_skill": 0.7254726950047679
+   },
+   {
+    "energy_skill": 0.7716836064775989,
+    "enstrophy_skill": 0.7398766714051562
+   },
+   {
+    "energy_skill": 0.7658389087798485,
+    "enstrophy_skill": 0.7312939185462878
+   }
+  ]
+ },
+ "PhysGeo-R": {
+  "0": [
+   {
+    "energy_skill": 0.9957329906257719,
+    "enstrophy_skill": 0.97780471457981
+   },
+   {
+    "energy_skill": 0.9957314335987202,
+    "enstrophy_skill": 0.9777511088776156
+   },
+   {
+    "energy_skill": 0.995721204880008,
+    "enstrophy_skill": 0.9778299810273761
+   }
+  ],
+  "0.2": [
+   {
+    "energy_skill": 0.9861053165180171,
+    "enstrophy_skill": 0.9567546179314427
+   },
+   {
+    "energy_skill": 0.9856270678093306,
+    "enstrophy_skill": 0.9561858960093405
+   },
+   {
+    "energy_skill": 0.9863936482809634,
+    "enstrophy_skill": 0.9574660719567522
+   }
+  ],
+  "0.4": [
+   {
+    "energy_skill": 0.9707771058689458,
+    "enstrophy_skill": 0.9300636499063442
+   },
+   {
+    "energy_skill": 0.9693729904730104,
+    "enstrophy_skill": 0.9280121417077236
+   },
+   {
+    "energy_skill": 0.9710510728130688,
+    "enstrophy_skill": 0.9309728204688311
+   }
+  ],
+  "0.6": [
+   {
+    "energy_skill": 0.9363159299003309,
+    "enstrophy_skill": 0.8869950919897246
+   },
+   {
+    "energy_skill": 0.9328255560434562,
+    "enstrophy_skill": 0.8848287104914746
+   },
+   {
+    "energy_skill": 0.9363832909554561,
+    "enstrophy_skill": 0.8879111227975139
+   }
+  ],
+  "0.8": [
+   {
+    "energy_skill": 0.7984387453917015,
+    "enstrophy_skill": 0.75603476514818
+   },
+   {
+    "energy_skill": 0.793982580608781,
+    "enstrophy_skill": 0.752481479908589
+   },
+   {
+    "energy_skill": 0.7931367594516661,
+    "enstrophy_skill": 0.7529970109003968
+   }
+  ]
+ }
+}

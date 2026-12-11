@@ -1,0 +1,7 @@
+full 1
+nophys 0
+nogeo 1
+nophys 1
+full 2
+nophys 2
+nogeo 2

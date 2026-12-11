@@ -1,0 +1,30 @@
+2026-12-01 12:14:34.277683: I tensorflow/core/util/port.cc:110] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-01 12:14:34.279081: I tensorflow/tsl/cuda/cudart_stub.cc:28] Could not find cuda drivers on your machine, GPU will not be used.
+2026-12-01 12:14:34.304188: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-01 12:14:34.681641: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+init val (ocean MAE K) 0.3548
+nophys it500 loss=0.01251 val=0.3540 (88s)
+nophys it1000 loss=0.01237 val=0.3542 (174s)
+nophys it1500 loss=0.01250 val=0.3538 (259s)
+nophys it2000 loss=0.01306 val=0.3534 (345s)
+nophys it2500 loss=0.01221 val=0.3540 (430s)
+nophys it3000 loss=0.01266 val=0.3537 (515s)
+nophys it3500 loss=0.01181 val=0.3535 (601s)
+nophys it4000 loss=0.01198 val=0.3537 (688s)
+nophys it4500 loss=0.01204 val=0.3535 (775s)
+nophys it5000 loss=0.01259 val=0.3537 (861s)
+nophys it5500 loss=0.01242 val=0.3535 (948s)
+nophys it6000 loss=0.01255 val=0.3532 (1035s)
+nophys it6500 loss=0.01236 val=0.3534 (1122s)
+nophys it7000 loss=0.01173 val=0.3542 (1209s)
+nophys it7500 loss=0.01239 val=0.3536 (1295s)
+nophys it8000 loss=0.01215 val=0.3540 (1382s)
+nophys it8500 loss=0.01148 val=0.3531 (1469s)
+nophys it9000 loss=0.01131 val=0.3540 (1556s)
+nophys it9500 loss=0.01203 val=0.3542 (1643s)
+nophys it10000 loss=0.01178 val=0.3543 (1730s)
+nophys it10500 loss=0.01151 val=0.3544 (1817s)
+nophys it11000 loss=0.01174 val=0.3545 (1904s)
+nophys it11220 loss=0.01185 val=0.3545 (1943s)
+RESULT {"arm": "nophys", "best_val": 0.35313676834106444}

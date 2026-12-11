@@ -1,0 +1,21 @@
+traj 40/800  |ω| max 3.75  finite True
+traj 80/800  |ω| max 3.80  finite True
+traj 120/800  |ω| max 3.95  finite True
+traj 160/800  |ω| max 3.87  finite True
+traj 200/800  |ω| max 3.89  finite True
+traj 240/800  |ω| max 3.66  finite True
+traj 280/800  |ω| max 3.71  finite True
+traj 320/800  |ω| max 3.82  finite True
+traj 360/800  |ω| max 3.70  finite True
+traj 400/800  |ω| max 3.74  finite True
+traj 440/800  |ω| max 3.78  finite True
+traj 480/800  |ω| max 3.74  finite True
+traj 520/800  |ω| max 3.75  finite True
+traj 560/800  |ω| max 3.73  finite True
+traj 600/800  |ω| max 3.76  finite True
+traj 640/800  |ω| max 3.87  finite True
+traj 680/800  |ω| max 3.67  finite True
+traj 720/800  |ω| max 3.83  finite True
+traj 760/800  |ω| max 3.75  finite True
+traj 800/800  |ω| max 3.71  finite True
+saved (3200, 128, 128) std 1.4423803

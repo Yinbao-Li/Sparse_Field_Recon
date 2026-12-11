@@ -1,0 +1,39 @@
+<python-env>/lib/python3.8/site-packages/torch/nn/modules/transformer.py:307: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(f"enable_nested_tensor is True, but self.use_nested_tensor is False because {why_not_sparsity_fast_path}")
+heat senseiver s0 it1000 loss=0.02950 val=0.03616 (175s)
+heat senseiver s0 it2000 loss=0.02299 val=0.02061 (384s)
+heat senseiver s0 it3000 loss=0.01656 val=0.01482 (603s)
+heat senseiver s0 it4000 loss=0.01810 val=0.01244 (820s)
+heat senseiver s0 it5000 loss=0.01399 val=0.01561 (1021s)
+heat senseiver s0 it6000 loss=0.01748 val=0.01760 (1205s)
+heat senseiver s0 it7000 loss=0.00975 val=0.01151 (1397s)
+heat senseiver s0 it8000 loss=0.01171 val=0.01128 (1606s)
+heat senseiver s0 it9000 loss=0.01160 val=0.01147 (1814s)
+heat senseiver s0 it10000 loss=0.01314 val=0.01114 (2025s)
+heat senseiver s0 it11000 loss=0.01167 val=0.01096 (2234s)
+heat senseiver s0 it12000 loss=0.01116 val=0.01217 (2432s)
+heat senseiver s0 it13000 loss=0.01284 val=0.01114 (2638s)
+heat senseiver s0 it14000 loss=0.01194 val=0.01102 (2858s)
+heat senseiver s0 it15000 loss=0.00866 val=0.00819 (3073s)
+heat senseiver s0 it16000 loss=0.00732 val=0.00750 (3282s)
+heat senseiver s0 it17000 loss=0.00825 val=0.00761 (3462s)
+heat senseiver s0 it18000 loss=0.00725 val=0.00771 (3656s)
+heat senseiver s0 it19000 loss=0.00870 val=0.00762 (3864s)
+heat senseiver s0 it20000 loss=0.00738 val=0.00731 (4073s)
+heat senseiver s0 it21000 loss=0.00673 val=0.00725 (4283s)
+heat senseiver s0 it22000 loss=0.00738 val=0.00707 (4493s)
+heat senseiver s0 it23000 loss=0.00733 val=0.00686 (4688s)
+heat senseiver s0 it24000 loss=0.00749 val=0.00650 (4890s)
+heat senseiver s0 it25000 loss=0.00765 val=0.00590 (5111s)
+heat senseiver s0 it26000 loss=0.00668 val=0.00551 (5327s)
+heat senseiver s0 it27000 loss=0.00707 val=0.00541 (5543s)
+heat senseiver s0 it28000 loss=0.00715 val=0.00513 (5763s)
+heat senseiver s0 it29000 loss=0.00692 val=0.00508 (5960s)
+heat senseiver s0 it30000 loss=0.00593 val=0.00508 (6144s)
+heat clean {"mae_k": 0.2453, "flux_rel_err": 4.5479, "band_src_err_frac_total": 0.5601, "band_violation_rate": 0.5156, "contour_disp_px": 6.0591, "contour_disp_px_p95": 15.8155}
+heat drop 0.2 {"mae_k": 0.258, "flux_rel_err": 4.9196, "band_src_err_frac_total": 0.6014, "band_violation_rate": 0.5394, "contour_disp_px": 6.464, "contour_disp_px_p95": 17.2934}
+heat drop 0.3 {"mae_k": 0.2699, "flux_rel_err": 5.2311, "band_src_err_frac_total": 0.6337, "band_violation_rate": 0.5475, "contour_disp_px": 6.8522, "contour_disp_px_p95": 19.4299}
+heat region 0.2 {"mae_k": 0.2738, "flux_rel_err": 4.9253, "band_src_err_frac_total": 0.6457, "band_violation_rate": 0.5238, "contour_disp_px": 6.7883, "contour_disp_px_p95": 17.9615}
+heat noise 0.5K {"mae_k": 0.3013, "flux_rel_err": 4.5505, "band_src_err_frac_total": 0.5635, "band_violation_rate": 0.5269, "contour_disp_px": 7.7384, "contour_disp_px_p95": 20.2387}
+scripts/baselines_heat_sst.py:245: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  m.load_state_dict(torch.load(out / 'best.pt', map_location=dev)); m.eval()

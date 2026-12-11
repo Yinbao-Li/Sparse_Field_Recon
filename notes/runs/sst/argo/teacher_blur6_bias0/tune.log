@@ -1,0 +1,8 @@
+sigma 0.1: held-out Argo MAE 0.6161 K over 8 pre-test weeks
+sigma 0.2: held-out Argo MAE 0.6270 K over 8 pre-test weeks
+sigma 0.3: held-out Argo MAE 0.6399 K over 8 pre-test weeks
+sigma 0.4: held-out Argo MAE 0.6546 K over 8 pre-test weeks
+sigma 0.5: held-out Argo MAE 0.6694 K over 8 pre-test weeks
+sigma 0.7: held-out Argo MAE 0.6975 K over 8 pre-test weeks
+sigma 1.0: held-out Argo MAE 0.7344 K over 8 pre-test weeks
+chosen sigma 0.1

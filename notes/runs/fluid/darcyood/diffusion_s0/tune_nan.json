@@ -1,0 +1,54 @@
+{
+  "best": [
+    NaN,
+    0.3,
+    0.0
+  ],
+  "grid": [
+    {
+      "w_obs": 0.3,
+      "w_pde": 0.0,
+      "val_mae": NaN
+    },
+    {
+      "w_obs": 0.3,
+      "w_pde": 30.0,
+      "val_mae": NaN
+    },
+    {
+      "w_obs": 0.3,
+      "w_pde": 300.0,
+      "val_mae": NaN
+    },
+    {
+      "w_obs": 1.0,
+      "w_pde": 0.0,
+      "val_mae": NaN
+    },
+    {
+      "w_obs": 1.0,
+      "w_pde": 30.0,
+      "val_mae": NaN
+    },
+    {
+      "w_obs": 1.0,
+      "w_pde": 300.0,
+      "val_mae": NaN
+    },
+    {
+      "w_obs": 3.0,
+      "w_pde": 0.0,
+      "val_mae": NaN
+    },
+    {
+      "w_obs": 3.0,
+      "w_pde": 30.0,
+      "val_mae": NaN
+    },
+    {
+      "w_obs": 3.0,
+      "w_pde": 300.0,
+      "val_mae": NaN
+    }
+  ]
+}

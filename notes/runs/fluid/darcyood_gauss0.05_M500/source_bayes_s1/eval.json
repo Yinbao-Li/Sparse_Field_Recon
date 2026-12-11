@@ -1,0 +1,68 @@
+{
+  "test": {
+    "PhysGeo-S_bayes": {
+      "clean": {
+        "mae": 9.281764142644988e-06,
+        "contour_disp_px": 0.041730694792552286,
+        "interior_minima_per_field": 0.0
+      },
+      "noise 0.01": {
+        "mae": 3.486262005781508e-05,
+        "contour_disp_px": 0.16780531657826536,
+        "interior_minima_per_field": 0.0
+      },
+      "noise 0.03": {
+        "mae": 5.998982270723002e-05,
+        "contour_disp_px": 0.2912402205725598,
+        "interior_minima_per_field": 0.0
+      },
+      "drop 0.2": {
+        "mae": 1.1846663184848615e-05,
+        "contour_disp_px": 0.05507498350474413,
+        "interior_minima_per_field": 0.0
+      },
+      "drop 0.3": {
+        "mae": 1.3833896649237687e-05,
+        "contour_disp_px": 0.06499497485506384,
+        "interior_minima_per_field": 0.0
+      },
+      "region 0.2": {
+        "mae": 1.2972707951080765e-05,
+        "contour_disp_px": 0.06040715492340583,
+        "interior_minima_per_field": 0.0
+      }
+    },
+    "Ensemble OI (aware)": {
+      "clean": {
+        "mae": 9.214016152131065e-06,
+        "contour_disp_px": 0.04130881222562801,
+        "interior_minima_per_field": 0.0
+      },
+      "noise 0.01": {
+        "mae": 3.4993266803564005e-05,
+        "contour_disp_px": 0.16836287186425838,
+        "interior_minima_per_field": 0.0
+      },
+      "noise 0.03": {
+        "mae": 6.0241809727307504e-05,
+        "contour_disp_px": 0.29239670621795527,
+        "interior_minima_per_field": 0.0
+      },
+      "drop 0.2": {
+        "mae": 1.1826732332796476e-05,
+        "contour_disp_px": 0.05496338599053165,
+        "interior_minima_per_field": 0.0
+      },
+      "drop 0.3": {
+        "mae": 1.3823954685329375e-05,
+        "contour_disp_px": 0.06478911536326983,
+        "interior_minima_per_field": 0.0
+      },
+      "region 0.2": {
+        "mae": 1.2937810192643796e-05,
+        "contour_disp_px": 0.060353024946337416,
+        "interior_minima_per_field": 0.0
+      }
+    }
+  }
+}

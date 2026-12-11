@@ -1,0 +1,61 @@
+diffusion s0 it2000 loss=0.02032 (670s)
+diffusion s0 it4000 loss=0.01016 (1339s)
+diffusion s0 it6000 loss=0.00823 (1993s)
+diffusion s0 it8000 loss=0.00783 (2662s)
+diffusion s0 it10000 loss=0.00762 (3389s)
+diffusion s0 it12000 loss=0.00663 (4084s)
+diffusion s0 it14000 loss=0.00891 (4771s)
+diffusion s0 it16000 loss=0.00520 (5439s)
+diffusion s0 it18000 loss=0.00794 (6100s)
+diffusion s0 it20000 loss=0.00601 (6751s)
+diffusion s0 it22000 loss=0.00443 (7416s)
+diffusion s0 it24000 loss=0.00449 (8081s)
+diffusion s0 it26000 loss=0.00732 (8746s)
+diffusion s0 it28000 loss=0.00747 (9416s)
+diffusion s0 it30000 loss=0.00576 (10085s)
+diffusion s0 it32000 loss=0.00731 (10731s)
+diffusion s0 it34000 loss=0.00764 (11355s)
+diffusion s0 it36000 loss=0.00347 (11959s)
+diffusion s0 it38000 loss=0.00746 (12571s)
+diffusion s0 it40000 loss=0.00754 (13195s)
+diffusion s0 it42000 loss=0.00677 (13817s)
+diffusion s0 it44000 loss=0.00549 (14439s)
+diffusion s0 it46000 loss=0.00744 (15064s)
+diffusion s0 it48000 loss=0.00562 (15682s)
+diffusion s0 it50000 loss=0.00653 (16304s)
+diffusion s0 it52000 loss=0.00839 (16925s)
+diffusion s0 it54000 loss=0.00707 (17551s)
+diffusion s0 it56000 loss=0.00609 (18168s)
+diffusion s0 it58000 loss=0.00757 (18782s)
+diffusion s0 it60000 loss=0.00530 (19398s)
+tune 0.3 0.0 nan
+tune 0.3 30.0 nan
+tune 0.3 300.0 nan
+tune 1.0 0.0 nan
+tune 1.0 30.0 nan
+tune 1.0 300.0 nan
+tune 3.0 0.0 nan
+tune 3.0 30.0 nan
+tune 3.0 300.0 nan
+test clean {"mae": NaN, "contour_disp_px": NaN, "interior_minima_per_field": 0.0}
+test noise 0.01 {"mae": NaN, "contour_disp_px": NaN, "interior_minima_per_field": 0.0}
+test noise 0.03 {"mae": NaN, "contour_disp_px": NaN, "interior_minima_per_field": 0.0}
+test drop 0.2 {"mae": NaN, "contour_disp_px": NaN, "interior_minima_per_field": 0.0}
+test drop 0.3 {"mae": NaN, "contour_disp_px": NaN, "interior_minima_per_field": 0.0}
+test region 0.2 {"mae": NaN, "contour_disp_px": NaN, "interior_minima_per_field": 0.0}
+ood_forcing clean {"mae": NaN, "contour_disp_px": NaN, "interior_minima_per_field": 0.0}
+ood_forcing noise 0.01 {"mae": NaN, "contour_disp_px": NaN, "interior_minima_per_field": 0.0}
+ood_forcing noise 0.03 {"mae": NaN, "contour_disp_px": NaN, "interior_minima_per_field": 0.0}
+ood_forcing drop 0.2 {"mae": NaN, "contour_disp_px": NaN, "interior_minima_per_field": 0.0}
+ood_forcing drop 0.3 {"mae": NaN, "contour_disp_px": NaN, "interior_minima_per_field": 0.0}
+ood_forcing region 0.2 {"mae": NaN, "contour_disp_px": NaN, "interior_minima_per_field": 0.0}
+ood_bc clean {"mae": NaN, "contour_disp_px": NaN, "interior_minima_per_field": 0.0}
+ood_bc noise 0.01 {"mae": NaN, "contour_disp_px": NaN, "interior_minima_per_field": 0.0}
+ood_bc noise 0.03 {"mae": NaN, "contour_disp_px": NaN, "interior_minima_per_field": 0.0}
+ood_bc drop 0.2 {"mae": NaN, "contour_disp_px": NaN, "interior_minima_per_field": 0.0}
+ood_bc drop 0.3 {"mae": NaN, "contour_disp_px": NaN, "interior_minima_per_field": 0.0}
+ood_bc region 0.2 {"mae": NaN, "contour_disp_px": NaN, "interior_minima_per_field": 0.0}
+scripts/diffusion_baseline.py:192: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  net = DiffUNet().to(dev); net.load_state_dict(torch.load(OUT / f'diffusion_s{seed}' / 'ema.pt', map_location=dev))
+scripts/diffusion_baseline.py:235: RuntimeWarning: Mean of empty slice
+  row = {'mae': float((Pk - T).abs().mean() * STD), 'contour_disp_px': float(np.nanmean(disp)),

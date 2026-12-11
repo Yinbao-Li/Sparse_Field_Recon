@@ -1,0 +1,263 @@
+{
+ "RecFNO": {
+  "0": [
+   {
+    "k_resolved": 13,
+    "strong_vortex_ratio": 1.1161825726141077,
+    "mae": 0.14271625397817644
+   },
+   {
+    "k_resolved": 13,
+    "strong_vortex_ratio": 1.1161825726141077,
+    "mae": 0.14271625397817644
+   },
+   {
+    "k_resolved": 13,
+    "strong_vortex_ratio": 1.1161825726141077,
+    "mae": 0.14271625397817644
+   }
+  ],
+  "0.2": [
+   {
+    "k_resolved": 6,
+    "strong_vortex_ratio": 0.3443983402489626,
+    "mae": 0.3787970044337352
+   },
+   {
+    "k_resolved": 6,
+    "strong_vortex_ratio": 0.3443983402489626,
+    "mae": 0.3787970044337352
+   },
+   {
+    "k_resolved": 6,
+    "strong_vortex_ratio": 0.3443983402489626,
+    "mae": 0.3787970044337352
+   }
+  ],
+  "0.4": [
+   {
+    "k_resolved": 3,
+    "strong_vortex_ratio": 0.03319502074688797,
+    "mae": 0.6177757005136528
+   },
+   {
+    "k_resolved": 3,
+    "strong_vortex_ratio": 0.03319502074688797,
+    "mae": 0.6177757005136528
+   },
+   {
+    "k_resolved": 3,
+    "strong_vortex_ratio": 0.03319502074688797,
+    "mae": 0.6177757005136528
+   }
+  ],
+  "0.6": [
+   {
+    "k_resolved": 2,
+    "strong_vortex_ratio": 0.0,
+    "mae": 0.832033942746956
+   },
+   {
+    "k_resolved": 2,
+    "strong_vortex_ratio": 0.0,
+    "mae": 0.832033942746956
+   },
+   {
+    "k_resolved": 2,
+    "strong_vortex_ratio": 0.0,
+    "mae": 0.832033942746956
+   }
+  ],
+  "0.8": [
+   {
+    "k_resolved": 1,
+    "strong_vortex_ratio": 0.0,
+    "mae": 0.9877417324180882
+   },
+   {
+    "k_resolved": 1,
+    "strong_vortex_ratio": 0.0,
+    "mae": 0.9877417324180882
+   },
+   {
+    "k_resolved": 1,
+    "strong_vortex_ratio": 0.0,
+    "mae": 0.9877417324180882
+   }
+  ]
+ },
+ "RecFNO gap-trained": {
+  "0": [
+   {
+    "k_resolved": 11,
+    "strong_vortex_ratio": 0.9792531120331949,
+    "mae": 0.18070395182253662
+   },
+   {
+    "k_resolved": 11,
+    "strong_vortex_ratio": 1.016597510373444,
+    "mae": 0.1787643404680035
+   },
+   {
+    "k_resolved": 11,
+    "strong_vortex_ratio": 1.0,
+    "mae": 0.18316464758815432
+   }
+  ],
+  "0.2": [
+   {
+    "k_resolved": 8,
+    "strong_vortex_ratio": 0.9045643153526971,
+    "mae": 0.23902813053469832
+   },
+   {
+    "k_resolved": 8,
+    "strong_vortex_ratio": 0.8713692946058091,
+    "mae": 0.23347439967150327
+   },
+   {
+    "k_resolved": 8,
+    "strong_vortex_ratio": 0.95850622406639,
+    "mae": 0.2377765996228215
+   }
+  ],
+  "0.4": [
+   {
+    "k_resolved": 6,
+    "strong_vortex_ratio": 0.7883817427385891,
+    "mae": 0.31145524175416067
+   },
+   {
+    "k_resolved": 6,
+    "strong_vortex_ratio": 0.7634854771784232,
+    "mae": 0.3026684800731564
+   },
+   {
+    "k_resolved": 6,
+    "strong_vortex_ratio": 0.8298755186721991,
+    "mae": 0.3048066914546215
+   }
+  ],
+  "0.6": [
+   {
+    "k_resolved": 4,
+    "strong_vortex_ratio": 0.5228215767634854,
+    "mae": 0.39627050344359965
+   },
+   {
+    "k_resolved": 4,
+    "strong_vortex_ratio": 0.49792531120331945,
+    "mae": 0.3893990262712106
+   },
+   {
+    "k_resolved": 4,
+    "strong_vortex_ratio": 0.5560165975103735,
+    "mae": 0.38716249930792224
+   }
+  ],
+  "0.8": [
+   {
+    "k_resolved": 2,
+    "strong_vortex_ratio": 0.1825726141078838,
+    "mae": 0.5585188578036832
+   },
+   {
+    "k_resolved": 2,
+    "strong_vortex_ratio": 0.22406639004149378,
+    "mae": 0.5516865450829934
+   },
+   {
+    "k_resolved": 2,
+    "strong_vortex_ratio": 0.13278008298755187,
+    "mae": 0.5576715362610081
+   }
+  ]
+ },
+ "PhysGeo-R": {
+  "0": [
+   {
+    "k_resolved": 14,
+    "strong_vortex_ratio": 0.9709543568464729,
+    "mae": 0.13788726069280416
+   },
+   {
+    "k_resolved": 14,
+    "strong_vortex_ratio": 0.95850622406639,
+    "mae": 0.13812860280041947
+   },
+   {
+    "k_resolved": 14,
+    "strong_vortex_ratio": 0.962655601659751,
+    "mae": 0.13779604947927176
+   }
+  ],
+  "0.2": [
+   {
+    "k_resolved": 10,
+    "strong_vortex_ratio": 0.8713692946058091,
+    "mae": 0.20442898187046687
+   },
+   {
+    "k_resolved": 10,
+    "strong_vortex_ratio": 0.867219917012448,
+    "mae": 0.2057517042891315
+   },
+   {
+    "k_resolved": 10,
+    "strong_vortex_ratio": 0.892116182572614,
+    "mae": 0.2016643142071458
+   }
+  ],
+  "0.4": [
+   {
+    "k_resolved": 6,
+    "strong_vortex_ratio": 0.7551867219917012,
+    "mae": 0.26416696143406426
+   },
+   {
+    "k_resolved": 6,
+    "strong_vortex_ratio": 0.7966804979253111,
+    "mae": 0.26798217933659746
+   },
+   {
+    "k_resolved": 7,
+    "strong_vortex_ratio": 0.900414937759336,
+    "mae": 0.26258083115272934
+   }
+  ],
+  "0.6": [
+   {
+    "k_resolved": 5,
+    "strong_vortex_ratio": 0.43153526970954353,
+    "mae": 0.3518247434932119
+   },
+   {
+    "k_resolved": 4,
+    "strong_vortex_ratio": 0.5020746887966805,
+    "mae": 0.35497921530013976
+   },
+   {
+    "k_resolved": 5,
+    "strong_vortex_ratio": 0.6680497925311203,
+    "mae": 0.3495274226839736
+   }
+  ],
+  "0.8": [
+   {
+    "k_resolved": 3,
+    "strong_vortex_ratio": 0.07883817427385892,
+    "mae": 0.5379944778068306
+   },
+   {
+    "k_resolved": 3,
+    "strong_vortex_ratio": 0.11203319502074689,
+    "mae": 0.5483592814398217
+   },
+   {
+    "k_resolved": 3,
+    "strong_vortex_ratio": 0.1908713692946058,
+    "mae": 0.5416015220291396
+   }
+  ]
+ }
+}

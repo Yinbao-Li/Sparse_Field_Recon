@@ -1,0 +1,23 @@
+ns voronoi s0 it1000 loss=0.17455 val=0.21403 (194s)
+ns voronoi s0 it2000 loss=0.22102 val=0.18772 (388s)
+ns voronoi s0 it3000 loss=0.18583 val=0.15255 (581s)
+ns voronoi s0 it4000 loss=0.19527 val=0.15410 (772s)
+ns voronoi s0 it5000 loss=0.16847 val=0.14284 (976s)
+ns voronoi s0 it6000 loss=0.17060 val=0.13878 (1232s)
+ns voronoi s0 it7000 loss=0.15834 val=0.15002 (1462s)
+ns voronoi s0 it8000 loss=0.15384 val=0.13921 (1662s)
+ns voronoi s0 it9000 loss=0.17940 val=0.13200 (1856s)
+ns voronoi s0 it10000 loss=0.13820 val=0.12900 (2050s)
+ns voronoi s0 it11000 loss=0.15654 val=0.12836 (2244s)
+ns voronoi s0 it12000 loss=0.15487 val=0.12621 (2437s)
+ns voronoi s0 it13000 loss=0.11631 val=0.12529 (2631s)
+ns voronoi s0 it14000 loss=0.17476 val=0.12481 (2825s)
+ns voronoi s0 it15000 loss=0.13089 val=0.12459 (3018s)
+ns voronoi test clean {"mae": 0.151143, "contour_disp_px": 2.014675, "mean_over_std": 0.009441}
+ns voronoi test noise 0.05 {"mae": 0.163978, "contour_disp_px": 2.216661, "mean_over_std": 0.011138}
+ns voronoi test noise 0.1 {"mae": 0.191344, "contour_disp_px": 2.613949, "mean_over_std": 0.0145}
+ns voronoi test drop 0.2 {"mae": 0.212728, "contour_disp_px": 2.929292, "mean_over_std": 0.022941}
+ns voronoi test drop 0.3 {"mae": 0.252339, "contour_disp_px": 3.464749, "mean_over_std": 0.032057}
+ns voronoi test region 0.2 {"mae": 0.269612, "contour_disp_px": 3.764218, "mean_over_std": 0.064314}
+scripts/baselines_sparse.py:170: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  m.load_state_dict(torch.load(P.RUNS / task / f'base_{model}_s{seed}' / 'best.pt', map_location=dev)); m.eval()

@@ -1,0 +1,17 @@
+{
+  "arm": "nogeo",
+  "best_val": 0.3533120822906494,
+  "history": [],
+  "args": {
+    "arm": "nogeo",
+    "epochs": 60,
+    "lr": 0.001,
+    "bs": 8,
+    "lambda_sdf": 0.1,
+    "lambda_phys": 0.5,
+    "train_coarse": false,
+    "max_iters": 0,
+    "seed": 0,
+    "out": "notes/runs/sst/physgeo_s1_nogeo"
+  }
+}

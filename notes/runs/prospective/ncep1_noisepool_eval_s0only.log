@@ -1,0 +1,4 @@
+OI {'argo_mae': 0.5917, 'argo_rmse': 0.84, 'argo_bias': -0.0386, 'oisst_mae': 1.4329, 'contour_px': 7.2363, 'near': 0.5104, 'far': 0.8748, 'mhw_iou': 0.3272, 'mhw_f1': 0.489}
+Product (teacher) {'argo_mae': 0.8838, 'argo_rmse': 1.2127, 'argo_bias': -0.4928, 'oisst_mae': 0.0, 'contour_px': 0.0, 'near': 0.8609, 'far': 0.9637, 'mhw_iou': 1.0, 'mhw_f1': 1.0}
+direct_s0 {'argo_mae': 0.6271, 'argo_rmse': 0.8669, 'argo_bias': -0.0622, 'oisst_mae': 1.2294, 'contour_px': 9.2249, 'near': 0.5751, 'far': 0.8083, 'mhw_iou': 0.3131, 'mhw_f1': 0.471}
+direct_mean {'argo_mae': 0.6271, 'argo_rmse': 0.8669, 'argo_bias': -0.0622, 'oisst_mae': 1.2294, 'contour_px': 9.2249, 'near': 0.5751, 'far': 0.8083, 'mhw_iou': 0.3131, 'mhw_f1': 0.471, 't_vs_OI_weeks': 25.5874, 'frac_weeks_better': 0.0567}

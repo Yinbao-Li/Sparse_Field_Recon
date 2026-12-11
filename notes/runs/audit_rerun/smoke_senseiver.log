@@ -1,0 +1,6 @@
+10 {'rel_raw': 0.4957889974117279, 'rel_anom': 12.91922607421875, 'mae_K': 7.923331642150879}
+30 {'rel_raw': 0.49249651432037356, 'rel_anom': 12.835129737854004, 'mae_K': 7.914978408813477}
+50 {'rel_raw': 0.4858551502227783, 'rel_anom': 12.662388038635253, 'mae_K': 7.868453502655029}
+100 {'rel_raw': 0.48463287353515627, 'rel_anom': 12.62973232269287, 'mae_K': 7.8376641273498535}
+<python-env>/lib/python3.8/site-packages/torch/functional.py:513: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at ../aten/src/ATen/native/TensorShape.cpp:3609.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]

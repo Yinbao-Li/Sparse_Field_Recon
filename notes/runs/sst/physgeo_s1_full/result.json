@@ -1,0 +1,110 @@
+{
+  "arm": "full",
+  "best_val": 0.34947110533714293,
+  "history": [
+    {
+      "iter": 500,
+      "val_ocean_mae_k": 0.35111451864242554
+    },
+    {
+      "iter": 1000,
+      "val_ocean_mae_k": 0.3508039569854736
+    },
+    {
+      "iter": 1500,
+      "val_ocean_mae_k": 0.35067703723907473
+    },
+    {
+      "iter": 2000,
+      "val_ocean_mae_k": 0.35011115312576296
+    },
+    {
+      "iter": 2500,
+      "val_ocean_mae_k": 0.35075404405593874
+    },
+    {
+      "iter": 3000,
+      "val_ocean_mae_k": 0.3498782217502594
+    },
+    {
+      "iter": 3500,
+      "val_ocean_mae_k": 0.3499586629867554
+    },
+    {
+      "iter": 4000,
+      "val_ocean_mae_k": 0.34990413665771486
+    },
+    {
+      "iter": 4500,
+      "val_ocean_mae_k": 0.34951948285102846
+    },
+    {
+      "iter": 5000,
+      "val_ocean_mae_k": 0.34961447238922116
+    },
+    {
+      "iter": 5500,
+      "val_ocean_mae_k": 0.34947110533714293
+    },
+    {
+      "iter": 6000,
+      "val_ocean_mae_k": 0.3499968445301056
+    },
+    {
+      "iter": 6500,
+      "val_ocean_mae_k": 0.3513107442855835
+    },
+    {
+      "iter": 7000,
+      "val_ocean_mae_k": 0.3515972876548767
+    },
+    {
+      "iter": 7500,
+      "val_ocean_mae_k": 0.352659672498703
+    },
+    {
+      "iter": 8000,
+      "val_ocean_mae_k": 0.35349771499633786
+    },
+    {
+      "iter": 8500,
+      "val_ocean_mae_k": 0.35445276618003846
+    },
+    {
+      "iter": 9000,
+      "val_ocean_mae_k": 0.3549759078025818
+    },
+    {
+      "iter": 9500,
+      "val_ocean_mae_k": 0.3555338954925537
+    },
+    {
+      "iter": 10000,
+      "val_ocean_mae_k": 0.3556592381000519
+    },
+    {
+      "iter": 10500,
+      "val_ocean_mae_k": 0.3559144639968872
+    },
+    {
+      "iter": 11000,
+      "val_ocean_mae_k": 0.35596065878868105
+    },
+    {
+      "iter": 11220,
+      "val_ocean_mae_k": 0.35597349882125856
+    }
+  ],
+  "args": {
+    "arm": "full",
+    "epochs": 60,
+    "lr": 0.001,
+    "bs": 8,
+    "lambda_sdf": 0.1,
+    "lambda_phys": 0.5,
+    "train_coarse": false,
+    "max_iters": 0,
+    "seed": 0,
+    "out": null
+  }
+}

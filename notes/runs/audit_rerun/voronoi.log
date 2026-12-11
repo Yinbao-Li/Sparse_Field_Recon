@@ -1,0 +1,22 @@
+{'epoch': 1, 'train_mse': 8.906915664672852, 'val_mse': 13.82635481758468, 'min': 31.285105776786803}
+{'epoch': 2, 'train_mse': 14.334067344665527, 'val_mse': 8.811876195987654, 'min': 62.47130100727081}
+{'epoch': 3, 'train_mse': 7.654292106628418, 'val_mse': 6.710344604206236, 'min': 83.73701029618582}
+{'epoch': 4, 'train_mse': 9.747310638427734, 'val_mse': 8.559504528232827, 'min': 102.55847290754318}
+{'epoch': 5, 'train_mse': 6.517777919769287, 'val_mse': 5.2835096190942545, 'min': 121.54677811861038}
+{'epoch': 6, 'train_mse': 3.132951498031616, 'val_mse': 4.523710195819484, 'min': 140.56098706324894}
+{'epoch': 7, 'train_mse': 211.24378967285156, 'val_mse': 210.67376356441912, 'min': 158.8529199719429}
+{'epoch': 8, 'train_mse': 198.61383056640625, 'val_mse': 200.93320094966762, 'min': 171.2459418773651}
+{'epoch': 9, 'train_mse': 189.950927734375, 'val_mse': 192.25878904716683, 'min': 183.61858644882838}
+{'epoch': 10, 'train_mse': 182.4300994873047, 'val_mse': 184.27869616967394, 'min': 195.99123060703278}
+{'epoch': 11, 'train_mse': 174.09176635742188, 'val_mse': 177.28364621715733, 'min': 208.35843545993168}
+{'epoch': 12, 'train_mse': 171.77207946777344, 'val_mse': 170.59368083254193, 'min': 220.68367479244867}
+{'epoch': 13, 'train_mse': 165.5581817626953, 'val_mse': 164.79354408040518, 'min': 233.05180958906809}
+{'epoch': 14, 'train_mse': 158.37200927734375, 'val_mse': 159.29849327318772, 'min': 245.40171564420064}
+{'epoch': 15, 'train_mse': 155.81919860839844, 'val_mse': 154.60098499525165, 'min': 257.76628665129346}
+{'epoch': 16, 'train_mse': 151.20188903808594, 'val_mse': 150.34292899651788, 'min': 270.10865699450176}
+10 {'rel_raw': 0.18134309053421022, 'rel_anom': 4.693902397155762, 'mae_K': 2.242489051818848} {'rel_raw': 0.22189355194568633, 'rel_anom': 5.765684318542481, 'mae_K': 2.7844875335693358}
+30 {'rel_raw': 0.12998806685209274, 'rel_anom': 3.3616230487823486, 'mae_K': 1.6278037548065185} {'rel_raw': 0.16827121376991272, 'rel_anom': 4.371784734725952, 'mae_K': 2.0895331382751463}
+50 {'rel_raw': 0.11419042497873307, 'rel_anom': 2.9520859241485597, 'mae_K': 1.451945185661316} {'rel_raw': 0.146025350689888, 'rel_anom': 3.79035964012146, 'mae_K': 1.8127358913421632}
+100 {'rel_raw': 0.10143976807594299, 'rel_anom': 2.621160078048706, 'mae_K': 1.2985383033752442} {'rel_raw': 0.12304272949695587, 'rel_anom': 3.181601333618164, 'mae_K': 1.5180139541625977}
+scripts/audit/rerun_authors_sst.py:189: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  net.load_state_dict(torch.load(ck)); net.eval()

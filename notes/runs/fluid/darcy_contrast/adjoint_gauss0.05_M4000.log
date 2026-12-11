@@ -1,0 +1,19 @@
+adjoint eval: best val 0.0001898713453556411 -> using 100 steps, lr 0.3 lam 0.0
+test Ensemble OI (aware) clean {"mae": 9e-06, "contour_disp_px": 0.040673, "interior_minima_per_field": 0.0}
+test Adjoint descent (100 steps, tuned) clean {"mae": 1.9e-05, "contour_disp_px": 0.089121, "interior_minima_per_field": 0.0}
+test Adjoint descent (3 steps) clean {"mae": 0.000366, "contour_disp_px": 2.023827, "interior_minima_per_field": 0.0}
+test Ensemble OI (aware) noise 0.01 {"mae": 3.5e-05, "contour_disp_px": 0.167528, "interior_minima_per_field": 0.0}
+test Adjoint descent (100 steps, tuned) noise 0.01 {"mae": 5.8e-05, "contour_disp_px": 0.270887, "interior_minima_per_field": 0.0}
+test Adjoint descent (3 steps) noise 0.01 {"mae": 0.000247, "contour_disp_px": 1.370409, "interior_minima_per_field": 0.0}
+test Ensemble OI (aware) noise 0.03 {"mae": 6e-05, "contour_disp_px": 0.291516, "interior_minima_per_field": 0.0}
+test Adjoint descent (100 steps, tuned) noise 0.03 {"mae": 0.000143, "contour_disp_px": 0.684207, "interior_minima_per_field": 0.0}
+test Adjoint descent (3 steps) noise 0.03 {"mae": 0.000236, "contour_disp_px": 1.250606, "interior_minima_per_field": 0.0}
+test Ensemble OI (aware) drop 0.2 {"mae": 1.2e-05, "contour_disp_px": 0.053957, "interior_minima_per_field": 0.0}
+test Adjoint descent (100 steps, tuned) drop 0.2 {"mae": 2.3e-05, "contour_disp_px": 0.106068, "interior_minima_per_field": 0.0}
+test Adjoint descent (3 steps) drop 0.2 {"mae": 0.00036, "contour_disp_px": 1.996282, "interior_minima_per_field": 0.0}
+test Ensemble OI (aware) drop 0.3 {"mae": 1.4e-05, "contour_disp_px": 0.063932, "interior_minima_per_field": 0.0}
+test Adjoint descent (100 steps, tuned) drop 0.3 {"mae": 2.5e-05, "contour_disp_px": 0.117934, "interior_minima_per_field": 0.0}
+test Adjoint descent (3 steps) drop 0.3 {"mae": 0.000361, "contour_disp_px": 2.005606, "interior_minima_per_field": 0.0}
+test Ensemble OI (aware) region 0.2 {"mae": 1.3e-05, "contour_disp_px": 0.05966, "interior_minima_per_field": 0.0}
+test Adjoint descent (100 steps, tuned) region 0.2 {"mae": 2.4e-05, "contour_disp_px": 0.111323, "interior_minima_per_field": 0.0}
+test Adjoint descent (3 steps) region 0.2 {"mae": 0.000357, "contour_disp_px": 1.98608, "interior_minima_per_field": 0.0}

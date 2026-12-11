@@ -1,0 +1,29 @@
+source_nosolver s0 it1000 loss=0.02792 val={"clean": 0.1686602085828781, "drop 0.2": 0.22614359282530272} (223s)
+source_nosolver s0 it2000 loss=0.01846 val={"clean": 0.11908328160643578, "drop 0.2": 0.18292044361050314} (445s)
+source_nosolver s0 it3000 loss=0.01783 val={"clean": 0.11141575084855923, "drop 0.2": 0.1674629396830614} (667s)
+source_nosolver s0 it4000 loss=0.01965 val={"clean": 0.0988368747326044, "drop 0.2": 0.1594801848897567} (889s)
+source_nosolver s0 it5000 loss=0.01748 val={"clean": 0.10391233059076163, "drop 0.2": 0.1619926166649048} (1111s)
+source_nosolver s0 it6000 loss=0.01195 val={"clean": 0.11051420337305619, "drop 0.2": 0.16144963841025645} (1333s)
+source_nosolver s0 it7000 loss=0.02224 val={"clean": 0.0950487287571797, "drop 0.2": 0.1555342277368674} (1555s)
+source_nosolver s0 it8000 loss=0.02233 val={"clean": 0.09694026568188117, "drop 0.2": 0.1573013664724735} (1778s)
+source_nosolver s0 it9000 loss=0.01717 val={"clean": 0.09645538118023139, "drop 0.2": 0.15212686302570197} (2000s)
+source_nosolver s0 it10000 loss=0.01730 val={"clean": 0.0886237255942363, "drop 0.2": 0.14924522704229906} (2222s)
+source_nosolver s0 it11000 loss=0.01913 val={"clean": 0.09612744387525779, "drop 0.2": 0.14947354363707396} (2381s)
+source_nosolver s0 it12000 loss=0.01333 val={"clean": 0.08851694946105663, "drop 0.2": 0.1462041221272487} (2478s)
+source_nosolver s0 it13000 loss=0.01188 val={"clean": 0.08616049917271504, "drop 0.2": 0.14618298970162868} (2575s)
+source_nosolver s0 it14000 loss=0.01696 val={"clean": 0.0855777828166118, "drop 0.2": 0.1454865216062619} (2671s)
+source_nosolver s0 it15000 loss=0.01087 val={"clean": 0.08602299369298495, "drop 0.2": 0.145547640724824} (2768s)
+test Green source kriging (no network) clean {"mae_k": 1.2615, "max_k": 3.7743, "contour_disp_px": 10.1593, "band_violation_rate": 0.0, "interior_minima_per_field": 0.0}
+test PhysGeo-S_nosolver clean {"mae_k": 0.0847, "max_k": 0.8477, "contour_disp_px": 0.8008, "band_violation_rate": 0.0006, "interior_minima_per_field": 1.05}
+test Green source kriging (no network) noise 0.5K {"mae_k": 5.0713, "max_k": 16.3006, "contour_disp_px": 29.9282, "band_violation_rate": 0.0, "interior_minima_per_field": 0.0}
+test PhysGeo-S_nosolver noise 0.5K {"mae_k": 0.289, "max_k": 2.1797, "contour_disp_px": 2.898, "band_violation_rate": 0.0137, "interior_minima_per_field": 3.235}
+test Green source kriging (no network) drop 0.2 {"mae_k": 1.1171, "max_k": 4.1206, "contour_disp_px": 9.0877, "band_violation_rate": 0.0, "interior_minima_per_field": 0.0}
+test PhysGeo-S_nosolver drop 0.2 {"mae_k": 0.1499, "max_k": 2.8841, "contour_disp_px": 1.3585, "band_violation_rate": 0.0006, "interior_minima_per_field": 1.065}
+ood Green source kriging (no network) clean {"mae_k": 1.2316, "max_k": 4.1635, "contour_disp_px": 9.991, "band_violation_rate": 0.0, "interior_minima_per_field": 0.0}
+ood PhysGeo-S_nosolver clean {"mae_k": 0.0901, "max_k": 0.9586, "contour_disp_px": 0.8623, "band_violation_rate": 0.0019, "interior_minima_per_field": 0.54}
+ood Green source kriging (no network) noise 0.5K {"mae_k": 5.1924, "max_k": 15.3808, "contour_disp_px": 30.2155, "band_violation_rate": 0.0, "interior_minima_per_field": 0.0}
+ood PhysGeo-S_nosolver noise 0.5K {"mae_k": 0.2972, "max_k": 3.5154, "contour_disp_px": 2.8615, "band_violation_rate": 0.0894, "interior_minima_per_field": 3.085}
+ood Green source kriging (no network) drop 0.2 {"mae_k": 1.0776, "max_k": 6.151, "contour_disp_px": 8.7983, "band_violation_rate": 0.0, "interior_minima_per_field": 0.0}
+ood PhysGeo-S_nosolver drop 0.2 {"mae_k": 0.1564, "max_k": 5.3283, "contour_disp_px": 1.4074, "band_violation_rate": 0.0, "interior_minima_per_field": 0.845}
+scripts/tfrhss_source.py:218: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(OUT / f'source{tag}_s{seed}' / 'best.pt', map_location=dev)); model.eval()

@@ -1,0 +1,32 @@
+test PhysGeo-S clean {"mae": 0.000178, "contour_disp_px": 0.773879, "interior_minima_per_field": 0.0}
+test PhysGeo-S noise 0.01 {"mae": 0.000185, "contour_disp_px": 0.804991, "interior_minima_per_field": 0.0}
+test PhysGeo-S noise 0.03 {"mae": 0.00023, "contour_disp_px": 1.01449, "interior_minima_per_field": 0.0}
+test PhysGeo-S drop 0.2 {"mae": 0.000229, "contour_disp_px": 1.011293, "interior_minima_per_field": 0.0}
+test PhysGeo-S drop 0.3 {"mae": 0.000263, "contour_disp_px": 1.167805, "interior_minima_per_field": 0.0}
+test PhysGeo-S region 0.2 {"mae": 0.000247, "contour_disp_px": 1.11057, "interior_minima_per_field": 0.0}
+ood_forcing PhysGeo-S clean {"mae": 0.000326, "contour_disp_px": 1.008547, "interior_minima_per_field": 0.0}
+ood_forcing PhysGeo-S | told f=1, g=0 (wrong if OOD) clean {"mae": 0.000646, "contour_disp_px": 1.8973, "interior_minima_per_field": 0.0}
+ood_forcing PhysGeo-S noise 0.01 {"mae": 0.000331, "contour_disp_px": 1.02468, "interior_minima_per_field": 0.0}
+ood_forcing PhysGeo-S | told f=1, g=0 (wrong if OOD) noise 0.01 {"mae": 0.000653, "contour_disp_px": 1.906574, "interior_minima_per_field": 0.0}
+ood_forcing PhysGeo-S noise 0.03 {"mae": 0.000353, "contour_disp_px": 1.102415, "interior_minima_per_field": 0.0}
+ood_forcing PhysGeo-S | told f=1, g=0 (wrong if OOD) noise 0.03 {"mae": 0.000685, "contour_disp_px": 2.042752, "interior_minima_per_field": 0.0}
+ood_forcing PhysGeo-S drop 0.2 {"mae": 0.00038, "contour_disp_px": 1.185059, "interior_minima_per_field": 0.0}
+ood_forcing PhysGeo-S | told f=1, g=0 (wrong if OOD) drop 0.2 {"mae": 0.000721, "contour_disp_px": 2.160529, "interior_minima_per_field": 0.0}
+ood_forcing PhysGeo-S drop 0.3 {"mae": 0.000419, "contour_disp_px": 1.323961, "interior_minima_per_field": 0.0}
+ood_forcing PhysGeo-S | told f=1, g=0 (wrong if OOD) drop 0.3 {"mae": 0.000772, "contour_disp_px": 2.35948, "interior_minima_per_field": 0.0}
+ood_forcing PhysGeo-S region 0.2 {"mae": 0.000409, "contour_disp_px": 1.278298, "interior_minima_per_field": 0.0}
+ood_forcing PhysGeo-S | told f=1, g=0 (wrong if OOD) region 0.2 {"mae": 0.000764, "contour_disp_px": 2.331208, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S clean {"mae": 0.000212, "contour_disp_px": 0.914879, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S | told f=1, g=0 (wrong if OOD) clean {"mae": 0.000707, "contour_disp_px": 3.390713, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S noise 0.01 {"mae": 0.000218, "contour_disp_px": 0.941767, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S | told f=1, g=0 (wrong if OOD) noise 0.01 {"mae": 0.000713, "contour_disp_px": 3.426193, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S noise 0.03 {"mae": 0.000259, "contour_disp_px": 1.130819, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S | told f=1, g=0 (wrong if OOD) noise 0.03 {"mae": 0.000744, "contour_disp_px": 3.57096, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S drop 0.2 {"mae": 0.000273, "contour_disp_px": 1.200731, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S | told f=1, g=0 (wrong if OOD) drop 0.2 {"mae": 0.00077, "contour_disp_px": 3.657369, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S drop 0.3 {"mae": 0.000311, "contour_disp_px": 1.389615, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S | told f=1, g=0 (wrong if OOD) drop 0.3 {"mae": 0.000821, "contour_disp_px": 3.861094, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S region 0.2 {"mae": 0.000288, "contour_disp_px": 1.280482, "interior_minima_per_field": 0.0}
+ood_bc PhysGeo-S | told f=1, g=0 (wrong if OOD) region 0.2 {"mae": 0.000811, "contour_disp_px": 3.835522, "interior_minima_per_field": 0.0}
+scripts/darcy_source.py:143: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(OUT / f'source{tag}_s{seed}' / 'best.pt', map_location=dev)); model.eval()

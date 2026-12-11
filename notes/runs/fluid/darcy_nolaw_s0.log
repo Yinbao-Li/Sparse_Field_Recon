@@ -1,0 +1,55 @@
+darcy s1 phys init val 0.00686
+darcy s1 phys it500 loss=0.01052 val=0.00685 (16s)
+darcy s1 phys it1000 loss=0.01122 val=0.00678 (31s)
+darcy s1 phys it1500 loss=0.01216 val=0.00676 (46s)
+darcy s1 phys it2000 loss=0.01204 val=0.00676 (62s)
+darcy s1 phys it2500 loss=0.01261 val=0.00675 (77s)
+darcy s1 phys it3000 loss=0.01165 val=0.00675 (92s)
+darcy s1 phys it3500 loss=0.01139 val=0.00675 (108s)
+darcy s1 phys it4000 loss=0.01099 val=0.00675 (123s)
+darcy s2 phys init val 0.05352
+scripts/physgeo_fluid.py:144: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  st = torch.load(RUNS / task / f's1{VAR}_s{seed}' / 'best.pt', map_location=dev)
+darcy s2 phys it500 loss=0.06555 val=0.03458 (23s)
+darcy s2 phys it1000 loss=0.05927 val=0.03320 (45s)
+darcy s2 phys it1500 loss=0.06465 val=0.03006 (68s)
+darcy s2 phys it2000 loss=0.05814 val=0.02800 (90s)
+darcy s2 phys it2500 loss=0.05754 val=0.02661 (113s)
+darcy s2 phys it3000 loss=0.04651 val=0.02525 (136s)
+darcy s2 phys it3500 loss=0.04166 val=0.02472 (158s)
+darcy s2 phys it4000 loss=0.04634 val=0.02453 (181s)
+darcy transport geo init val 0.02453
+scripts/physgeo_fluid.py:144: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  st = torch.load(RUNS / task / f's1{VAR}_s{seed}' / 'best.pt', map_location=dev)
+scripts/physgeo_fluid.py:148: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  net.load_state_dict(torch.load(RUNS / task / f's2{VAR}_s{seed}' / 'best.pt', map_location=dev))
+darcy transport geo it500 loss=0.04293 val=0.02300 (25s)
+darcy transport geo it1000 loss=0.03820 val=0.02192 (49s)
+darcy transport geo it1500 loss=0.03683 val=0.02099 (74s)
+darcy transport geo it2000 loss=0.03981 val=0.02056 (98s)
+darcy transport geo it2500 loss=0.03603 val=0.02007 (123s)
+darcy transport geo it3000 loss=0.03950 val=0.01980 (147s)
+darcy transport geo it3500 loss=0.05551 val=0.01968 (172s)
+darcy transport geo it4000 loss=0.03621 val=0.01962 (196s)
+darcy RecFNO (mean-fill) clean {"mae": 7e-05, "contour_disp_px": 0.33578, "interior_minima_per_field": 3.085}
+darcy PhysGeo-R s2 clean {"mae": 7e-05, "contour_disp_px": 0.33083, "interior_minima_per_field": 0.025}
+darcy transport geo clean {"mae": 7e-05, "contour_disp_px": 0.33083, "interior_minima_per_field": 0.025}
+darcy RecFNO (mean-fill) noise 0.01 {"mae": 0.0001, "contour_disp_px": 0.47841, "interior_minima_per_field": 3.0}
+darcy PhysGeo-R s2 noise 0.01 {"mae": 0.00011, "contour_disp_px": 0.54579, "interior_minima_per_field": 0.055}
+darcy transport geo noise 0.01 {"mae": 0.00011, "contour_disp_px": 0.53119, "interior_minima_per_field": 0.025}
+darcy RecFNO (mean-fill) noise 0.03 {"mae": 0.00019, "contour_disp_px": 0.9795, "interior_minima_per_field": 3.615}
+darcy PhysGeo-R s2 noise 0.03 {"mae": 0.00017, "contour_disp_px": 0.88674, "interior_minima_per_field": 0.14}
+darcy transport geo noise 0.03 {"mae": 0.00017, "contour_disp_px": 0.85657, "interior_minima_per_field": 0.065}
+darcy RecFNO (mean-fill) drop 0.2 {"mae": 0.00046, "contour_disp_px": 2.6017, "interior_minima_per_field": 23.83}
+darcy PhysGeo-R s2 drop 0.2 {"mae": 0.00021, "contour_disp_px": 1.07587, "interior_minima_per_field": 0.355}
+darcy transport geo drop 0.2 {"mae": 0.00016, "contour_disp_px": 0.81997, "interior_minima_per_field": 0.115}
+darcy RecFNO (mean-fill) drop 0.3 {"mae": 0.00064, "contour_disp_px": 3.55627, "interior_minima_per_field": 37.57}
+darcy PhysGeo-R s2 drop 0.3 {"mae": 0.00026, "contour_disp_px": 1.36162, "interior_minima_per_field": 0.5}
+darcy transport geo drop 0.3 {"mae": 0.0002, "contour_disp_px": 1.00647, "interior_minima_per_field": 0.175}
+darcy RecFNO (mean-fill) region 0.2 {"mae": 0.00046, "contour_disp_px": 2.56192, "interior_minima_per_field": 35.2}
+darcy PhysGeo-R s2 region 0.2 {"mae": 0.00022, "contour_disp_px": 1.15079, "interior_minima_per_field": 0.34}
+darcy transport geo region 0.2 {"mae": 0.00017, "contour_disp_px": 0.8753, "interior_minima_per_field": 0.13}
+scripts/physgeo_fluid.py:222: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  s2.load_state_dict(torch.load(RUNS / task / f's2{VAR}_s{seed}' / 'best.pt', map_location=dev)); s2.eval()
+scripts/physgeo_fluid.py:228: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  m.load_state_dict(torch.load(p, map_location=dev)); trs[arm] = m.eval()

@@ -1,0 +1,66 @@
+{
+  "test": {
+    "clean": {
+      "mae_k": 0.09443525665664673,
+      "contour_disp_px": 0.8958319897059689,
+      "band_violation_rate": 0.0,
+      "interior_minima_per_field": 0.004999999888241291
+    },
+    "noise 0.5K": {
+      "mae_k": 0.29759393574523924,
+      "contour_disp_px": 2.934234399006147,
+      "band_violation_rate": 0.0006249999860301614,
+      "interior_minima_per_field": 0.014999999664723873
+    },
+    "drop 0.2": {
+      "mae_k": 0.15634443744659424,
+      "contour_disp_px": 1.4440673069686794,
+      "band_violation_rate": 0.0,
+      "interior_minima_per_field": 0.014999999664723873
+    },
+    "drop 0.3": {
+      "mae_k": 0.1980021774787903,
+      "contour_disp_px": 1.825339484875178,
+      "band_violation_rate": 0.0,
+      "interior_minima_per_field": 0.004999999888241291
+    },
+    "region 0.2": {
+      "mae_k": 0.19127362159347533,
+      "contour_disp_px": 1.7137743402264198,
+      "band_violation_rate": 0.0,
+      "interior_minima_per_field": 0.0
+    }
+  },
+  "ood": {
+    "clean": {
+      "mae_k": 0.0945345941734314,
+      "contour_disp_px": 0.8893032706303718,
+      "band_violation_rate": 0.0006249999860301614,
+      "interior_minima_per_field": 0.009999999776482582
+    },
+    "noise 0.5K": {
+      "mae_k": 0.2977065793304443,
+      "contour_disp_px": 2.749044197352337,
+      "band_violation_rate": 0.0,
+      "interior_minima_per_field": 0.019999999552965164
+    },
+    "drop 0.2": {
+      "mae_k": 0.15614821113204955,
+      "contour_disp_px": 1.41105828000551,
+      "band_violation_rate": 0.0,
+      "interior_minima_per_field": 0.014999999664723873
+    },
+    "drop 0.3": {
+      "mae_k": 0.1973691389465332,
+      "contour_disp_px": 1.763769678742261,
+      "band_violation_rate": 0.0,
+      "interior_minima_per_field": 0.004999999888241291
+    },
+    "region 0.2": {
+      "mae_k": 0.17825817139816283,
+      "contour_disp_px": 1.5518642394917157,
+      "band_violation_rate": 0.0,
+      "interior_minima_per_field": 0.004999999888241291
+    }
+  }
+}

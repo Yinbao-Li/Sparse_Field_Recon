@@ -1,0 +1,12 @@
+{
+  "dataset": "cylinder_wake",
+  "file": "Cy_Taira.pickle",
+  "total": 5000,
+  "train": [0, 3500],
+  "val": [3500, 4250],
+  "test": [4250, 5000],
+  "field_shape": [112, 192],
+  "sensor_positions_4": [[56, 37], [53, 40], [59, 43], [50, 47]],
+  "sensor_positions_8": [[56, 37], [53, 40], [59, 43], [50, 47], [62, 50], [47, 60], [65, 57], [44, 65]],
+  "normalize": {"mean": 0, "std": 1}
+}

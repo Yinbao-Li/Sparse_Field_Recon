@@ -1,0 +1,62 @@
+[
+ {
+  "product": "oisst_monthly",
+  "utc": "2026-12-08T02:13:19",
+  "sigma": 0.5,
+  "oi": 0.5813916102051735,
+  "product_raw": 0.5223800006012121,
+  "product_corrected": 0.5205135252326727,
+  "relative_margin": 0.10471097949111595,
+  "prediction": "learner beats OI",
+  "n_periods": 48,
+  "prereg_sha256": "61044a9bcca9e099e38b39168ba317c5a26f7949c6236f733e28c48f408375c2"
+ },
+ {
+  "product": "hadisst",
+  "utc": "2026-12-08T02:13:35",
+  "sigma": 0.4,
+  "oi": 0.5732382548352083,
+  "product_raw": 0.5991758592426777,
+  "product_corrected": 0.5615155349175135,
+  "relative_margin": 0.02044999582427518,
+  "prediction": "learner does not beat OI",
+  "n_periods": 48,
+  "prereg_sha256": "61044a9bcca9e099e38b39168ba317c5a26f7949c6236f733e28c48f408375c2"
+ },
+ {
+  "product": "cobe2",
+  "utc": "2026-12-08T02:31:42",
+  "sigma": 0.3,
+  "oi": 0.5571716794123253,
+  "product_raw": 0.5653036329895258,
+  "product_corrected": 0.5448803938925266,
+  "relative_margin": 0.022060140480870852,
+  "prediction": "learner does not beat OI",
+  "n_periods": 48,
+  "prereg_sha256": "61044a9bcca9e099e38b39168ba317c5a26f7949c6236f733e28c48f408375c2"
+ },
+ {
+  "product": "ersst5",
+  "utc": "2026-12-08T02:31:59",
+  "sigma": 0.3,
+  "oi": 0.5708823353052139,
+  "product_raw": 0.5831913265089194,
+  "product_corrected": 0.5696528553962708,
+  "relative_margin": 0.002153648541753972,
+  "prediction": "learner does not beat OI",
+  "n_periods": 48,
+  "prereg_sha256": "61044a9bcca9e099e38b39168ba317c5a26f7949c6236f733e28c48f408375c2"
+ },
+ {
+  "product": "ncep1",
+  "utc": "2026-12-08T02:34:23",
+  "sigma": 0.5,
+  "oi": 0.591664487918218,
+  "product_raw": 0.8838477154572805,
+  "product_corrected": 0.5696587171157201,
+  "relative_margin": 0.03719298901971551,
+  "prediction": "no prediction",
+  "n_periods": 300,
+  "prereg_sha256": "61044a9bcca9e099e38b39168ba317c5a26f7949c6236f733e28c48f408375c2"
+ }
+]

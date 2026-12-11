@@ -1,0 +1,32 @@
+2026-12-01 15:34:25.547356: I tensorflow/core/util/port.cc:110] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-01 15:34:25.548702: I tensorflow/tsl/cuda/cudart_stub.cc:28] Could not find cuda drivers on your machine, GPU will not be used.
+2026-12-01 15:34:25.573505: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-01 15:34:25.956137: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+n_sdf=4 trainable=4.73M
+init val {"drop 0.2": 1.0118, "region 0.2": 1.5513, "noise 0.5K": 0.4097}
+scripts/train_sst_robust.py:40: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(path, map_location=dev)
+it500 loss=0.5004K val {"drop 0.2": 0.5745, "region 0.2": 0.6558, "noise 0.5K": 0.4514} (107s)
+it1000 loss=0.5301K val {"drop 0.2": 0.5298, "region 0.2": 0.5852, "noise 0.5K": 0.4147} (206s)
+it1500 loss=0.4754K val {"drop 0.2": 0.5012, "region 0.2": 0.5534, "noise 0.5K": 0.4047} (304s)
+it2000 loss=0.4711K val {"drop 0.2": 0.489, "region 0.2": 0.5313, "noise 0.5K": 0.4083} (403s)
+it2500 loss=0.4187K val {"drop 0.2": 0.4729, "region 0.2": 0.5144, "noise 0.5K": 0.4} (502s)
+it3000 loss=0.4256K val {"drop 0.2": 0.4786, "region 0.2": 0.5075, "noise 0.5K": 0.3972} (600s)
+it3500 loss=0.4062K val {"drop 0.2": 0.4627, "region 0.2": 0.496, "noise 0.5K": 0.3929} (700s)
+it4000 loss=0.4387K val {"drop 0.2": 0.4559, "region 0.2": 0.4868, "noise 0.5K": 0.3959} (798s)
+it4500 loss=0.4536K val {"drop 0.2": 0.4423, "region 0.2": 0.4711, "noise 0.5K": 0.3897} (897s)
+it5000 loss=0.3960K val {"drop 0.2": 0.4402, "region 0.2": 0.4774, "noise 0.5K": 0.3893} (999s)
+it5500 loss=0.4174K val {"drop 0.2": 0.4285, "region 0.2": 0.4531, "noise 0.5K": 0.3846} (1098s)
+it6000 loss=0.3885K val {"drop 0.2": 0.4169, "region 0.2": 0.4406, "noise 0.5K": 0.3794} (1196s)
+it6500 loss=0.3752K val {"drop 0.2": 0.4198, "region 0.2": 0.4444, "noise 0.5K": 0.3842} (1295s)
+it7000 loss=0.3718K val {"drop 0.2": 0.4084, "region 0.2": 0.4296, "noise 0.5K": 0.3794} (1394s)
+it7500 loss=0.3716K val {"drop 0.2": 0.402, "region 0.2": 0.4227, "noise 0.5K": 0.3772} (1476s)
+it8000 loss=0.3694K val {"drop 0.2": 0.3994, "region 0.2": 0.4183, "noise 0.5K": 0.3773} (1544s)
+it8500 loss=0.3603K val {"drop 0.2": 0.398, "region 0.2": 0.4167, "noise 0.5K": 0.378} (1612s)
+it9000 loss=0.3777K val {"drop 0.2": 0.3949, "region 0.2": 0.4122, "noise 0.5K": 0.3766} (1688s)
+it9500 loss=0.3625K val {"drop 0.2": 0.3921, "region 0.2": 0.4092, "noise 0.5K": 0.3751} (1767s)
+it10000 loss=0.3582K val {"drop 0.2": 0.394, "region 0.2": 0.4103, "noise 0.5K": 0.3769} (1859s)
+it10500 loss=0.3583K val {"drop 0.2": 0.3921, "region 0.2": 0.4084, "noise 0.5K": 0.3754} (1947s)
+it11000 loss=0.3521K val {"drop 0.2": 0.3916, "region 0.2": 0.4078, "noise 0.5K": 0.3751} (2007s)
+it11220 loss=0.3456K val {"drop 0.2": 0.3915, "region 0.2": 0.4078, "noise 0.5K": 0.375} (2035s)

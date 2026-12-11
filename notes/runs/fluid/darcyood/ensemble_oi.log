@@ -1,0 +1,42 @@
+test sample 0
+test sample 50
+test sample 100
+test sample 150
+test aware clean {"mae": 0.000194, "contour_disp_px": 0.831248, "interior_minima_per_field": 0.01}
+test aware noise 0.01 {"mae": 0.000205, "contour_disp_px": 0.887601, "interior_minima_per_field": 0.0}
+test aware noise 0.03 {"mae": 0.000257, "contour_disp_px": 1.138171, "interior_minima_per_field": 0.0}
+test aware drop 0.2 {"mae": 0.000236, "contour_disp_px": 1.034805, "interior_minima_per_field": 0.0}
+test aware drop 0.3 {"mae": 0.000262, "contour_disp_px": 1.156786, "interior_minima_per_field": 0.0}
+test aware region 0.2 {"mae": 0.000258, "contour_disp_px": 1.143354, "interior_minima_per_field": 0.005}
+ood_forcing sample 0
+ood_forcing sample 50
+ood_forcing sample 100
+ood_forcing sample 150
+ood_forcing aware clean {"mae": 0.000249, "contour_disp_px": 0.788041, "interior_minima_per_field": 0.0}
+ood_forcing aware noise 0.01 {"mae": 0.000257, "contour_disp_px": 0.818295, "interior_minima_per_field": 0.005}
+ood_forcing aware noise 0.03 {"mae": 0.000304, "contour_disp_px": 0.974989, "interior_minima_per_field": 0.0}
+ood_forcing aware drop 0.2 {"mae": 0.000306, "contour_disp_px": 0.9687, "interior_minima_per_field": 0.01}
+ood_forcing aware drop 0.3 {"mae": 0.000339, "contour_disp_px": 1.074896, "interior_minima_per_field": 0.01}
+ood_forcing aware region 0.2 {"mae": 0.000322, "contour_disp_px": 1.023529, "interior_minima_per_field": 0.0}
+ood_forcing blind clean {"mae": 0.000282, "contour_disp_px": 0.882644, "interior_minima_per_field": 0.22}
+ood_forcing blind noise 0.01 {"mae": 0.000289, "contour_disp_px": 0.907565, "interior_minima_per_field": 0.22}
+ood_forcing blind noise 0.03 {"mae": 0.000338, "contour_disp_px": 1.0677, "interior_minima_per_field": 0.135}
+ood_forcing blind drop 0.2 {"mae": 0.000351, "contour_disp_px": 1.10218, "interior_minima_per_field": 0.41}
+ood_forcing blind drop 0.3 {"mae": 0.000397, "contour_disp_px": 1.255077, "interior_minima_per_field": 0.305}
+ood_forcing blind region 0.2 {"mae": 0.000373, "contour_disp_px": 1.190489, "interior_minima_per_field": 0.23}
+ood_bc sample 0
+ood_bc sample 50
+ood_bc sample 100
+ood_bc sample 150
+ood_bc aware clean {"mae": 0.000198, "contour_disp_px": 0.815749, "interior_minima_per_field": 0.015}
+ood_bc aware noise 0.01 {"mae": 0.00021, "contour_disp_px": 0.874069, "interior_minima_per_field": 0.02}
+ood_bc aware noise 0.03 {"mae": 0.000265, "contour_disp_px": 1.137441, "interior_minima_per_field": 0.015}
+ood_bc aware drop 0.2 {"mae": 0.000244, "contour_disp_px": 1.032906, "interior_minima_per_field": 0.01}
+ood_bc aware drop 0.3 {"mae": 0.000275, "contour_disp_px": 1.17515, "interior_minima_per_field": 0.0}
+ood_bc aware region 0.2 {"mae": 0.000261, "contour_disp_px": 1.120693, "interior_minima_per_field": 0.015}
+ood_bc blind clean {"mae": 0.000567, "contour_disp_px": 2.617049, "interior_minima_per_field": 0.065}
+ood_bc blind noise 0.01 {"mae": 0.000576, "contour_disp_px": 2.65988, "interior_minima_per_field": 0.05}
+ood_bc blind noise 0.03 {"mae": 0.000629, "contour_disp_px": 2.905089, "interior_minima_per_field": 0.02}
+ood_bc blind drop 0.2 {"mae": 0.000625, "contour_disp_px": 2.88179, "interior_minima_per_field": 0.055}
+ood_bc blind drop 0.3 {"mae": 0.000663, "contour_disp_px": 3.055685, "interior_minima_per_field": 0.045}
+ood_bc blind region 0.2 {"mae": 0.000654, "contour_disp_px": 3.010317, "interior_minima_per_field": 0.01}

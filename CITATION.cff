@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "When does a learned reconstructor beat the Bayes estimate?"
+message: "If you use this software, please cite the accompanying manuscript."
+authors:
+  - family-names: Li
+    given-names: Yinbao
+type: software
+license: MIT
+repository-code: "https://github.com/Yinbao-Li/Sparse_Field_Recon"

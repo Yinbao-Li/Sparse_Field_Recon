@@ -1,0 +1,23 @@
+2026-12-01 14:38:41.307240: I tensorflow/core/util/port.cc:110] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-01 14:38:41.308609: I tensorflow/tsl/cuda/cudart_stub.cc:28] Could not find cuda drivers on your machine, GPU will not be used.
+2026-12-01 14:38:41.333497: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-01 14:38:41.716181: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+OI 1e-07 {'clean': 0.3774122190475464, 'drop 0.2': 0.39019781589508057}
+OI 1e-06 {'clean': 0.37671353697776794, 'drop 0.2': 0.3896313977241516}
+OI 1e-05 {'clean': 0.37171927094459534, 'drop 0.2': 0.38543715596199035}
+OI 0.0001 {'clean': 0.3653760480880737, 'drop 0.2': 0.3792343628406525}
+POD 20 0.0001 {'clean': 0.43164232492446897, 'drop 0.2': 0.43921013474464415}
+POD 20 0.001 {'clean': 0.42392459630966184, 'drop 0.2': 0.42930484890937803}
+POD 20 0.01 {'clean': 0.4775487279891968, 'drop 0.2': 0.4890570390224457}
+POD 40 0.0001 {'clean': 0.41378717541694643, 'drop 0.2': 0.42503598928451536}
+POD 40 0.001 {'clean': 0.4108149480819702, 'drop 0.2': 0.418966943025589}
+POD 40 0.01 {'clean': 0.47596764683723447, 'drop 0.2': 0.48795336961746216}
+POD 80 0.0001 {'clean': 0.39257370233535765, 'drop 0.2': 0.4030080008506775}
+POD 80 0.001 {'clean': 0.401458215713501, 'drop 0.2': 0.41167428612709045}
+POD 80 0.01 {'clean': 0.47496872186660766, 'drop 0.2': 0.4872891402244568}
+POD 120 0.0001 {'clean': 0.3824856066703796, 'drop 0.2': 0.3930071628093719}
+POD 120 0.001 {'clean': 0.4000187003612518, 'drop 0.2': 0.4107042038440704}
+POD 120 0.01 {'clean': 0.47504905343055726, 'drop 0.2': 0.48741368293762205}
+{"model": "Optimal interpolation (reg=0.0001)", "clean": 0.403, "noise 0.1K": 0.4048, "noise 0.25K": 0.4131, "noise 0.5K": 0.4326, "noise 1.0K": 0.4674, "drop 0.1": 0.4102, "drop 0.2": 0.4175, "drop 0.3": 0.4262, "region 0.1": 0.4129, "region 0.2": 0.4253, "region 0.3": 0.4373}
+{"model": "Gappy POD (r=120, ridge=0.0001)", "clean": 0.4229, "noise 0.1K": 0.4239, "noise 0.25K": 0.4286, "noise 0.5K": 0.442, "noise 1.0K": 0.4711, "drop 0.1": 0.428, "drop 0.2": 0.4334, "drop 0.3": 0.4403, "region 0.1": 0.4308, "region 0.2": 0.4414, "region 0.3": 0.4518}

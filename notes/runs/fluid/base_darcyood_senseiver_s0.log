@@ -1,0 +1,39 @@
+darcyood senseiver s0 it1000 loss=0.07964 val=0.07515 (113s)
+darcyood senseiver s0 it2000 loss=0.04321 val=0.03483 (227s)
+darcyood senseiver s0 it3000 loss=0.03390 val=0.02914 (340s)
+darcyood senseiver s0 it4000 loss=0.03254 val=0.03064 (453s)
+darcyood senseiver s0 it5000 loss=0.02979 val=0.02635 (566s)
+darcyood senseiver s0 it6000 loss=0.03176 val=0.02652 (679s)
+darcyood senseiver s0 it7000 loss=0.02806 val=0.02698 (792s)
+darcyood senseiver s0 it8000 loss=0.03021 val=0.02639 (905s)
+darcyood senseiver s0 it9000 loss=0.02519 val=0.02308 (1018s)
+darcyood senseiver s0 it10000 loss=0.02520 val=0.02336 (1131s)
+darcyood senseiver s0 it11000 loss=0.02743 val=0.02429 (1244s)
+darcyood senseiver s0 it12000 loss=0.02385 val=0.02212 (1351s)
+darcyood senseiver s0 it13000 loss=0.02309 val=0.02202 (1465s)
+darcyood senseiver s0 it14000 loss=0.02284 val=0.02126 (1580s)
+darcyood senseiver s0 it15000 loss=0.02122 val=0.02132 (1695s)
+darcyood senseiver test clean {"mae": 0.000194, "contour_disp_px": 0.85359, "interior_minima_per_field": 0.39}
+darcyood senseiver test noise 0.01 {"mae": 0.000199, "contour_disp_px": 0.882977, "interior_minima_per_field": 0.38}
+darcyood senseiver test noise 0.03 {"mae": 0.000238, "contour_disp_px": 1.07107, "interior_minima_per_field": 0.425}
+darcyood senseiver test drop 0.2 {"mae": 0.00023, "contour_disp_px": 1.027402, "interior_minima_per_field": 0.51}
+darcyood senseiver test drop 0.3 {"mae": 0.000257, "contour_disp_px": 1.15054, "interior_minima_per_field": 0.535}
+darcyood senseiver test region 0.2 {"mae": 0.000247, "contour_disp_px": 1.106724, "interior_minima_per_field": 0.445}
+darcyood senseiver ood_forcing clean {"mae": 0.000497, "contour_disp_px": 1.523379, "interior_minima_per_field": 1.815}
+darcyood senseiver ood_forcing noise 0.01 {"mae": 0.000501, "contour_disp_px": 1.53509, "interior_minima_per_field": 1.855}
+darcyood senseiver ood_forcing noise 0.03 {"mae": 0.000523, "contour_disp_px": 1.615879, "interior_minima_per_field": 1.845}
+darcyood senseiver ood_forcing drop 0.2 {"mae": 0.000542, "contour_disp_px": 1.68137, "interior_minima_per_field": 1.85}
+darcyood senseiver ood_forcing drop 0.3 {"mae": 0.000573, "contour_disp_px": 1.803125, "interior_minima_per_field": 1.795}
+darcyood senseiver ood_forcing region 0.2 {"mae": 0.000567, "contour_disp_px": 1.771218, "interior_minima_per_field": 1.94}
+darcyood senseiver ood_bc clean {"mae": 0.000675, "contour_disp_px": 3.160393, "interior_minima_per_field": 1.58}
+darcyood senseiver ood_bc noise 0.01 {"mae": 0.000678, "contour_disp_px": 3.179219, "interior_minima_per_field": 1.565}
+darcyood senseiver ood_bc noise 0.03 {"mae": 0.000701, "contour_disp_px": 3.305122, "interior_minima_per_field": 1.505}
+darcyood senseiver ood_bc drop 0.2 {"mae": 0.000718, "contour_disp_px": 3.355476, "interior_minima_per_field": 1.875}
+darcyood senseiver ood_bc drop 0.3 {"mae": 0.000752, "contour_disp_px": 3.507183, "interior_minima_per_field": 1.76}
+darcyood senseiver ood_bc region 0.2 {"mae": 0.000749, "contour_disp_px": 3.491589, "interior_minima_per_field": 1.63}
+<python-env>/lib/python3.8/site-packages/torch/nn/modules/transformer.py:307: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(f"enable_nested_tensor is True, but self.use_nested_tensor is False because {why_not_sparsity_fast_path}")
+<python-env>/lib/python3.8/site-packages/torch/nn/modules/transformer.py:307: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(f"enable_nested_tensor is True, but self.use_nested_tensor is False because {why_not_sparsity_fast_path}")
+scripts/baselines_sparse.py:170: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  m.load_state_dict(torch.load(P.RUNS / task / f'base_{model}_s{seed}' / 'best.pt', map_location=dev)); m.eval()

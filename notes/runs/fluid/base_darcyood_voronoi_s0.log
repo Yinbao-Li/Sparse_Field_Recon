@@ -1,0 +1,35 @@
+darcyood voronoi s0 it1000 loss=0.05969 val=0.05463 (207s)
+darcyood voronoi s0 it2000 loss=0.08742 val=0.05496 (413s)
+darcyood voronoi s0 it3000 loss=0.05839 val=0.03960 (618s)
+darcyood voronoi s0 it4000 loss=0.05358 val=0.03754 (822s)
+darcyood voronoi s0 it5000 loss=0.05605 val=0.04186 (1060s)
+darcyood voronoi s0 it6000 loss=0.05345 val=0.03192 (1322s)
+darcyood voronoi s0 it7000 loss=0.04500 val=0.03261 (1554s)
+darcyood voronoi s0 it8000 loss=0.03784 val=0.03148 (1761s)
+darcyood voronoi s0 it9000 loss=0.03962 val=0.02957 (1965s)
+darcyood voronoi s0 it10000 loss=0.03677 val=0.02863 (2170s)
+darcyood voronoi s0 it11000 loss=0.04257 val=0.03018 (2374s)
+darcyood voronoi s0 it12000 loss=0.03466 val=0.02730 (2578s)
+darcyood voronoi s0 it13000 loss=0.03173 val=0.02703 (2782s)
+darcyood voronoi s0 it14000 loss=0.03174 val=0.02664 (2987s)
+darcyood voronoi s0 it15000 loss=0.03329 val=0.02659 (3183s)
+darcyood voronoi test clean {"mae": 0.000214, "contour_disp_px": 0.930504, "interior_minima_per_field": 6.23}
+darcyood voronoi test noise 0.01 {"mae": 0.000223, "contour_disp_px": 0.971363, "interior_minima_per_field": 6.22}
+darcyood voronoi test noise 0.03 {"mae": 0.000276, "contour_disp_px": 1.211719, "interior_minima_per_field": 6.545}
+darcyood voronoi test drop 0.2 {"mae": 0.000303, "contour_disp_px": 1.357799, "interior_minima_per_field": 21.700001}
+darcyood voronoi test drop 0.3 {"mae": 0.000364, "contour_disp_px": 1.637171, "interior_minima_per_field": 32.02}
+darcyood voronoi test region 0.2 {"mae": 0.00033, "contour_disp_px": 1.500061, "interior_minima_per_field": 22.565001}
+darcyood voronoi ood_forcing clean {"mae": 0.000898, "contour_disp_px": 3.1938, "interior_minima_per_field": 39.755001}
+darcyood voronoi ood_forcing noise 0.01 {"mae": 0.000902, "contour_disp_px": 3.208553, "interior_minima_per_field": 39.75}
+darcyood voronoi ood_forcing noise 0.03 {"mae": 0.000929, "contour_disp_px": 3.288672, "interior_minima_per_field": 40.395}
+darcyood voronoi ood_forcing drop 0.2 {"mae": 0.001007, "contour_disp_px": 3.48755, "interior_minima_per_field": 45.700001}
+darcyood voronoi ood_forcing drop 0.3 {"mae": 0.001076, "contour_disp_px": 3.685371, "interior_minima_per_field": 50.650002}
+darcyood voronoi ood_forcing region 0.2 {"mae": 0.001035, "contour_disp_px": 3.562606, "interior_minima_per_field": 48.685001}
+darcyood voronoi ood_bc clean {"mae": 0.000584, "contour_disp_px": 2.692069, "interior_minima_per_field": 12.555}
+darcyood voronoi ood_bc noise 0.01 {"mae": 0.000592, "contour_disp_px": 2.725068, "interior_minima_per_field": 12.62}
+darcyood voronoi ood_bc noise 0.03 {"mae": 0.000636, "contour_disp_px": 2.919091, "interior_minima_per_field": 13.12}
+darcyood voronoi ood_bc drop 0.2 {"mae": 0.000686, "contour_disp_px": 3.128507, "interior_minima_per_field": 24.51}
+darcyood voronoi ood_bc drop 0.3 {"mae": 0.000757, "contour_disp_px": 3.429438, "interior_minima_per_field": 32.544998}
+darcyood voronoi ood_bc region 0.2 {"mae": 0.000721, "contour_disp_px": 3.296752, "interior_minima_per_field": 26.98}
+scripts/baselines_sparse.py:170: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  m.load_state_dict(torch.load(P.RUNS / task / f'base_{model}_s{seed}' / 'best.pt', map_location=dev)); m.eval()

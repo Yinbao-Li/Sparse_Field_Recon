@@ -1,0 +1,98 @@
+{
+  "test": {
+    "clean": {
+      "mae": NaN,
+      "contour_disp_px": NaN,
+      "interior_minima_per_field": 0.0
+    },
+    "noise 0.01": {
+      "mae": NaN,
+      "contour_disp_px": NaN,
+      "interior_minima_per_field": 0.0
+    },
+    "noise 0.03": {
+      "mae": NaN,
+      "contour_disp_px": NaN,
+      "interior_minima_per_field": 0.0
+    },
+    "drop 0.2": {
+      "mae": NaN,
+      "contour_disp_px": NaN,
+      "interior_minima_per_field": 0.0
+    },
+    "drop 0.3": {
+      "mae": NaN,
+      "contour_disp_px": NaN,
+      "interior_minima_per_field": 0.0
+    },
+    "region 0.2": {
+      "mae": NaN,
+      "contour_disp_px": NaN,
+      "interior_minima_per_field": 0.0
+    }
+  },
+  "ood_forcing": {
+    "clean": {
+      "mae": NaN,
+      "contour_disp_px": NaN,
+      "interior_minima_per_field": 0.0
+    },
+    "noise 0.01": {
+      "mae": NaN,
+      "contour_disp_px": NaN,
+      "interior_minima_per_field": 0.0
+    },
+    "noise 0.03": {
+      "mae": NaN,
+      "contour_disp_px": NaN,
+      "interior_minima_per_field": 0.0
+    },
+    "drop 0.2": {
+      "mae": NaN,
+      "contour_disp_px": NaN,
+      "interior_minima_per_field": 0.0
+    },
+    "drop 0.3": {
+      "mae": NaN,
+      "contour_disp_px": NaN,
+      "interior_minima_per_field": 0.0
+    },
+    "region 0.2": {
+      "mae": NaN,
+      "contour_disp_px": NaN,
+      "interior_minima_per_field": 0.0
+    }
+  },
+  "ood_bc": {
+    "clean": {
+      "mae": NaN,
+      "contour_disp_px": NaN,
+      "interior_minima_per_field": 0.0
+    },
+    "noise 0.01": {
+      "mae": NaN,
+      "contour_disp_px": NaN,
+      "interior_minima_per_field": 0.0
+    },
+    "noise 0.03": {
+      "mae": NaN,
+      "contour_disp_px": NaN,
+      "interior_minima_per_field": 0.0
+    },
+    "drop 0.2": {
+      "mae": NaN,
+      "contour_disp_px": NaN,
+      "interior_minima_per_field": 0.0
+    },
+    "drop 0.3": {
+      "mae": NaN,
+      "contour_disp_px": NaN,
+      "interior_minima_per_field": 0.0
+    },
+    "region 0.2": {
+      "mae": NaN,
+      "contour_disp_px": NaN,
+      "interior_minima_per_field": 0.0
+    }
+  }
+}

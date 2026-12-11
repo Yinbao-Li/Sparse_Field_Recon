@@ -1,0 +1,143 @@
+{
+  "test": {
+    "PhysGeo-S": {
+      "clean": {
+        "mae": 0.00018185483919449952,
+        "contour_disp_px": 0.7962909551571127,
+        "interior_minima_per_field": 0.0
+      },
+      "noise 0.01": {
+        "mae": 0.0001885899977365977,
+        "contour_disp_px": 0.8252793990725794,
+        "interior_minima_per_field": 0.0
+      },
+      "noise 0.03": {
+        "mae": 0.00023175850430374575,
+        "contour_disp_px": 1.0233150323378957,
+        "interior_minima_per_field": 0.0
+      },
+      "drop 0.2": {
+        "mae": 0.00023081793967893533,
+        "contour_disp_px": 1.02152047053765,
+        "interior_minima_per_field": 0.0
+      },
+      "drop 0.3": {
+        "mae": 0.00026524473973975473,
+        "contour_disp_px": 1.1791622225997729,
+        "interior_minima_per_field": 0.0
+      }
+    }
+  },
+  "ood_forcing": {
+    "PhysGeo-S": {
+      "clean": {
+        "mae": 0.0003680361737324246,
+        "contour_disp_px": 1.1206970253002062,
+        "interior_minima_per_field": 0.0
+      },
+      "noise 0.01": {
+        "mae": 0.00037236245958571405,
+        "contour_disp_px": 1.1338958822308667,
+        "interior_minima_per_field": 0.0
+      },
+      "noise 0.03": {
+        "mae": 0.00039290873263284304,
+        "contour_disp_px": 1.2050591764471847,
+        "interior_minima_per_field": 0.0
+      },
+      "drop 0.2": {
+        "mae": 0.00041812620416665407,
+        "contour_disp_px": 1.2908514965421394,
+        "interior_minima_per_field": 0.0
+      },
+      "drop 0.3": {
+        "mae": 0.00045379236753542344,
+        "contour_disp_px": 1.4219679636540228,
+        "interior_minima_per_field": 0.0
+      }
+    },
+    "PhysGeo-S | told f=1, g=0 (wrong if OOD)": {
+      "clean": {
+        "mae": 0.0006516189838970389,
+        "contour_disp_px": 1.9646880740916852,
+        "interior_minima_per_field": 0.0
+      },
+      "noise 0.01": {
+        "mae": 0.0006562301230769193,
+        "contour_disp_px": 1.9543490832006534,
+        "interior_minima_per_field": 0.0
+      },
+      "noise 0.03": {
+        "mae": 0.0006813528527486099,
+        "contour_disp_px": 2.0306169084178847,
+        "interior_minima_per_field": 0.0
+      },
+      "drop 0.2": {
+        "mae": 0.0007074865056147312,
+        "contour_disp_px": 2.1498106445151586,
+        "interior_minima_per_field": 0.0
+      },
+      "drop 0.3": {
+        "mae": 0.0007560685683017025,
+        "contour_disp_px": 2.359223419990692,
+        "interior_minima_per_field": 0.0
+      }
+    }
+  },
+  "ood_bc": {
+    "PhysGeo-S": {
+      "clean": {
+        "mae": 0.00023551110754839685,
+        "contour_disp_px": 1.0196219736856704,
+        "interior_minima_per_field": 0.0
+      },
+      "noise 0.01": {
+        "mae": 0.00024111406397522403,
+        "contour_disp_px": 1.0484726440492445,
+        "interior_minima_per_field": 0.0
+      },
+      "noise 0.03": {
+        "mae": 0.0002795551239448205,
+        "contour_disp_px": 1.22492062326634,
+        "interior_minima_per_field": 0.0
+      },
+      "drop 0.2": {
+        "mae": 0.00029643113402770283,
+        "contour_disp_px": 1.3241915545572762,
+        "interior_minima_per_field": 0.0
+      },
+      "drop 0.3": {
+        "mae": 0.0003388245342471512,
+        "contour_disp_px": 1.5140082548163831,
+        "interior_minima_per_field": 0.0
+      }
+    },
+    "PhysGeo-S | told f=1, g=0 (wrong if OOD)": {
+      "clean": {
+        "mae": 0.0007263033823251407,
+        "contour_disp_px": 3.469885911094032,
+        "interior_minima_per_field": 0.0
+      },
+      "noise 0.01": {
+        "mae": 0.000731877310291007,
+        "contour_disp_px": 3.4853620917590145,
+        "interior_minima_per_field": 0.0
+      },
+      "noise 0.03": {
+        "mae": 0.0007616352313708236,
+        "contour_disp_px": 3.6180423146160217,
+        "interior_minima_per_field": 0.0
+      },
+      "drop 0.2": {
+        "mae": 0.0007764952061942411,
+        "contour_disp_px": 3.6842215229110185,
+        "interior_minima_per_field": 0.0
+      },
+      "drop 0.3": {
+        "mae": 0.000823397618860635,
+        "contour_disp_px": 3.885494121656394,
+        "interior_minima_per_field": 0.0
+      }
+    }
+  }
+}

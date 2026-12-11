@@ -1,0 +1,28 @@
+{
+  "heat": {
+    "extrema: fields with interior minima": 0.0,
+    "extrema: mean interior maxima (hotspots)": 1.22,
+    "boundary: wall normal diff / tangential diff (median)": 0.011560693641618497,
+    "boundary: cold strip spread (K, mean of max-min)": 0.0
+  },
+  "darcy": {
+    "extrema: fields with interior minima": 0.0,
+    "extrema: mean interior maxima": 1.0033333333333334,
+    "boundary: edge value / field max (mean)": 0.012940807484467985,
+    "boundary: edge spread / field max (mean of std)": 0.009148264088611942,
+    "boundary: edge spread / first-ring spread": 0.4814432921992388
+  },
+  "sst": {
+    "floor: min SST (\u00b0C)": -1.7999999523162842,
+    "boundary: coast normal/tangential diff (median)": 1.1666655076875088,
+    "boundary: same ratio, random axis, open ocean (median, null)": 0.8125074505877024,
+    "extrema: mean interior minima per field (no law expected)": 161.08
+  },
+  "cylinder": {
+    "boundary: inflow |\u03c9| (col 0) / p99 |\u03c9|": 0.008999825222719839,
+    "vortex: snapshots where circulation decays downstream": 1.0,
+    "vortex: Lamb\u2013Oseen spacing R\u00b2 (median, area vs ln(\u03c90/c))": 0.9985835799058468,
+    "vortex: null R\u00b2 (area vs c, linear)": 0.9807261466218169,
+    "vortex: cores analysed": 1120
+  }
+}

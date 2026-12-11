@@ -1,0 +1,78 @@
+{
+  "test": {
+    "clean": {
+      "mae": 2.506350517272949,
+      "contour_disp_px": 17.268415309751877,
+      "band_violation_rate": 0.3343749940395355,
+      "interior_minima_per_field": 816.1649780273438
+    },
+    "noise 0.0125": {
+      "mae": 2.505643129348755,
+      "contour_disp_px": 17.246000393733073,
+      "band_violation_rate": 0.3343749940395355,
+      "interior_minima_per_field": 816.9849853515625
+    },
+    "noise 0.025": {
+      "mae": 2.5081613063812256,
+      "contour_disp_px": 17.38713039418927,
+      "band_violation_rate": 0.32749998569488525,
+      "interior_minima_per_field": 817.4600219726562
+    },
+    "drop 0.2": {
+      "mae": 2.5341501235961914,
+      "contour_disp_px": 17.461091180720874,
+      "band_violation_rate": 0.3306249976158142,
+      "interior_minima_per_field": 828.2249755859375
+    },
+    "drop 0.3": {
+      "mae": 2.5505635738372803,
+      "contour_disp_px": 17.540278301508533,
+      "band_violation_rate": 0.33687499165534973,
+      "interior_minima_per_field": 837.7000122070312
+    },
+    "region 0.2": {
+      "mae": 2.5511622428894043,
+      "contour_disp_px": 17.192685028391058,
+      "band_violation_rate": 0.34562501311302185,
+      "interior_minima_per_field": 837.4249877929688
+    }
+  },
+  "ood": {
+    "clean": {
+      "mae": 6.6707444190979,
+      "contour_disp_px": 42.02324708440936,
+      "band_violation_rate": 0.3268750011920929,
+      "interior_minima_per_field": 2251.125
+    },
+    "noise 0.0125": {
+      "mae": 6.670339584350586,
+      "contour_disp_px": 41.90558628738432,
+      "band_violation_rate": 0.3356249928474426,
+      "interior_minima_per_field": 2250.054931640625
+    },
+    "noise 0.025": {
+      "mae": 6.670603275299072,
+      "contour_disp_px": 41.8806485869019,
+      "band_violation_rate": 0.33000001311302185,
+      "interior_minima_per_field": 2248.705078125
+    },
+    "drop 0.2": {
+      "mae": 6.743183135986328,
+      "contour_disp_px": 41.759481579842756,
+      "band_violation_rate": 0.3543750047683716,
+      "interior_minima_per_field": 2120.280029296875
+    },
+    "drop 0.3": {
+      "mae": 6.8424530029296875,
+      "contour_disp_px": 41.65418028015993,
+      "band_violation_rate": 0.3712500035762787,
+      "interior_minima_per_field": 2059.784912109375
+    },
+    "region 0.2": {
+      "mae": 6.710026264190674,
+      "contour_disp_px": 41.635706962859,
+      "band_violation_rate": 0.3675000071525574,
+      "interior_minima_per_field": 2090.22998046875
+    }
+  }
+}
