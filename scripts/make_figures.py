@@ -402,9 +402,9 @@ def fig4():
     # (c) RecFNO protocol
     pg.letter(112, 1, 'c')
     ax = pg.ax(138, 8, 38, 46)
-    names = ['POD regression (pub.)', 'RecFNO (pub.)', 'RecFNO', 'Iso-RecFNO', 'Geo-FNO', 'GINO', 'SGF-RecFNO', 'PINO', 'RecFNO + Voronoi', 'Bayes estimate']
-    vals = [0.329, 0.271, 0.322, 0.322, 0.318, 0.316, 0.313, 0.268, 0.262, 0.274]
-    cols = [GRAY_L, GRAY_D] + [GRAY_D] * 7 + [ORANGE]
+    names = ['POD regression (pub.)', 'RecFNO (pub.)', 'RecFNO', 'Iso-RecFNO', 'Geo-FNO', 'GINO', 'PINO', 'RecFNO + Voronoi', 'Bayes estimate']
+    vals = [0.329, 0.271, 0.322, 0.322, 0.318, 0.316, 0.268, 0.262, 0.274]
+    cols = [GRAY_L, GRAY_D] + [GRAY_D] * 6 + [ORANGE]
     y = np.arange(len(names))[::-1]
     ax.barh(y, vals, 0.66, color=cols)
     for yi, v in zip(y, vals):
