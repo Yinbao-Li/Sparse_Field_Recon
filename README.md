@@ -5,6 +5,12 @@ Sparse-sensor field reconstruction under unseen conditions.
 This repository is the review copy of the study. It contains the method, baselines, audit scripts, recorded metrics, figures, and reconstruction animations used to inspect the main comparisons.
 
 <p align="center">
+  <img src="docs/media/hero_wake.gif" alt="Four sensors reconstructing a shedding cylinder wake" width="960">
+</p>
+
+The opening animation wipes from the Bayes estimate into the learned reconstruction of a held-out wake, observed at four sensors.
+
+<p align="center">
   <img src="paper/figures/fig1_concept.png" alt="Decision rule for learning on top of the Bayes estimate" width="920">
 </p>
 
@@ -27,6 +33,16 @@ When the condition acts through a known operator, the physics-prior estimate sta
 | SST at held-out Argo floats | Learned reconstructor **0.513 K**, OI **0.540 K**, better in all 214 test weeks. |
 | Air temperature at held-out stations | OI **0.457 K**; learned variants **0.472–0.484 K**. |
 | Real-data losses | Errors concentrate on anomalies outside the training climate. Training on stretched anomalies, or combining the network with OI, removes those losses. |
+
+## When the correction helps
+
+The correction is useful when the prior is non-Gaussian. On the clean test split, binary Darcy permeability keeps a recorded gain of about 15–20% across the contrast sweep. The same operator with a Gaussian prior leaves the gain near zero. Bars are the recorded two-seed test gains; the maps are seed-0 reconstructions.
+
+<p align="center">
+  <img src="docs/media/prior_gain.gif" alt="Darcy gain across permeability contrast and a Gaussian prior" width="980">
+</p>
+
+[MP4](docs/media/prior_gain.mp4) · [still frame](docs/media/prior_gain.png)
 
 ## Reconstruction comparisons
 
@@ -51,6 +67,16 @@ Consecutive test weeks. Black points are the input floats. The paper scores held
 </p>
 
 [MP4](docs/media/sst_argo.mp4) · [still frame](docs/media/sst_argo.png)
+
+### Monthly air temperature from stations
+
+Consecutive test months. On this product the held-out station score favours OI. The maps show the anomaly field reconstructed from the input stations.
+
+<p align="center">
+  <img src="docs/media/air_stations.gif" alt="Monthly air-temperature reconstruction from station readings" width="960">
+</p>
+
+[MP4](docs/media/air_stations.mp4) · [still frame](docs/media/air_stations.png)
 
 ### Darcy pressure under an unseen boundary profile
 
